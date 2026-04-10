@@ -1,0 +1,4747 @@
+﻿[
+    {
+        "sentence": "Not only was the food outstanding , but the little ' perks ' were great .",
+        "quads": [
+            [
+                "food",
+                "outstanding",
+                "positive"
+            ],
+            [
+                "perks",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 0
+    },
+    {
+        "sentence": "The pizza is the best if you like thin crusted pizza .",
+        "quads": [
+            [
+                "pizza",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 1
+    },
+    {
+        "sentence": "it's a perfect place to have a amazing indian food .",
+        "quads": [
+            [
+                "indian food",
+                "amazing",
+                "positive"
+            ]
+        ],
+        "ID": 2
+    },
+    {
+        "sentence": "Fabulous service , fantastic food , and a chilled out atmosphere and environment .",
+        "quads": [
+            [
+                "service",
+                "Fabulous",
+                "positive"
+            ],
+            [
+                "food",
+                "fantastic",
+                "positive"
+            ],
+            [
+                "atmosphere",
+                "chilled out",
+                "positive"
+            ],
+            [
+                "environment",
+                "chilled out",
+                "positive"
+            ]
+        ],
+        "ID": 3
+    },
+    {
+        "sentence": "Go here for a romantic dinner but not for an all out wow dining experience .",
+        "quads": [
+            [
+                "dinner",
+                "romantic",
+                "positive"
+            ],
+            [
+                "dining",
+                "wow",
+                "positive"
+            ]
+        ],
+        "ID": 4
+    },
+    {
+        "sentence": "With the great variety on the menu , I eat here often and never get bored .",
+        "quads": [
+            [
+                "menu",
+                "great variety",
+                "positive"
+            ]
+        ],
+        "ID": 5
+    },
+    {
+        "sentence": "Not too crazy about their sake martini .",
+        "quads": [
+            [
+                "sake martini",
+                "crazy",
+                "negative"
+            ]
+        ],
+        "ID": 6
+    },
+    {
+        "sentence": "All my co-workers were amazed at how small the dish was .",
+        "quads": [
+            [
+                "dish",
+                "small",
+                "negative"
+            ]
+        ],
+        "ID": 7
+    },
+    {
+        "sentence": "The wait staff is friendly , and the food has gotten better and better !",
+        "quads": [
+            [
+                "wait staff",
+                "friendly",
+                "positive"
+            ],
+            [
+                "food",
+                "better",
+                "positive"
+            ],
+            [
+                "food",
+                "better",
+                "positive"
+            ]
+        ],
+        "ID": 8
+    },
+    {
+        "sentence": "It may be a bit packed on weekends , but the vibe is good and it is the best French food you will find in the area .",
+        "quads": [
+            [
+                "vibe",
+                "good",
+                "positive"
+            ],
+            [
+                "French food",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 9
+    },
+    {
+        "sentence": "I also ordered for delivery and the restaurant forgot half the order .",
+        "quads": [
+            [
+                "delivery",
+                "forgot",
+                "negative"
+            ],
+            [
+                "order",
+                "forgot",
+                "negative"
+            ]
+        ],
+        "ID": 10
+    },
+    {
+        "sentence": "Overall A oh ya even though there is waiting it is deff worth it .",
+        "quads": [
+            [
+                "waiting",
+                "worth",
+                "negative"
+            ]
+        ],
+        "ID": 11
+    },
+    {
+        "sentence": "Service is highly refined : our seating was delayed 35 minutes past our reservation and the maitre d ' apologized and regularly kept us apprised of progress .",
+        "quads": [
+            [
+                "Service",
+                "refined",
+                "positive"
+            ],
+            [
+                "maitre",
+                "delayed",
+                "positive"
+            ],
+            [
+                "reservation",
+                "delayed",
+                "negative"
+            ]
+        ],
+        "ID": 12
+    },
+    {
+        "sentence": "Pizza and garlic knots are great as well , I order from them quite often and the delivery is always super quick !",
+        "quads": [
+            [
+                "Pizza",
+                "great",
+                "positive"
+            ],
+            [
+                "delivery",
+                "super quick",
+                "positive"
+            ],
+            [
+                "garlic knots",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 13
+    },
+    {
+        "sentence": "For great chinese food nearby , you have Wu Liang Ye and Grand Sichuan just a block away .",
+        "quads": [
+            [
+                "chinese food",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 14
+    },
+    {
+        "sentence": "Service could be improved but overall this is a place that understands the importance of little things ( the heavy , black , antique-seeming teapot , for one ) in the restaurant experience .",
+        "quads": [
+            [
+                "Service",
+                "improved",
+                "negative"
+            ],
+            [
+                "teapot",
+                "antique-seeming",
+                "positive"
+            ]
+        ],
+        "ID": 15
+    },
+    {
+        "sentence": "And Kruno , the beverage manager is the best bartender I have yet to come across .",
+        "quads": [
+            [
+                "bartender",
+                "best",
+                "positive"
+            ],
+            [
+                "beverage manager",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 16
+    },
+    {
+        "sentence": "I understand the area and folks you need not come here for the romantic , alluring ambiance or the five star service featuring a sommlier and a complicated maze of captain and back waiters - you come for the authentic foods , the tastes , the experiance .",
+        "quads": [
+            [
+                "ambiance",
+                "romantic",
+                "positive"
+            ],
+            [
+                "ambiance",
+                "alluring",
+                "positive"
+            ],
+            [
+                "service",
+                "five star",
+                "positive"
+            ],
+            [
+                "foods",
+                "authentic",
+                "positive"
+            ],
+            [
+                "captain",
+                "complicated maze",
+                "positive"
+            ],
+            [
+                "back waiters",
+                "complicated maze",
+                "positive"
+            ]
+        ],
+        "ID": 17
+    },
+    {
+        "sentence": "Eating in , the atmosphere saves it , but at your desk , it's a very disappointing experience .",
+        "quads": [
+            [
+                "atmosphere",
+                "saves",
+                "positive"
+            ]
+        ],
+        "ID": 18
+    },
+    {
+        "sentence": "Succulent steaks cooked precisely to your desired 'doneness ' accompanied by salads and sides that don't look like leafy road kill .",
+        "quads": [
+            [
+                "steaks",
+                "desired",
+                "positive"
+            ]
+        ],
+        "ID": 19
+    },
+    {
+        "sentence": "Decent wine at reasonable prices .",
+        "quads": [
+            [
+                "wine",
+                "Decent",
+                "positive"
+            ],
+            [
+                "prices",
+                "reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 20
+    },
+    {
+        "sentence": "even the wine by the glass was good .",
+        "quads": [
+            [
+                "wine by the glass",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 21
+    },
+    {
+        "sentence": "This dish is my favorite and I always get it when I go there and never get tired of it .",
+        "quads": [
+            [
+                "dish",
+                "favorite",
+                "positive"
+            ]
+        ],
+        "ID": 22
+    },
+    {
+        "sentence": "The food was just awful , ATROCIOUS actually .",
+        "quads": [
+            [
+                "food",
+                "awful",
+                "negative"
+            ],
+            [
+                "food",
+                "ATROCIOUS",
+                "negative"
+            ]
+        ],
+        "ID": 23
+    },
+    {
+        "sentence": "Try their plain pizza with fresh garlic or eggplant .",
+        "quads": [
+            [
+                "plain pizza",
+                "Try",
+                "positive"
+            ],
+            [
+                "garlic",
+                "fresh",
+                "positive"
+            ]
+        ],
+        "ID": 24
+    },
+    {
+        "sentence": "The service is awful .",
+        "quads": [
+            [
+                "service",
+                "awful",
+                "negative"
+            ]
+        ],
+        "ID": 25
+    },
+    {
+        "sentence": "I recently went to this restaurant with some co-workers for lunch and had an amazing time .",
+        "quads": [
+            [
+                "lunch",
+                "amazing",
+                "neutral"
+            ]
+        ],
+        "ID": 26
+    },
+    {
+        "sentence": "Ess-A-Bagel ( either by Sty-town or midtown ) is by far the best bagel in NY .",
+        "quads": [
+            [
+                "bagel",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 27
+    },
+    {
+        "sentence": "The sake menu should not be overlooked !",
+        "quads": [
+            [
+                "sake menu",
+                "overlooked",
+                "positive"
+            ]
+        ],
+        "ID": 28
+    },
+    {
+        "sentence": "The service , wine selection , ambiance are all outstanding and deserve recognition .",
+        "quads": [
+            [
+                "service",
+                "outstanding",
+                "positive"
+            ],
+            [
+                "wine selection",
+                "outstanding",
+                "positive"
+            ],
+            [
+                "ambiance",
+                "outstanding",
+                "positive"
+            ]
+        ],
+        "ID": 29
+    },
+    {
+        "sentence": "It's really also the service , is good and the waiters are friendly .",
+        "quads": [
+            [
+                "service",
+                "good",
+                "positive"
+            ],
+            [
+                "waiters",
+                "friendly",
+                "positive"
+            ]
+        ],
+        "ID": 30
+    },
+    {
+        "sentence": "I had their eggs benedict for brunch , which were the worst in my entire life , I tried removing the hollondaise sauce completely that was how failed it was .",
+        "quads": [
+            [
+                "eggs benedict",
+                "worst",
+                "negative"
+            ],
+            [
+                "hollondaise sauce",
+                "failed",
+                "negative"
+            ],
+            [
+                "brunch",
+                "worst",
+                "neutral"
+            ]
+        ],
+        "ID": 31
+    },
+    {
+        "sentence": "The food was really good , I had the onion soup and it was one of the best ever .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ],
+            [
+                "onion soup",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 32
+    },
+    {
+        "sentence": "The only thing I moderately enjoyed was their Grilled Chicken special with Edamame Puree .",
+        "quads": [
+            [
+                "Grilled Chicken special with Edamame Puree",
+                "enjoyed",
+                "neutral"
+            ]
+        ],
+        "ID": 33
+    },
+    {
+        "sentence": "They are tasty , but I suggest only eating one with meat because they tend not to mesh that well with the average American digestive system .",
+        "quads": [
+            [
+                "meat",
+                "tasty",
+                "neutral"
+            ],
+            [
+                "meat",
+                "suggest",
+                "neutral"
+            ]
+        ],
+        "ID": 34
+    },
+    {
+        "sentence": "Delivery is fast too .",
+        "quads": [
+            [
+                "Delivery",
+                "fast",
+                "positive"
+            ]
+        ],
+        "ID": 35
+    },
+    {
+        "sentence": "The atmosphere is great if your looking for a laid back scene and an inexpensive way to spend a weekend afternoon .",
+        "quads": [
+            [
+                "atmosphere",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 36
+    },
+    {
+        "sentence": "I had the salmon dish and while it was fine , for the price paid , I expected it to have some type of flavor .",
+        "quads": [
+            [
+                "flavor",
+                "fine",
+                "negative"
+            ],
+            [
+                "price",
+                "fine",
+                "neutral"
+            ]
+        ],
+        "ID": 37
+    },
+    {
+        "sentence": "Especially liked chicken tikka and the naan , and the dals .",
+        "quads": [
+            [
+                "chicken tikka",
+                "liked",
+                "positive"
+            ],
+            [
+                "naan",
+                "liked",
+                "positive"
+            ],
+            [
+                "dals",
+                "liked",
+                "positive"
+            ]
+        ],
+        "ID": 38
+    },
+    {
+        "sentence": "The restaurant looks out over beautiful green lawns to the Hudson River and the Statue of Liberty .",
+        "quads": [
+            [
+                "lawns",
+                "beautiful",
+                "positive"
+            ]
+        ],
+        "ID": 39
+    },
+    {
+        "sentence": "The overall price tag was very very expensive , something I did expect .",
+        "quads": [
+            [
+                "price tag",
+                "expensive",
+                "negative"
+            ]
+        ],
+        "ID": 40
+    },
+    {
+        "sentence": "Good food .",
+        "quads": [
+            [
+                "food",
+                "Good",
+                "positive"
+            ]
+        ],
+        "ID": 41
+    },
+    {
+        "sentence": "Its a great place for a casual date or to entertain clients for lunch .",
+        "quads": [
+            [
+                "lunch",
+                "great",
+                "neutral"
+            ]
+        ],
+        "ID": 42
+    },
+    {
+        "sentence": "Plain and simple it's bad thai food .",
+        "quads": [
+            [
+                "thai food",
+                "bad",
+                "negative"
+            ]
+        ],
+        "ID": 43
+    },
+    {
+        "sentence": "While certain staples are excellent ( the burger , some of the pastas ) , the food is not really the point .",
+        "quads": [
+            [
+                "burger",
+                "excellent",
+                "positive"
+            ],
+            [
+                "pastas",
+                "excellent",
+                "positive"
+            ],
+            [
+                "food",
+                "not really the point",
+                "neutral"
+            ],
+            [
+                "staples",
+                "excellent",
+                "positive"
+            ]
+        ],
+        "ID": 44
+    },
+    {
+        "sentence": "good music , great food , speedy service affordable prices .",
+        "quads": [
+            [
+                "music",
+                "good",
+                "positive"
+            ],
+            [
+                "food",
+                "great",
+                "positive"
+            ],
+            [
+                "service",
+                "speedy",
+                "positive"
+            ],
+            [
+                "prices",
+                "affordable",
+                "positive"
+            ]
+        ],
+        "ID": 45
+    },
+    {
+        "sentence": "The sides were ok and incredibly salty .",
+        "quads": [
+            [
+                "sides",
+                "ok",
+                "negative"
+            ],
+            [
+                "sides",
+                "salty",
+                "negative"
+            ]
+        ],
+        "ID": 46
+    },
+    {
+        "sentence": "The hostess and the waitress were incredibly rude and did everything they could to rush us out .",
+        "quads": [
+            [
+                "hostess",
+                "rude",
+                "negative"
+            ],
+            [
+                "waitress",
+                "rude",
+                "negative"
+            ]
+        ],
+        "ID": 47
+    },
+    {
+        "sentence": "I must say the view of NYC is so beautiful !",
+        "quads": [
+            [
+                "view",
+                "beautiful",
+                "positive"
+            ]
+        ],
+        "ID": 48
+    },
+    {
+        "sentence": "Otherwise , this place has great service and prices and a nice friendly atmosphere .",
+        "quads": [
+            [
+                "service",
+                "great",
+                "positive"
+            ],
+            [
+                "prices",
+                "great",
+                "positive"
+            ],
+            [
+                "atmosphere",
+                "nice friendly",
+                "positive"
+            ]
+        ],
+        "ID": 49
+    },
+    {
+        "sentence": "The desserts are more appealing then stuffy overpriced French restaurants .",
+        "quads": [
+            [
+                "desserts",
+                "appealing",
+                "positive"
+            ]
+        ],
+        "ID": 50
+    },
+    {
+        "sentence": "I found the food to be outstanding , particulary the salmon dish I had .",
+        "quads": [
+            [
+                "food",
+                "outstanding",
+                "positive"
+            ],
+            [
+                "salmon dish",
+                "outstanding",
+                "positive"
+            ]
+        ],
+        "ID": 51
+    },
+    {
+        "sentence": "The atmosphere is noisy and the waiters are literally walking around doing things as fast as they can .",
+        "quads": [
+            [
+                "atmosphere",
+                "noisy",
+                "negative"
+            ]
+        ],
+        "ID": 52
+    },
+    {
+        "sentence": "Pastrami or corned beef are juicy and piled high ( ask for extra rye bread ) .",
+        "quads": [
+            [
+                "Pastrami or corned beef",
+                "juicy",
+                "positive"
+            ],
+            [
+                "Pastrami or corned beef",
+                "high",
+                "positive"
+            ]
+        ],
+        "ID": 53
+    },
+    {
+        "sentence": "( $ 200 for 2 glasses of champagne , not too expensive bottle of wine and 2 after dinner drinks ) .",
+        "quads": [
+            [
+                "glasses of champagne",
+                "not too expensive",
+                "negative"
+            ],
+            [
+                "bottle of wine",
+                "not too expensive",
+                "negative"
+            ]
+        ],
+        "ID": 54
+    },
+    {
+        "sentence": "otherwise , good stuff for late nite eats .",
+        "quads": [
+            [
+                "stuff",
+                "good",
+                "positive"
+            ],
+            [
+                "eats",
+                "late",
+                "positive"
+            ]
+        ],
+        "ID": 55
+    },
+    {
+        "sentence": "The dinner was ok , nothing I would have again .",
+        "quads": [
+            [
+                "dinner",
+                "ok",
+                "negative"
+            ]
+        ],
+        "ID": 56
+    },
+    {
+        "sentence": "All the food was hot tasty .",
+        "quads": [
+            [
+                "food",
+                "hot tasty",
+                "positive"
+            ]
+        ],
+        "ID": 57
+    },
+    {
+        "sentence": "Our server was very helpful and friendly .",
+        "quads": [
+            [
+                "server",
+                "helpful",
+                "positive"
+            ],
+            [
+                "server",
+                "friendly",
+                "positive"
+            ]
+        ],
+        "ID": 58
+    },
+    {
+        "sentence": "The staff is no nonsense .",
+        "quads": [
+            [
+                "staff",
+                "no nonsense",
+                "positive"
+            ]
+        ],
+        "ID": 59
+    },
+    {
+        "sentence": "The menu was impressive with selections ranging from a burger , to steak , to escargot .",
+        "quads": [
+            [
+                "menu",
+                "impressive",
+                "positive"
+            ],
+            [
+                "burger",
+                "impressive",
+                "neutral"
+            ],
+            [
+                "steak",
+                "impressive",
+                "neutral"
+            ],
+            [
+                "escargot",
+                "impressive",
+                "neutral"
+            ]
+        ],
+        "ID": 60
+    },
+    {
+        "sentence": "Prices are higher to dine in and their chicken tikka marsala is quite good .",
+        "quads": [
+            [
+                "Prices",
+                "higher",
+                "negative"
+            ],
+            [
+                "chicken tikka marsala",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 61
+    },
+    {
+        "sentence": "The photos of the restaurant in its web site are way better than the real look .",
+        "quads": [
+            [
+                "look",
+                "better",
+                "negative"
+            ]
+        ],
+        "ID": 62
+    },
+    {
+        "sentence": "The food was lousy - too sweet or too salty and the portions tiny .",
+        "quads": [
+            [
+                "food",
+                "lousy",
+                "negative"
+            ],
+            [
+                "food",
+                "too sweet",
+                "negative"
+            ],
+            [
+                "food",
+                "too salty",
+                "negative"
+            ],
+            [
+                "portions",
+                "tiny",
+                "negative"
+            ]
+        ],
+        "ID": 63
+    },
+    {
+        "sentence": "But the coconut rice was good .",
+        "quads": [
+            [
+                "coconut rice",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 64
+    },
+    {
+        "sentence": "All of my co-workers stated that the food was amazing and wondered why they hadn't heard about this place .",
+        "quads": [
+            [
+                "food",
+                "amazing",
+                "positive"
+            ]
+        ],
+        "ID": 65
+    },
+    {
+        "sentence": "Friendly staff that actually lets you enjoy your meal and the company you're with .",
+        "quads": [
+            [
+                "staff",
+                "Friendly",
+                "positive"
+            ],
+            [
+                "meal",
+                "enjoy",
+                "positive"
+            ]
+        ],
+        "ID": 66
+    },
+    {
+        "sentence": "The appetizing is excellent - just as good as Zabars Barney Greengrass at a reasonable price ( if bought by the pound ) .",
+        "quads": [
+            [
+                "appetizing",
+                "excellent",
+                "positive"
+            ],
+            [
+                "price",
+                "reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 67
+    },
+    {
+        "sentence": "First , the waiter who served us neglected to fill us in on the specials , which I would have chosen had I known about them .",
+        "quads": [
+            [
+                "waiter",
+                "neglected",
+                "negative"
+            ]
+        ],
+        "ID": 68
+    },
+    {
+        "sentence": "Authentic food and they have REAL service , not just the rush you get sometimes when they try to push you out the door .",
+        "quads": [
+            [
+                "food",
+                "Authentic",
+                "positive"
+            ],
+            [
+                "service",
+                "REAL",
+                "positive"
+            ]
+        ],
+        "ID": 69
+    },
+    {
+        "sentence": "I would definitely recommend SEA if you like thai cuisine !",
+        "quads": [
+            [
+                "thai cuisine",
+                "like",
+                "positive"
+            ]
+        ],
+        "ID": 70
+    },
+    {
+        "sentence": "Prices are in line .",
+        "quads": [
+            [
+                "Prices",
+                "in line",
+                "neutral"
+            ]
+        ],
+        "ID": 71
+    },
+    {
+        "sentence": "The food is prepared quickly and efficiently .",
+        "quads": [
+            [
+                "food",
+                "quickly",
+                "positive"
+            ],
+            [
+                "food",
+                "efficiently",
+                "positive"
+            ]
+        ],
+        "ID": 72
+    },
+    {
+        "sentence": "While this isn't classical restaurant fare , the chef has given new life to an old cuisine with some really innovative and tasty dishes that are genuinely Indian without being heavy or same old restaurant burn-outs .",
+        "quads": [
+            [
+                "dishes",
+                "innovative",
+                "positive"
+            ],
+            [
+                "dishes",
+                "tasty",
+                "positive"
+            ],
+            [
+                "cuisine",
+                "old",
+                "neutral"
+            ],
+            [
+                "Indian",
+                "genuinely",
+                "positive"
+            ]
+        ],
+        "ID": 73
+    },
+    {
+        "sentence": "Great romantic place for a date ( try to get the corner booth table for a little privacy and to sit close! ) .",
+        "quads": [
+            [
+                "corner booth table",
+                "privacy",
+                "positive"
+            ],
+            [
+                "place",
+                "Great romantic",
+                "positive"
+            ]
+        ],
+        "ID": 74
+    },
+    {
+        "sentence": "We were fans of the half-price Saturday night option until some inedible squid during a recent visit .",
+        "quads": [
+            [
+                "squid",
+                "inedible",
+                "negative"
+            ],
+            [
+                "half-price Saturday night option",
+                "fans",
+                "positive"
+            ]
+        ],
+        "ID": 75
+    },
+    {
+        "sentence": "Consistently good Japanese Tapas .",
+        "quads": [
+            [
+                "Japanese Tapas",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 76
+    },
+    {
+        "sentence": "The dishes offered were unique , very tasty and fresh from the lamb sausages , sardines with biscuits , large whole shrimp to the amazing pistachio ice cream ( the best and freshest I've ever had ) .",
+        "quads": [
+            [
+                "dishes",
+                "unique",
+                "positive"
+            ],
+            [
+                "dishes",
+                "tasty",
+                "positive"
+            ],
+            [
+                "dishes",
+                "fresh",
+                "positive"
+            ],
+            [
+                "lamb sausages",
+                "tasty",
+                "positive"
+            ],
+            [
+                "lamb sausages",
+                "fresh",
+                "positive"
+            ],
+            [
+                "sardines with biscuits",
+                "tasty",
+                "positive"
+            ],
+            [
+                "sardines with biscuits",
+                "fresh",
+                "positive"
+            ],
+            [
+                "large whole shrimp",
+                "large",
+                "positive"
+            ],
+            [
+                "pistachio ice cream",
+                "amazing",
+                "positive"
+            ]
+        ],
+        "ID": 77
+    },
+    {
+        "sentence": "I had to share my table with a loud group of kids and the service was rude an unattentive .",
+        "quads": [
+            [
+                "service",
+                "rude",
+                "negative"
+            ],
+            [
+                "service",
+                "unattentive",
+                "negative"
+            ],
+            [
+                "table",
+                "loud",
+                "negative"
+            ]
+        ],
+        "ID": 78
+    },
+    {
+        "sentence": "i've been to sapphire twice and both times the food was fine , if not good .",
+        "quads": [
+            [
+                "food",
+                "fine",
+                "positive"
+            ]
+        ],
+        "ID": 79
+    },
+    {
+        "sentence": "It is kinda nosiy and the tables are close together but it's still a beautiful place to enjoy a nice dinner .",
+        "quads": [
+            [
+                "tables",
+                "close",
+                "negative"
+            ],
+            [
+                "dinner",
+                "nice",
+                "positive"
+            ],
+            [
+                "place",
+                "beautiful",
+                "positive"
+            ]
+        ],
+        "ID": 80
+    },
+    {
+        "sentence": "The Pastrami sandwich was like buttah and with pickles and an icy cold beer to wash it down , it was a pleasurable experience .",
+        "quads": [
+            [
+                "Pastrami sandwich",
+                "pleasurable",
+                "positive"
+            ],
+            [
+                "beer",
+                "icy cold",
+                "positive"
+            ]
+        ],
+        "ID": 81
+    },
+    {
+        "sentence": "The scallion pancakes and fried dumplings were nothing out of the ordinary .",
+        "quads": [
+            [
+                "scallion pancakes",
+                "ordinary",
+                "neutral"
+            ],
+            [
+                "fried dumplings",
+                "ordinary",
+                "neutral"
+            ]
+        ],
+        "ID": 82
+    },
+    {
+        "sentence": "I was pretty much full after our fondue appetizer .",
+        "quads": [
+            [
+                "fondue appetizer",
+                "full",
+                "neutral"
+            ]
+        ],
+        "ID": 83
+    },
+    {
+        "sentence": "Service was quick .",
+        "quads": [
+            [
+                "Service",
+                "quick",
+                "positive"
+            ]
+        ],
+        "ID": 84
+    },
+    {
+        "sentence": "Drawbacks : service is slow and they don't toast !",
+        "quads": [
+            [
+                "service",
+                "slow",
+                "negative"
+            ]
+        ],
+        "ID": 85
+    },
+    {
+        "sentence": "The spicy tuna and salmon are the best we've ever had .",
+        "quads": [
+            [
+                "spicy tuna",
+                "best",
+                "positive"
+            ],
+            [
+                "salmon",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 86
+    },
+    {
+        "sentence": "Even though its good seafood , the prices are too high .",
+        "quads": [
+            [
+                "seafood",
+                "good",
+                "positive"
+            ],
+            [
+                "prices",
+                "high",
+                "negative"
+            ]
+        ],
+        "ID": 87
+    },
+    {
+        "sentence": "Meat dishes now adorn the selections , although there's still a large number of vegetarian-friendly choices .",
+        "quads": [
+            [
+                "vegetarian-friendly choices",
+                "large",
+                "positive"
+            ]
+        ],
+        "ID": 88
+    },
+    {
+        "sentence": "Reasonable prices .",
+        "quads": [
+            [
+                "prices",
+                "Reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 89
+    },
+    {
+        "sentence": "The dim sum servings here are a bit larger than I'm used to .",
+        "quads": [
+            [
+                "dim sum servings",
+                "larger",
+                "neutral"
+            ]
+        ],
+        "ID": 90
+    },
+    {
+        "sentence": "Looking around , I saw a room full of New Yorkers enjoying a real meal in a real restaurant , not a clubhouse of the fabulous trying to be seen .",
+        "quads": [
+            [
+                "meal",
+                "real",
+                "positive"
+            ],
+            [
+                "clubhouse",
+                "fabulous",
+                "negative"
+            ]
+        ],
+        "ID": 91
+    },
+    {
+        "sentence": "We had a great tiem watching the shows and characters and ar food was just what we were looking for .",
+        "quads": [
+            [
+                "shows",
+                "great",
+                "positive"
+            ],
+            [
+                "food",
+                "looking for",
+                "positive"
+            ],
+            [
+                "characters",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 92
+    },
+    {
+        "sentence": "Not sure where the previous reviewer , lonk , dined , but Saul is in a great neighborhood and has great food !",
+        "quads": [
+            [
+                "neighborhood",
+                "great",
+                "positive"
+            ],
+            [
+                "food",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 93
+    },
+    {
+        "sentence": "The noodle and rices dishes taste great .",
+        "quads": [
+            [
+                "noodle and rices dishes",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 94
+    },
+    {
+        "sentence": "The food's as good as ever .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 95
+    },
+    {
+        "sentence": "The rice was poor quality and was cooked so badly it was hard .",
+        "quads": [
+            [
+                "rice",
+                "poor quality",
+                "negative"
+            ],
+            [
+                "rice",
+                "cooked so badly",
+                "negative"
+            ],
+            [
+                "rice",
+                "hard",
+                "negative"
+            ],
+            [
+                "quality",
+                "poor",
+                "negative"
+            ],
+            [
+                "cooked",
+                "badly",
+                "negative"
+            ]
+        ],
+        "ID": 96
+    },
+    {
+        "sentence": "While they keep the capex to a minimum , they do put some cash into the bagels , because they among the best in the city .",
+        "quads": [
+            [
+                "bagels",
+                "best",
+                "neutral"
+            ]
+        ],
+        "ID": 97
+    },
+    {
+        "sentence": "Have frequented 'ino for several years and the food remains excellent .",
+        "quads": [
+            [
+                "food",
+                "excellent",
+                "positive"
+            ]
+        ],
+        "ID": 98
+    },
+    {
+        "sentence": "My friend got the mushroom pizza which tasted better .",
+        "quads": [
+            [
+                "mushroom pizza",
+                "better",
+                "positive"
+            ]
+        ],
+        "ID": 99
+    },
+    {
+        "sentence": "The porcini mushroom pasta special was tasteless , so was the seafood tagliatelle .",
+        "quads": [
+            [
+                "porcini mushroom pasta special",
+                "tasteless",
+                "negative"
+            ],
+            [
+                "seafood tagliatelle",
+                "tasteless",
+                "negative"
+            ]
+        ],
+        "ID": 100
+    },
+    {
+        "sentence": "THE FOOD PORTIONS ARE REALLY LARGE .",
+        "quads": [
+            [
+                "FOOD PORTIONS",
+                "LARGE.",
+                "positive"
+            ]
+        ],
+        "ID": 101
+    },
+    {
+        "sentence": "It looked like shredded cheese partly done - still in strips .",
+        "quads": [
+            [
+                "shredded cheese",
+                "partly done",
+                "negative"
+            ]
+        ],
+        "ID": 102
+    },
+    {
+        "sentence": "I have never better enjoyed humble root vegetables or a mushroom consomme - and this chef accomplishes without fats .",
+        "quads": [
+            [
+                "root vegetables",
+                "better enjoyed",
+                "positive"
+            ],
+            [
+                "mushroom consomme",
+                "better enjoyed",
+                "positive"
+            ]
+        ],
+        "ID": 103
+    },
+    {
+        "sentence": "If you go to Roth's try to be served by Mike , he is GREAT ! !",
+        "quads": [
+            [
+                "served",
+                "GREAT!",
+                "positive"
+            ]
+        ],
+        "ID": 104
+    },
+    {
+        "sentence": "The food is amazing ! ! ! !",
+        "quads": [
+            [
+                "food",
+                "amazing",
+                "positive"
+            ]
+        ],
+        "ID": 105
+    },
+    {
+        "sentence": "Interesting selection , good wines , service fine , fun decor .",
+        "quads": [
+            [
+                "wines",
+                "good",
+                "positive"
+            ],
+            [
+                "service",
+                "fine",
+                "positive"
+            ],
+            [
+                "decor",
+                "fun",
+                "positive"
+            ]
+        ],
+        "ID": 106
+    },
+    {
+        "sentence": "The rice to fish ration was also good -- they didn't try to overpack the rice .",
+        "quads": [
+            [
+                "rice to fish ration",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 107
+    },
+    {
+        "sentence": "The food is great and they have a good selecion of wines at reasonable prices .",
+        "quads": [
+            [
+                "food",
+                "great",
+                "positive"
+            ],
+            [
+                "selecion of wines",
+                "good",
+                "positive"
+            ],
+            [
+                "prices",
+                "reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 108
+    },
+    {
+        "sentence": "I couldn't reccommend their Godmother pizza any higher .",
+        "quads": [
+            [
+                "Godmother pizza",
+                "reccommend",
+                "positive"
+            ]
+        ],
+        "ID": 109
+    },
+    {
+        "sentence": "Always a nice crowd , but never loud .",
+        "quads": [
+            [
+                "crowd",
+                "nice",
+                "positive"
+            ],
+            [
+                "crowd",
+                "never loud",
+                "positive"
+            ]
+        ],
+        "ID": 110
+    },
+    {
+        "sentence": "Decor is minimalist and clean - nothing to distract or commend .",
+        "quads": [
+            [
+                "Decor",
+                "minimalist",
+                "neutral"
+            ],
+            [
+                "Decor",
+                "clean",
+                "neutral"
+            ]
+        ],
+        "ID": 111
+    },
+    {
+        "sentence": "The people in the restaurant were pretty obnoxious and loud .",
+        "quads": [
+            [
+                "people",
+                "obnoxious",
+                "negative"
+            ],
+            [
+                "people",
+                "loud",
+                "negative"
+            ]
+        ],
+        "ID": 112
+    },
+    {
+        "sentence": "Price no more than a Jersey deli but way better .",
+        "quads": [
+            [
+                "Price",
+                "better",
+                "positive"
+            ]
+        ],
+        "ID": 113
+    },
+    {
+        "sentence": "THe back garden sitting area is very pleasant , where you can see their personal herb garden .",
+        "quads": [
+            [
+                "back garden sitting area",
+                "pleasant",
+                "positive"
+            ]
+        ],
+        "ID": 114
+    },
+    {
+        "sentence": "The drinks are always well made and wine selection is fairly priced .",
+        "quads": [
+            [
+                "drinks",
+                "well made",
+                "positive"
+            ],
+            [
+                "wine selection",
+                "fairly priced",
+                "neutral"
+            ],
+            [
+                "priced",
+                "fairly",
+                "positive"
+            ]
+        ],
+        "ID": 115
+    },
+    {
+        "sentence": "Food was average but tasty .",
+        "quads": [
+            [
+                "Food",
+                "average",
+                "positive"
+            ],
+            [
+                "Food",
+                "tasty",
+                "positive"
+            ]
+        ],
+        "ID": 116
+    },
+    {
+        "sentence": "Admittedly some nights inside the restaurant were rather warm , but the open kitchen is part of the charm .",
+        "quads": [
+            [
+                "open kitchen",
+                "charm",
+                "positive"
+            ]
+        ],
+        "ID": 117
+    },
+    {
+        "sentence": "I'm still mad that i had to pay for lousy food .",
+        "quads": [
+            [
+                "food",
+                "lousy",
+                "negative"
+            ]
+        ],
+        "ID": 118
+    },
+    {
+        "sentence": "Worse of all , $ 60 was erroneously added to our $ 80 bill .",
+        "quads": [
+            [
+                "bill",
+                "erroneously",
+                "negative"
+            ]
+        ],
+        "ID": 119
+    },
+    {
+        "sentence": "Someone else recommended the dessert - we also left that .",
+        "quads": [
+            [
+                "dessert",
+                "recommended",
+                "negative"
+            ]
+        ],
+        "ID": 120
+    },
+    {
+        "sentence": "It was nice and fresh , but I can't give it high scores on being authentic thai .",
+        "quads": [
+            [
+                "thai",
+                "authentic",
+                "negative"
+            ]
+        ],
+        "ID": 121
+    },
+    {
+        "sentence": "Oh , and the complimentary pudding dessert was just enough - yummy !",
+        "quads": [
+            [
+                "pudding dessert",
+                "enough",
+                "positive"
+            ],
+            [
+                "pudding dessert",
+                "yummy",
+                "positive"
+            ]
+        ],
+        "ID": 122
+    },
+    {
+        "sentence": "It saves walking in and waiting for a table in the often noisy , crowded bar at dinnertime .",
+        "quads": [
+            [
+                "bar",
+                "noisy",
+                "negative"
+            ],
+            [
+                "bar",
+                "crowded",
+                "negative"
+            ],
+            [
+                "waiting",
+                "saves",
+                "negative"
+            ]
+        ],
+        "ID": 123
+    },
+    {
+        "sentence": "Mine was a little burnt but still delicious with goat cheese and panchetta ( raddichio was kind of bitter though ) .",
+        "quads": [
+            [
+                "goat cheese",
+                "delicious",
+                "positive"
+            ],
+            [
+                "panchetta",
+                "delicious",
+                "positive"
+            ],
+            [
+                "raddichio",
+                "bitter",
+                "negative"
+            ]
+        ],
+        "ID": 124
+    },
+    {
+        "sentence": "Disappointing food , lousy service .",
+        "quads": [
+            [
+                "food",
+                "Disappointing",
+                "negative"
+            ],
+            [
+                "service",
+                "lousy",
+                "negative"
+            ]
+        ],
+        "ID": 125
+    },
+    {
+        "sentence": "Over price , and small portions .",
+        "quads": [
+            [
+                "price",
+                "Over",
+                "negative"
+            ],
+            [
+                "portions",
+                "small",
+                "negative"
+            ]
+        ],
+        "ID": 126
+    },
+    {
+        "sentence": "My husband said the portions were very small , but if my main course was good to eat the portion would've been fine for me .",
+        "quads": [
+            [
+                "portions",
+                "small",
+                "negative"
+            ],
+            [
+                "main course",
+                "good",
+                "negative"
+            ]
+        ],
+        "ID": 127
+    },
+    {
+        "sentence": "Because we didn't have a reservation , we could only sit in the back garden , but it was great , secluded and perfect in nice weather .",
+        "quads": [
+            [
+                "back garden",
+                "great",
+                "positive"
+            ],
+            [
+                "back garden",
+                "secluded",
+                "positive"
+            ],
+            [
+                "back garden",
+                "perfect",
+                "positive"
+            ]
+        ],
+        "ID": 128
+    },
+    {
+        "sentence": "Stuffing yourself with Japanese food is a rare thing .",
+        "quads": [
+            [
+                "Japanese food",
+                "rare",
+                "neutral"
+            ]
+        ],
+        "ID": 129
+    },
+    {
+        "sentence": "Our family never expected such incredible entertainment in a restaurant .",
+        "quads": [
+            [
+                "entertainment",
+                "incredible",
+                "positive"
+            ]
+        ],
+        "ID": 130
+    },
+    {
+        "sentence": "The all you can eat deal is truly amazing here .",
+        "quads": [
+            [
+                "all you can eat deal",
+                "amazing",
+                "positive"
+            ]
+        ],
+        "ID": 131
+    },
+    {
+        "sentence": "The dining room is quietly elegant with no music to shout over -- how refreshing !",
+        "quads": [
+            [
+                "dining room",
+                "elegant",
+                "positive"
+            ],
+            [
+                "dining room",
+                "refreshing",
+                "positive"
+            ]
+        ],
+        "ID": 132
+    },
+    {
+        "sentence": "They have it all -- great price , food , and service .",
+        "quads": [
+            [
+                "price",
+                "great",
+                "positive"
+            ],
+            [
+                "food",
+                "great",
+                "positive"
+            ],
+            [
+                "service",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 133
+    },
+    {
+        "sentence": "The food was amazing , the service was so attentive and personable , and how about that ambience !",
+        "quads": [
+            [
+                "food",
+                "amazing",
+                "positive"
+            ],
+            [
+                "service",
+                "attentive",
+                "positive"
+            ],
+            [
+                "service",
+                "personable",
+                "positive"
+            ]
+        ],
+        "ID": 134
+    },
+    {
+        "sentence": "This place has the best interior I have seen anywhere in the northside of W'burg , and will impress whoever you bring there .",
+        "quads": [
+            [
+                "interior",
+                "best",
+                "positive"
+            ],
+            [
+                "place",
+                "impress",
+                "positive"
+            ]
+        ],
+        "ID": 135
+    },
+    {
+        "sentence": "I found the variety of the sashimi plate to be satisfying - fresh and yummy .",
+        "quads": [
+            [
+                "sashimi plate",
+                "satisfying",
+                "positive"
+            ],
+            [
+                "sashimi plate",
+                "fresh",
+                "positive"
+            ],
+            [
+                "sashimi plate",
+                "yummy",
+                "positive"
+            ]
+        ],
+        "ID": 136
+    },
+    {
+        "sentence": "Dahkin also offers prix fixe lunch and buffet .",
+        "quads": [
+            [
+                "prix fixe lunch",
+                "prix",
+                "positive"
+            ],
+            [
+                "buffet",
+                "prix",
+                "positive"
+            ]
+        ],
+        "ID": 137
+    },
+    {
+        "sentence": "The service , however , was a bright flower in a garden .",
+        "quads": [
+            [
+                "service",
+                "bright",
+                "positive"
+            ]
+        ],
+        "ID": 138
+    },
+    {
+        "sentence": "Tried the pad see ew on the recommendation of the last reviewer since it's one of my favorite dishes .",
+        "quads": [
+            [
+                "pad see ew",
+                "Tried",
+                "neutral"
+            ],
+            [
+                "pad see ew",
+                "favorite",
+                "neutral"
+            ],
+            [
+                "dishes",
+                "favorite",
+                "positive"
+            ]
+        ],
+        "ID": 139
+    },
+    {
+        "sentence": "The location is perfect .",
+        "quads": [
+            [
+                "location",
+                "perfect",
+                "positive"
+            ]
+        ],
+        "ID": 140
+    },
+    {
+        "sentence": "The lunch special is an absolute steal .",
+        "quads": [
+            [
+                "lunch special",
+                "steal",
+                "positive"
+            ]
+        ],
+        "ID": 141
+    },
+    {
+        "sentence": "The chicken pot pie is exceptional , the cheeseburger huge and delictable , and the service professional wan warm .",
+        "quads": [
+            [
+                "The chicken pot pie",
+                "exceptional",
+                "positive"
+            ],
+            [
+                "cheeseburger",
+                "huge",
+                "positive"
+            ],
+            [
+                "cheeseburger",
+                "delictable",
+                "positive"
+            ],
+            [
+                "service",
+                "professional",
+                "positive"
+            ],
+            [
+                "service",
+                "warm",
+                "positive"
+            ]
+        ],
+        "ID": 142
+    },
+    {
+        "sentence": "She gets 10 for her excellent service and advice .",
+        "quads": [
+            [
+                "service",
+                "excellent",
+                "positive"
+            ]
+        ],
+        "ID": 143
+    },
+    {
+        "sentence": "The restaurant is a bit noisy but that is something that can be overlooked once you sit down and enjoy a great meal .",
+        "quads": [
+            [
+                "meal",
+                "enjoy",
+                "positive"
+            ],
+            [
+                "meal",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 144
+    },
+    {
+        "sentence": "I have eaten at Saul , many times , the food is always consistently , outrageously good .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 145
+    },
+    {
+        "sentence": "Apparently , the good cook works then .",
+        "quads": [
+            [
+                "cook",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 146
+    },
+    {
+        "sentence": "My steak au poivre was one of the worst I've had .",
+        "quads": [
+            [
+                "steak au poivre",
+                "worst",
+                "negative"
+            ]
+        ],
+        "ID": 147
+    },
+    {
+        "sentence": "Although the tables may be closely situated , the candle-light , food-quality and service overcompensate .",
+        "quads": [
+            [
+                "candle-light",
+                "closely situated",
+                "positive"
+            ],
+            [
+                "food-quality",
+                "overcompensate",
+                "positive"
+            ],
+            [
+                "service",
+                "overcompensate",
+                "positive"
+            ],
+            [
+                "tables",
+                "closely situated",
+                "negative"
+            ]
+        ],
+        "ID": 148
+    },
+    {
+        "sentence": "From the spectacular caviar to the hospitable waitstaff , I felt like royalty and enjoyed every second of it .",
+        "quads": [
+            [
+                "caviar",
+                "spectacular",
+                "positive"
+            ],
+            [
+                "caviar",
+                "enjoyed",
+                "positive"
+            ],
+            [
+                "waitstaff",
+                "hospitable",
+                "positive"
+            ],
+            [
+                "waitstaff",
+                "enjoyed",
+                "positive"
+            ]
+        ],
+        "ID": 149
+    },
+    {
+        "sentence": "Service was excellent , and the AC worked very well too ( thank God , it was hot! ) .",
+        "quads": [
+            [
+                "Service",
+                "excellent",
+                "positive"
+            ],
+            [
+                "AC",
+                "well",
+                "positive"
+            ]
+        ],
+        "ID": 150
+    },
+    {
+        "sentence": "My friend ordered some of their special sushi rolls which had excellent presentation and tasted great !",
+        "quads": [
+            [
+                "sushi rolls",
+                "special",
+                "positive"
+            ],
+            [
+                "sushi rolls",
+                "excellent",
+                "positive"
+            ],
+            [
+                "sushi rolls",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 151
+    },
+    {
+        "sentence": "Although be warned their dinner menu to sit and take out prices are different .",
+        "quads": [
+            [
+                "prices",
+                "different",
+                "neutral"
+            ],
+            [
+                "dinner menu to sit",
+                "warned",
+                "neutral"
+            ]
+        ],
+        "ID": 152
+    },
+    {
+        "sentence": "To celebrate a birthday , three of us went to Mare anticipating great food .",
+        "quads": [
+            [
+                "food",
+                "great",
+                "neutral"
+            ]
+        ],
+        "ID": 153
+    },
+    {
+        "sentence": "The spicy tuna roll was unusually good and the rock shrimp tempura was awesome , great appetizer to share !",
+        "quads": [
+            [
+                "spicy tuna roll",
+                "good",
+                "positive"
+            ],
+            [
+                "rock shrimp tempura",
+                "awesome",
+                "positive"
+            ],
+            [
+                "appetizer",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 154
+    },
+    {
+        "sentence": "Great staff .",
+        "quads": [
+            [
+                "staff",
+                "Great",
+                "positive"
+            ]
+        ],
+        "ID": 155
+    },
+    {
+        "sentence": "To finish off such a delightful dinner experience you must have dessert , especially the White Chocolate Bread Pudding with Gelato and hot chocolate .",
+        "quads": [
+            [
+                "dinner",
+                "delightful",
+                "positive"
+            ]
+        ],
+        "ID": 156
+    },
+    {
+        "sentence": "Great vibe , lots of people .",
+        "quads": [
+            [
+                "vibe",
+                "Great",
+                "positive"
+            ]
+        ],
+        "ID": 157
+    },
+    {
+        "sentence": "Great food and the prices are very reasonable .",
+        "quads": [
+            [
+                "food",
+                "Great",
+                "positive"
+            ],
+            [
+                "prices",
+                "reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 158
+    },
+    {
+        "sentence": "Great food ( spinach and corn dumplings and massamman curry ) , very friendly and no nonsense service and a clean and funky bathroom .",
+        "quads": [
+            [
+                "food",
+                "Great",
+                "positive"
+            ],
+            [
+                "spinach and corn dumplings",
+                "Great",
+                "positive"
+            ],
+            [
+                "service",
+                "friendly",
+                "positive"
+            ],
+            [
+                "service",
+                "nonsense",
+                "positive"
+            ],
+            [
+                "bathroom",
+                "clean",
+                "positive"
+            ],
+            [
+                "bathroom",
+                "funky",
+                "positive"
+            ],
+            [
+                "massamman curry",
+                "friendly",
+                "positive"
+            ]
+        ],
+        "ID": 159
+    },
+    {
+        "sentence": "My chow fun and chow see was really bland and oily .",
+        "quads": [
+            [
+                "chow fun and chow see",
+                "bland",
+                "negative"
+            ],
+            [
+                "chow fun and chow see",
+                "oily",
+                "negative"
+            ]
+        ],
+        "ID": 160
+    },
+    {
+        "sentence": "If you love seafood , you would love this place !",
+        "quads": [
+            [
+                "seafood",
+                "love",
+                "positive"
+            ],
+            [
+                "place",
+                "love",
+                "positive"
+            ]
+        ],
+        "ID": 161
+    },
+    {
+        "sentence": "They charge different prices all the time .",
+        "quads": [
+            [
+                "prices",
+                "different",
+                "negative"
+            ]
+        ],
+        "ID": 162
+    },
+    {
+        "sentence": "In terms of the food itself -- nothing special , we limited ourselves to several appetizers .",
+        "quads": [
+            [
+                "food",
+                "nothing special",
+                "neutral"
+            ],
+            [
+                "appetizers",
+                "limited",
+                "neutral"
+            ]
+        ],
+        "ID": 163
+    },
+    {
+        "sentence": "No dress codes , no attitudes , plenty of comfort companionship , a great place to relax in an always busy Midtown .",
+        "quads": [
+            [
+                "dress codes",
+                "No",
+                "positive"
+            ],
+            [
+                "attitudes",
+                "no",
+                "positive"
+            ],
+            [
+                "place",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 164
+    },
+    {
+        "sentence": "They have a huge selection of different cream cheeses and all of their salads are great .",
+        "quads": [
+            [
+                "cream cheeses",
+                "huge",
+                "positive"
+            ],
+            [
+                "cream cheeses",
+                "different",
+                "positive"
+            ],
+            [
+                "salads",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 165
+    },
+    {
+        "sentence": "I ordered a Chicken Teriyaki dish and found that the chicken was extremely dry .",
+        "quads": [
+            [
+                "Chicken Teriyaki dish",
+                "dry",
+                "negative"
+            ],
+            [
+                "chicken",
+                "dry",
+                "negative"
+            ]
+        ],
+        "ID": 166
+    },
+    {
+        "sentence": "There is no excuse for such lousy service !",
+        "quads": [
+            [
+                "service",
+                "lousy",
+                "negative"
+            ]
+        ],
+        "ID": 167
+    },
+    {
+        "sentence": "So , a little inconsistency there but either way , both pizzas were really good .",
+        "quads": [
+            [
+                "pizzas",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 168
+    },
+    {
+        "sentence": "I had the duck breast special on my last visit and it was incredible .",
+        "quads": [
+            [
+                "duck breast special",
+                "incredible",
+                "positive"
+            ]
+        ],
+        "ID": 169
+    },
+    {
+        "sentence": "These innovators of french indian fusion do a great job of making dishes as interesting as possible while still being accessible .",
+        "quads": [
+            [
+                "french indian fusion",
+                "great",
+                "positive"
+            ],
+            [
+                "dishes",
+                "interesting",
+                "positive"
+            ],
+            [
+                "dishes",
+                "accessible",
+                "positive"
+            ]
+        ],
+        "ID": 170
+    },
+    {
+        "sentence": "night without a reservation , we had to wait at the bar for a little while , but the manager was so nice and made our wait a great experience .",
+        "quads": [
+            [
+                "manager",
+                "nice",
+                "positive"
+            ]
+        ],
+        "ID": 171
+    },
+    {
+        "sentence": "You rarely have to wait for a seat and the currys ( masaman , green , red ) are full of flavor and come super spicy if you ask for it .",
+        "quads": [
+            [
+                "seat",
+                "rarely",
+                "positive"
+            ],
+            [
+                "currys ( masaman, green, red )",
+                "full",
+                "positive"
+            ],
+            [
+                "flavor",
+                "full",
+                "positive"
+            ]
+        ],
+        "ID": 172
+    },
+    {
+        "sentence": "The bar is very well stocked with interesting beers and well priced wines .",
+        "quads": [
+            [
+                "bar",
+                "well stocked",
+                "positive"
+            ],
+            [
+                "beers",
+                "interesting",
+                "positive"
+            ],
+            [
+                "wines",
+                "well priced",
+                "positive"
+            ],
+            [
+                "priced",
+                "well",
+                "positive"
+            ]
+        ],
+        "ID": 173
+    },
+    {
+        "sentence": "The food was good .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 174
+    },
+    {
+        "sentence": "I have enjoyed everything I have ever gotten and the fish is so fresh and always prepared in a great way .",
+        "quads": [
+            [
+                "fish",
+                "fresh",
+                "positive"
+            ],
+            [
+                "fish",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 175
+    },
+    {
+        "sentence": "The place was nice and calm .",
+        "quads": [
+            [
+                "place",
+                "nice",
+                "positive"
+            ],
+            [
+                "place",
+                "calm",
+                "positive"
+            ]
+        ],
+        "ID": 176
+    },
+    {
+        "sentence": "I could have drank 4 glasses of water and still been parched - so watch out .",
+        "quads": [
+            [
+                "glasses of water",
+                "parched",
+                "neutral"
+            ]
+        ],
+        "ID": 177
+    },
+    {
+        "sentence": "When we sat , we got great and fast service .",
+        "quads": [
+            [
+                "service",
+                "great",
+                "positive"
+            ],
+            [
+                "service",
+                "fast",
+                "positive"
+            ]
+        ],
+        "ID": 178
+    },
+    {
+        "sentence": "They forgot a sandwich , didn't include plastic forks , and didn't include pita with the hummus platter .",
+        "quads": [
+            [
+                "sandwich",
+                "forgot",
+                "neutral"
+            ]
+        ],
+        "ID": 179
+    },
+    {
+        "sentence": "The menu is Prix Fixe , so be prepared to spend at least $ 60 per person , but it is Well worth it superb food .",
+        "quads": [
+            [
+                "menu",
+                "Well worth",
+                "negative"
+            ],
+            [
+                "food",
+                "superb",
+                "positive"
+            ],
+            [
+                "Prix Fixe",
+                "Well worth",
+                "neutral"
+            ]
+        ],
+        "ID": 180
+    },
+    {
+        "sentence": "We had the most wonderful waitress .",
+        "quads": [
+            [
+                "waitress",
+                "wonderful",
+                "positive"
+            ]
+        ],
+        "ID": 181
+    },
+    {
+        "sentence": "Decor is nice though service can be spotty .",
+        "quads": [
+            [
+                "Decor",
+                "nice",
+                "positive"
+            ],
+            [
+                "service",
+                "spotty",
+                "negative"
+            ]
+        ],
+        "ID": 182
+    },
+    {
+        "sentence": "The blond wood decor is very soothing , the premium sake is excellent and the service is great .",
+        "quads": [
+            [
+                "blond wood decor",
+                "soothing",
+                "positive"
+            ],
+            [
+                "sake",
+                "excellent",
+                "positive"
+            ],
+            [
+                "service",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 183
+    },
+    {
+        "sentence": "Your money could easily be better spent elsewhere ( Anywhere ) .",
+        "quads": [
+            [
+                "money",
+                "better",
+                "neutral"
+            ]
+        ],
+        "ID": 184
+    },
+    {
+        "sentence": "Try the Pad Se-Ew or Chicken with Cashew Nuts for a memorable and repeatable experience .",
+        "quads": [
+            [
+                "Pad Se-Ew",
+                "Try",
+                "positive"
+            ],
+            [
+                "Pad Se-Ew",
+                "memorable",
+                "positive"
+            ],
+            [
+                "Pad Se-Ew",
+                "repeatable",
+                "positive"
+            ],
+            [
+                "Chicken with Cashew Nuts",
+                "Try",
+                "positive"
+            ],
+            [
+                "Chicken with Cashew Nuts",
+                "memorable",
+                "positive"
+            ],
+            [
+                "Chicken with Cashew Nuts",
+                "repeatable",
+                "positive"
+            ]
+        ],
+        "ID": 185
+    },
+    {
+        "sentence": "It's just O .K . pizza .",
+        "quads": [
+            [
+                "pizza",
+                "O.K.",
+                "neutral"
+            ]
+        ],
+        "ID": 186
+    },
+    {
+        "sentence": "What I didn't like was how the food came right after it was ordered .",
+        "quads": [
+            [
+                "food",
+                "didn't like",
+                "negative"
+            ]
+        ],
+        "ID": 187
+    },
+    {
+        "sentence": "The best part of the experience was knowing that the manager ( a bubbly , friendly young woman with a great smile ) truly cared about how we were doing .",
+        "quads": [
+            [
+                "manager",
+                "bubbly",
+                "positive"
+            ],
+            [
+                "manager",
+                "friendly young",
+                "positive"
+            ]
+        ],
+        "ID": 188
+    },
+    {
+        "sentence": "one of the best Chicken Tikka Masala .",
+        "quads": [
+            [
+                "Chicken Tikka Masala",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 189
+    },
+    {
+        "sentence": "The corned beef and pastrami are excellent , much less fatty than those big tourist places around Times Square .",
+        "quads": [
+            [
+                "corned beef",
+                "excellent",
+                "positive"
+            ],
+            [
+                "corned beef",
+                "less fatty",
+                "positive"
+            ],
+            [
+                "pastrami",
+                "excellent",
+                "positive"
+            ],
+            [
+                "pastrami",
+                "less fatty",
+                "positive"
+            ]
+        ],
+        "ID": 190
+    },
+    {
+        "sentence": "The pizza is overpriced and soggy .",
+        "quads": [
+            [
+                "pizza",
+                "overpriced",
+                "negative"
+            ],
+            [
+                "pizza",
+                "soggy",
+                "negative"
+            ]
+        ],
+        "ID": 191
+    },
+    {
+        "sentence": "If you've ever been along the river in Weehawken you have an idea of the top of view the chart house has to offer .",
+        "quads": [
+            [
+                "view",
+                "top",
+                "positive"
+            ]
+        ],
+        "ID": 192
+    },
+    {
+        "sentence": "Downstairs lounge is always a good attraction .",
+        "quads": [
+            [
+                "Downstairs lounge",
+                "good attraction",
+                "positive"
+            ]
+        ],
+        "ID": 193
+    },
+    {
+        "sentence": "One of us actually liked the expresso - that's it .",
+        "quads": [
+            [
+                "expresso",
+                "liked",
+                "positive"
+            ]
+        ],
+        "ID": 194
+    },
+    {
+        "sentence": "The food was just OK , I would never go back .",
+        "quads": [
+            [
+                "food",
+                "OK",
+                "neutral"
+            ]
+        ],
+        "ID": 195
+    },
+    {
+        "sentence": "Ummm . . . the beer was cold .",
+        "quads": [
+            [
+                "beer",
+                "cold",
+                "positive"
+            ]
+        ],
+        "ID": 196
+    },
+    {
+        "sentence": "I am happy i did the food was awesome .",
+        "quads": [
+            [
+                "food",
+                "awesome",
+                "positive"
+            ]
+        ],
+        "ID": 197
+    },
+    {
+        "sentence": "We ordered the chicken casserole , but what we got were a few small pieces of chicken , all dark meat and on the bone .",
+        "quads": [
+            [
+                "chicken",
+                "few",
+                "negative"
+            ],
+            [
+                "meat",
+                "dark",
+                "negative"
+            ]
+        ],
+        "ID": 198
+    },
+    {
+        "sentence": "I recommend the jelly fish , drunken chicken and the soupy dumplings , certainly the stir fry blue crab .",
+        "quads": [
+            [
+                "jelly fish",
+                "recommend",
+                "positive"
+            ],
+            [
+                "drunken chicken",
+                "recommend",
+                "positive"
+            ],
+            [
+                "soupy dumplings",
+                "recommend",
+                "positive"
+            ],
+            [
+                "stir fry blue crab",
+                "recommend",
+                "positive"
+            ]
+        ],
+        "ID": 199
+    },
+    {
+        "sentence": "If you don't mind pre-sliced low quality fish , unfriendly staff and a sushi chef that looks like he is miserable then this is your place .",
+        "quads": [
+            [
+                "fish",
+                "low quality",
+                "negative"
+            ],
+            [
+                "staff",
+                "unfriendly",
+                "negative"
+            ],
+            [
+                "sushi chef",
+                "miserable",
+                "negative"
+            ]
+        ],
+        "ID": 200
+    },
+    {
+        "sentence": "The pesto pizza was excellent , thin-crust pizza with a nice amount of spicy Italian cheese that I'd never heard of before .",
+        "quads": [
+            [
+                "pesto pizza",
+                "excellent",
+                "positive"
+            ],
+            [
+                "Italian cheese",
+                "nice",
+                "positive"
+            ],
+            [
+                "Italian cheese",
+                "spicy",
+                "positive"
+            ]
+        ],
+        "ID": 201
+    },
+    {
+        "sentence": "Delicate spices , onions , eggs and a kick-ass roti .",
+        "quads": [
+            [
+                "spices",
+                "Delicate",
+                "positive"
+            ],
+            [
+                "onions",
+                "Delicate",
+                "positive"
+            ],
+            [
+                "eggs",
+                "Delicate",
+                "positive"
+            ],
+            [
+                "roti",
+                "kick-ass",
+                "positive"
+            ]
+        ],
+        "ID": 202
+    },
+    {
+        "sentence": "Incredible food at a very agreeable price brings me back just about every other day to this authentic Thai restaurant .",
+        "quads": [
+            [
+                "food",
+                "Incredible",
+                "positive"
+            ],
+            [
+                "price",
+                "agreeable",
+                "positive"
+            ]
+        ],
+        "ID": 203
+    },
+    {
+        "sentence": "This was the worst dining experience I've ever had .",
+        "quads": [
+            [
+                "dining experience",
+                "worst",
+                "negative"
+            ]
+        ],
+        "ID": 204
+    },
+    {
+        "sentence": "Food was okay , nothing great .",
+        "quads": [
+            [
+                "Food",
+                "okay",
+                "neutral"
+            ],
+            [
+                "Food",
+                "nothing great",
+                "neutral"
+            ]
+        ],
+        "ID": 205
+    },
+    {
+        "sentence": "The bread is the soft paratha bread ( unlike the plain bread they use in Calcutta ) , and the stuffing is tandoori styled and very flavorful .",
+        "quads": [
+            [
+                "paratha bread",
+                "soft",
+                "positive"
+            ],
+            [
+                "bread",
+                "plain",
+                "negative"
+            ],
+            [
+                "stuffing",
+                "styled",
+                "positive"
+            ],
+            [
+                "stuffing",
+                "flavorful",
+                "positive"
+            ],
+            [
+                "tandoori",
+                "styled",
+                "positive"
+            ]
+        ],
+        "ID": 206
+    },
+    {
+        "sentence": "The food however , is what one might expect .",
+        "quads": [
+            [
+                "food",
+                "expect",
+                "neutral"
+            ]
+        ],
+        "ID": 207
+    },
+    {
+        "sentence": "Food is average , and I would say even the chain restaurant Baluchi's tastes better .",
+        "quads": [
+            [
+                "Food",
+                "average",
+                "neutral"
+            ]
+        ],
+        "ID": 208
+    },
+    {
+        "sentence": "The place is small and cramped but the food is fantastic .",
+        "quads": [
+            [
+                "place",
+                "small",
+                "negative"
+            ],
+            [
+                "place",
+                "cramped",
+                "negative"
+            ],
+            [
+                "food",
+                "fantastic",
+                "positive"
+            ]
+        ],
+        "ID": 209
+    },
+    {
+        "sentence": "The food is tasty and portion sizes are appropriate .",
+        "quads": [
+            [
+                "food",
+                "tasty",
+                "positive"
+            ],
+            [
+                "portion sizes",
+                "appropriate",
+                "positive"
+            ]
+        ],
+        "ID": 210
+    },
+    {
+        "sentence": "The bartender on my most recent visit was so incredibly rude that I will never go back .",
+        "quads": [
+            [
+                "bartender",
+                "rude",
+                "negative"
+            ]
+        ],
+        "ID": 211
+    },
+    {
+        "sentence": "you can actually get 2 salads worth if u take it home and add it to some lettuce !",
+        "quads": [
+            [
+                "salads",
+                "worth",
+                "negative"
+            ]
+        ],
+        "ID": 212
+    },
+    {
+        "sentence": "The ambience is very romantic and definitely a good place to bring a date .",
+        "quads": [
+            [
+                "ambience",
+                "romantic",
+                "positive"
+            ],
+            [
+                "place",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 213
+    },
+    {
+        "sentence": "It is far more popular as a bar than as a restaurant , with only a few tables and the waiter being the bartender , but we greatly enjoyed the unobtrusive atmosphere .",
+        "quads": [
+            [
+                "bar",
+                "popular",
+                "positive"
+            ],
+            [
+                "tables",
+                "few",
+                "negative"
+            ],
+            [
+                "atmosphere",
+                "enjoyed",
+                "positive"
+            ],
+            [
+                "atmosphere",
+                "unobtrusive",
+                "positive"
+            ]
+        ],
+        "ID": 214
+    },
+    {
+        "sentence": "There are much better places in NY with better prices .",
+        "quads": [
+            [
+                "prices",
+                "better",
+                "negative"
+            ]
+        ],
+        "ID": 215
+    },
+    {
+        "sentence": "The ambience is very calm and quiet .",
+        "quads": [
+            [
+                "ambience",
+                "calm",
+                "positive"
+            ]
+        ],
+        "ID": 216
+    },
+    {
+        "sentence": "Both times I was extremely dissappointed by the service , which was boarderline rude .",
+        "quads": [
+            [
+                "service",
+                "dissappointed",
+                "negative"
+            ],
+            [
+                "service",
+                "rude",
+                "negative"
+            ]
+        ],
+        "ID": 217
+    },
+    {
+        "sentence": "Considering their price of $ 6 .25 for lunch special , the dish was ridiculously small .",
+        "quads": [
+            [
+                "dish",
+                "ridiculously small",
+                "negative"
+            ]
+        ],
+        "ID": 218
+    },
+    {
+        "sentence": "The food was pretty traditional but it was hot and good with large portions .",
+        "quads": [
+            [
+                "food",
+                "traditional",
+                "positive"
+            ],
+            [
+                "food",
+                "hot",
+                "positive"
+            ],
+            [
+                "food",
+                "good",
+                "positive"
+            ],
+            [
+                "portions",
+                "large",
+                "positive"
+            ]
+        ],
+        "ID": 219
+    },
+    {
+        "sentence": "They were very abrupt with me when I called and actually claimed the food was late because they were out of rice .",
+        "quads": [
+            [
+                "food",
+                "late",
+                "negative"
+            ],
+            [
+                "rice",
+                "out of",
+                "neutral"
+            ]
+        ],
+        "ID": 220
+    },
+    {
+        "sentence": "Service is extraordinary , yet not overbearing , and the decor brings a taste of trendy SoHo into Queens .",
+        "quads": [
+            [
+                "Service",
+                "extraordinary",
+                "positive"
+            ],
+            [
+                "Service",
+                "not overbearing",
+                "positive"
+            ],
+            [
+                "decor",
+                "trendy",
+                "positive"
+            ]
+        ],
+        "ID": 221
+    },
+    {
+        "sentence": "A restaurant that doesn't try to do anything except serve great food with great service in a pleasant atmosphere .",
+        "quads": [
+            [
+                "food",
+                "great",
+                "positive"
+            ],
+            [
+                "service",
+                "great",
+                "positive"
+            ],
+            [
+                "atmosphere",
+                "pleasant",
+                "positive"
+            ]
+        ],
+        "ID": 222
+    },
+    {
+        "sentence": "Their sake martini is wonderful .",
+        "quads": [
+            [
+                "sake martini",
+                "wonderful",
+                "positive"
+            ]
+        ],
+        "ID": 223
+    },
+    {
+        "sentence": "The service is friendly , if not the most prompt in the world , the food is great , and the prices , while not cheap , won't put your wallet out of commission .",
+        "quads": [
+            [
+                "service",
+                "friendly",
+                "positive"
+            ],
+            [
+                "food",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 224
+    },
+    {
+        "sentence": "Best drumsticks over rice and sour spicy soup in town !",
+        "quads": [
+            [
+                "drumsticks over rice",
+                "Best",
+                "positive"
+            ],
+            [
+                "sour spicy soup",
+                "Best",
+                "positive"
+            ]
+        ],
+        "ID": 225
+    },
+    {
+        "sentence": "And it all comes at a very reasonable price ( congee , noodles , and rice dishes are no more than $ 3-6 each ) .",
+        "quads": [
+            [
+                "price",
+                "reasonable",
+                "positive"
+            ],
+            [
+                "congee",
+                "reasonable",
+                "neutral"
+            ],
+            [
+                "noodles",
+                "reasonable",
+                "neutral"
+            ],
+            [
+                "rice dishes",
+                "reasonable",
+                "neutral"
+            ]
+        ],
+        "ID": 226
+    },
+    {
+        "sentence": "Overall I was impressed and will return , it's a great QPR ( Quality to Price Ratio ) .",
+        "quads": [
+            [
+                "Price",
+                "great",
+                "positive"
+            ],
+            [
+                "Quality",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 227
+    },
+    {
+        "sentence": "By far the best salad I have had in a fast food restaurant .",
+        "quads": [
+            [
+                "salad",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 228
+    },
+    {
+        "sentence": "Unlike HH up the block , this place actually gives you hearty and hot bagels this town is known for .",
+        "quads": [
+            [
+                "bagels",
+                "hearty",
+                "positive"
+            ],
+            [
+                "bagels",
+                "hot",
+                "positive"
+            ]
+        ],
+        "ID": 229
+    },
+    {
+        "sentence": "What generous portions !",
+        "quads": [
+            [
+                "portions",
+                "generous",
+                "positive"
+            ]
+        ],
+        "ID": 230
+    },
+    {
+        "sentence": "The wine the service was very good too .",
+        "quads": [
+            [
+                "wine",
+                "good",
+                "positive"
+            ],
+            [
+                "service",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 231
+    },
+    {
+        "sentence": "So , the menu is written in chalk above your head and it all sounds delicious .",
+        "quads": [
+            [
+                "menu",
+                "delicious",
+                "neutral"
+            ]
+        ],
+        "ID": 232
+    },
+    {
+        "sentence": "I have been there many times , and food is good and consistent .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ],
+            [
+                "food",
+                "consistent",
+                "positive"
+            ]
+        ],
+        "ID": 233
+    },
+    {
+        "sentence": "The meat dishes were only so-so .",
+        "quads": [
+            [
+                "meat dishes",
+                "so-so",
+                "neutral"
+            ]
+        ],
+        "ID": 234
+    },
+    {
+        "sentence": "The menu consisted of standard brassiere food , better then places like Balthazar etc .",
+        "quads": [
+            [
+                "brassiere food",
+                "standard",
+                "positive"
+            ],
+            [
+                "brassiere food",
+                "better",
+                "positive"
+            ]
+        ],
+        "ID": 235
+    },
+    {
+        "sentence": "The service is always bad though , don't expect much of anything from your server , and I would not recommend bringing a date here either .",
+        "quads": [
+            [
+                "service",
+                "bad",
+                "negative"
+            ]
+        ],
+        "ID": 236
+    },
+    {
+        "sentence": "The sushi is also great !",
+        "quads": [
+            [
+                "sushi",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 237
+    },
+    {
+        "sentence": "From the complimentary chef app of a delicate butternut squash ravioli in a delicious truffle sauce to an amazing buttery and tender langostine entree to a dessert that I can't remember because of the fabulous Cakebread Cabernet we were drinking -- the whole evening was amazing .",
+        "quads": [
+            [
+                "chef app",
+                "complimentary",
+                "positive"
+            ],
+            [
+                "delicate butternut squash ravioli in a delicious truffle sauce",
+                "delicate",
+                "positive"
+            ],
+            [
+                "buttery and tender langostine entree",
+                "amazing",
+                "positive"
+            ],
+            [
+                "Cakebread Cabernet",
+                "fabulous",
+                "positive"
+            ]
+        ],
+        "ID": 238
+    },
+    {
+        "sentence": "The makhani was OK -- the korma was bland .",
+        "quads": [
+            [
+                "makhani",
+                "OK",
+                "neutral"
+            ],
+            [
+                "korma",
+                "bland",
+                "negative"
+            ]
+        ],
+        "ID": 239
+    },
+    {
+        "sentence": "Service was very friendly .",
+        "quads": [
+            [
+                "Service",
+                "friendly",
+                "positive"
+            ]
+        ],
+        "ID": 240
+    },
+    {
+        "sentence": "We actually left hungry and went across the street to Wo Hop at 15 Mott street for some good chinese food .",
+        "quads": [
+            [
+                "chinese food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 241
+    },
+    {
+        "sentence": "I have known about this secret for the last 13 years , Emilio ( the Godfather ) has continued to serve food and wine for the gods at mortal prices .",
+        "quads": [
+            [
+                "prices",
+                "mortal",
+                "positive"
+            ]
+        ],
+        "ID": 242
+    },
+    {
+        "sentence": "And the bill was outrageous .",
+        "quads": [
+            [
+                "bill",
+                "outrageous",
+                "negative"
+            ]
+        ],
+        "ID": 243
+    },
+    {
+        "sentence": "Kind , attentive wait staff .",
+        "quads": [
+            [
+                "wait staff",
+                "Kind",
+                "positive"
+            ],
+            [
+                "wait staff",
+                "attentive",
+                "positive"
+            ]
+        ],
+        "ID": 244
+    },
+    {
+        "sentence": "The food is authentic Italian - delicious !",
+        "quads": [
+            [
+                "food",
+                "authentic Italian",
+                "positive"
+            ],
+            [
+                "food",
+                "delicious",
+                "positive"
+            ]
+        ],
+        "ID": 245
+    },
+    {
+        "sentence": "It was like the servers forgot that they actually worked there and instead wanted to hang out and be cool .",
+        "quads": [
+            [
+                "servers",
+                "forgot",
+                "negative"
+            ]
+        ],
+        "ID": 246
+    },
+    {
+        "sentence": "The service is good and ambience is good for a date or group outing .",
+        "quads": [
+            [
+                "service",
+                "good",
+                "positive"
+            ],
+            [
+                "ambience",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 247
+    },
+    {
+        "sentence": "This restaurant is a wonderful place to go many times and it is reasonably priced .",
+        "quads": [
+            [
+                "priced",
+                "reasonably",
+                "positive"
+            ]
+        ],
+        "ID": 248
+    },
+    {
+        "sentence": "Went on a 3 day oyster binge , with Fish bringing up the closing , and I am so glad this was the place it O trip ended , because it was so great !",
+        "quads": [
+            [
+                "place",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 249
+    },
+    {
+        "sentence": "If you are looking for a good quality , cheap eats - this is the place .",
+        "quads": [
+            [
+                "quality",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 250
+    },
+    {
+        "sentence": "Never in my life did I think that I could be satisfied both in taste and in quantity for $ 3 .00 in NYC .",
+        "quads": [
+            [
+                "taste",
+                "satisfied",
+                "positive"
+            ],
+            [
+                "quantity",
+                "satisfied",
+                "positive"
+            ]
+        ],
+        "ID": 251
+    },
+    {
+        "sentence": "The main course had an average portion , and was decent overall .",
+        "quads": [
+            [
+                "main course",
+                "decent",
+                "positive"
+            ],
+            [
+                "portion",
+                "average",
+                "neutral"
+            ]
+        ],
+        "ID": 252
+    },
+    {
+        "sentence": "20 minutes for our reservation but it gave us time to have a few cocktails and enjoy our surroundings and each other .",
+        "quads": [
+            [
+                "surroundings",
+                "enjoy",
+                "positive"
+            ]
+        ],
+        "ID": 253
+    },
+    {
+        "sentence": "Waitstaff is great , very attentive .",
+        "quads": [
+            [
+                "Waitstaff",
+                "great",
+                "positive"
+            ],
+            [
+                "Waitstaff",
+                "attentive",
+                "positive"
+            ]
+        ],
+        "ID": 254
+    },
+    {
+        "sentence": "Coming from Boston this place is like Emma's Pizza in Kendall Square in Cambridge ( although they have more funky toppings!  )",
+        "quads": [
+            [
+                "toppings",
+                "funky",
+                "positive"
+            ]
+        ],
+        "ID": 255
+    },
+    {
+        "sentence": "The space is nice but when we order our drink we were in for a surprise .",
+        "quads": [
+            [
+                "space",
+                "nice",
+                "positive"
+            ],
+            [
+                "drink",
+                "surprise",
+                "negative"
+            ]
+        ],
+        "ID": 256
+    },
+    {
+        "sentence": "The price very reasonable .",
+        "quads": [
+            [
+                "price",
+                "reasonable",
+                "positive"
+            ]
+        ],
+        "ID": 257
+    },
+    {
+        "sentence": "The waiters are sweet , the food is tasty and the bill is never too large .",
+        "quads": [
+            [
+                "waiters",
+                "sweet",
+                "positive"
+            ],
+            [
+                "food",
+                "tasty",
+                "positive"
+            ],
+            [
+                "bill",
+                "never too large",
+                "positive"
+            ]
+        ],
+        "ID": 258
+    },
+    {
+        "sentence": "The flavors robust and subtle .",
+        "quads": [
+            [
+                "flavors",
+                "robust",
+                "positive"
+            ],
+            [
+                "flavors",
+                "subtle",
+                "positive"
+            ]
+        ],
+        "ID": 259
+    },
+    {
+        "sentence": "This is such a lovely , peaceful place to eat outside .",
+        "quads": [
+            [
+                "place",
+                "lovely",
+                "positive"
+            ],
+            [
+                "place",
+                "peaceful",
+                "positive"
+            ]
+        ],
+        "ID": 260
+    },
+    {
+        "sentence": "Oh , but wait , we were out of drinks ( which were also delightfully overpriced ) .",
+        "quads": [
+            [
+                "drinks",
+                "overpriced",
+                "negative"
+            ]
+        ],
+        "ID": 261
+    },
+    {
+        "sentence": "The service is fantastic .",
+        "quads": [
+            [
+                "service",
+                "fantastic",
+                "positive"
+            ]
+        ],
+        "ID": 262
+    },
+    {
+        "sentence": "The garlic mashed potatoes are hands down the best in the city !",
+        "quads": [
+            [
+                "garlic mashed potatoes",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 263
+    },
+    {
+        "sentence": "The lamb meat was under-cooked and EXTRMELY CHEWY .",
+        "quads": [
+            [
+                "lamb meat",
+                "under-cooked",
+                "negative"
+            ]
+        ],
+        "ID": 264
+    },
+    {
+        "sentence": "Over time , the food quality has decreased substantially , it is a lot less crowded than it used to , and the service must definitely be part of the reason .",
+        "quads": [
+            [
+                "food quality",
+                "decreased",
+                "negative"
+            ]
+        ],
+        "ID": 265
+    },
+    {
+        "sentence": "Killer Sushi !",
+        "quads": [
+            [
+                "Sushi",
+                "Killer",
+                "positive"
+            ]
+        ],
+        "ID": 266
+    },
+    {
+        "sentence": "Plus they made a perfect martini .",
+        "quads": [
+            [
+                "martini",
+                "perfect",
+                "positive"
+            ]
+        ],
+        "ID": 267
+    },
+    {
+        "sentence": "Furthermore , the rice had no seasoning , so the sushi was bland and disgusting .",
+        "quads": [
+            [
+                "rice",
+                "no seasoning",
+                "negative"
+            ],
+            [
+                "sushi",
+                "bland",
+                "negative"
+            ],
+            [
+                "sushi",
+                "disgusting",
+                "negative"
+            ],
+            [
+                "seasoning",
+                "no",
+                "negative"
+            ]
+        ],
+        "ID": 268
+    },
+    {
+        "sentence": "Winnie and her staff are the best crew you can find serving you .",
+        "quads": [
+            [
+                "crew",
+                "best",
+                "positive"
+            ],
+            [
+                "staff",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 269
+    },
+    {
+        "sentence": "If it isn't for the food ( A+++ ) , it must be the service or the ambience .",
+        "quads": [
+            [
+                "food",
+                "( A+++ )",
+                "positive"
+            ]
+        ],
+        "ID": 270
+    },
+    {
+        "sentence": "This place has the best Chinese style BBQ ribs in the city .",
+        "quads": [
+            [
+                "BBQ ribs",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 271
+    },
+    {
+        "sentence": "$ 6 and there is much tasty food , all of it fresh and continually refilled .",
+        "quads": [
+            [
+                "food",
+                "tasty",
+                "positive"
+            ],
+            [
+                "food",
+                "fresh",
+                "positive"
+            ],
+            [
+                "food",
+                "refilled",
+                "positive"
+            ]
+        ],
+        "ID": 272
+    },
+    {
+        "sentence": "Just straight up cheap , good food .",
+        "quads": [
+            [
+                "food",
+                "cheap",
+                "positive"
+            ],
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 273
+    },
+    {
+        "sentence": "Seating is ok even though sometimes there's alot of people .",
+        "quads": [
+            [
+                "Seating",
+                "ok",
+                "neutral"
+            ]
+        ],
+        "ID": 274
+    },
+    {
+        "sentence": "As a long-time patron of Mamoun's , I always figured that I had found the best late night food spot in the city .",
+        "quads": [
+            [
+                "food spot",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 275
+    },
+    {
+        "sentence": "I like the somosas , chai , and the chole , but the dhosas and dhal were kinda disappointing .",
+        "quads": [
+            [
+                "somosas",
+                "like",
+                "positive"
+            ],
+            [
+                "chai",
+                "like",
+                "positive"
+            ],
+            [
+                "chole",
+                "like",
+                "positive"
+            ],
+            [
+                "dhosas",
+                "disappointing",
+                "negative"
+            ],
+            [
+                "dhal",
+                "disappointing",
+                "negative"
+            ]
+        ],
+        "ID": 276
+    },
+    {
+        "sentence": "Yeah , sometimes the service can be slow .",
+        "quads": [
+            [
+                "service",
+                "slow",
+                "negative"
+            ]
+        ],
+        "ID": 277
+    },
+    {
+        "sentence": "The service was attentive without being overbearing and each dish we tried was wonderful from the spring rolls to the cod with pineapple tempura .",
+        "quads": [
+            [
+                "service",
+                "attentive without being overbearing",
+                "positive"
+            ],
+            [
+                "dish",
+                "wonderful",
+                "positive"
+            ],
+            [
+                "spring rolls",
+                "wonderful",
+                "positive"
+            ],
+            [
+                "cod with pineapple tempura",
+                "wonderful",
+                "positive"
+            ]
+        ],
+        "ID": 278
+    },
+    {
+        "sentence": "I would not have been so disappointed with the portions if the qualities were good enough to make up for it , but they were not !",
+        "quads": [
+            [
+                "portions",
+                "disappointed",
+                "negative"
+            ],
+            [
+                "qualities",
+                "good",
+                "negative"
+            ]
+        ],
+        "ID": 279
+    },
+    {
+        "sentence": "All the desserts the group tried got favorable reviews .",
+        "quads": [
+            [
+                "desserts",
+                "favorable",
+                "positive"
+            ]
+        ],
+        "ID": 280
+    },
+    {
+        "sentence": "Wonderful strawberry daiquiries as well !",
+        "quads": [
+            [
+                "strawberry daiquiries",
+                "Wonderful",
+                "positive"
+            ]
+        ],
+        "ID": 281
+    },
+    {
+        "sentence": "When I saw that their website had a link to da Ciro in Napoli , I knew there was going to be good pizza !",
+        "quads": [
+            [
+                "pizza",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 282
+    },
+    {
+        "sentence": "And their prices are very high - they actually think that they can get away with charging such prices for such terrible food and service !",
+        "quads": [
+            [
+                "prices",
+                "high",
+                "negative"
+            ],
+            [
+                "food",
+                "terrible",
+                "negative"
+            ],
+            [
+                "service",
+                "terrible",
+                "negative"
+            ]
+        ],
+        "ID": 283
+    },
+    {
+        "sentence": "Great spot , whether looking for a couple of drinks or quiet dinner .",
+        "quads": [
+            [
+                "dinner",
+                "quiet",
+                "positive"
+            ],
+            [
+                "spot",
+                "Great",
+                "positive"
+            ]
+        ],
+        "ID": 284
+    },
+    {
+        "sentence": "Just stick with the small dishes !",
+        "quads": [
+            [
+                "dishes",
+                "small",
+                "negative"
+            ]
+        ],
+        "ID": 285
+    },
+    {
+        "sentence": "both are very reasonably priced ( around $ 8 for dinner and $ 5 for lunch ) , and are delicious and filling .",
+        "quads": [
+            [
+                "priced",
+                "reasonably",
+                "positive"
+            ],
+            [
+                "dinner",
+                "delicious",
+                "positive"
+            ],
+            [
+                "dinner",
+                "filling",
+                "positive"
+            ],
+            [
+                "lunch",
+                "delicious",
+                "positive"
+            ],
+            [
+                "lunch",
+                "filling",
+                "positive"
+            ]
+        ],
+        "ID": 286
+    },
+    {
+        "sentence": "My boyfriend ate tuna and it was cooked perfectly !",
+        "quads": [
+            [
+                "tuna",
+                "perfectly",
+                "positive"
+            ]
+        ],
+        "ID": 287
+    },
+    {
+        "sentence": "great eats , good times .",
+        "quads": [
+            [
+                "eats",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 288
+    },
+    {
+        "sentence": "The food was delicious , the atmosphere was relaxed , and we have now adopted Plate 347 as our Secret on Second !",
+        "quads": [
+            [
+                "food",
+                "delicious",
+                "positive"
+            ],
+            [
+                "atmosphere",
+                "relaxed",
+                "positive"
+            ]
+        ],
+        "ID": 289
+    },
+    {
+        "sentence": "The food is good , I can't lie .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 290
+    },
+    {
+        "sentence": "great food , lt's of it , more then one person can eat !",
+        "quads": [
+            [
+                "food",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 291
+    },
+    {
+        "sentence": "Really tasty spring rolls and noodles for a good price though .",
+        "quads": [
+            [
+                "spring rolls",
+                "tasty",
+                "positive"
+            ],
+            [
+                "noodles",
+                "tasty",
+                "positive"
+            ],
+            [
+                "price",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 292
+    },
+    {
+        "sentence": "Little Tonino's is just awesome , our favorite delivery place in Kennsington , honestly the best Gnochi I have ever had !",
+        "quads": [
+            [
+                "Gnochi",
+                "best",
+                "positive"
+            ]
+        ],
+        "ID": 293
+    },
+    {
+        "sentence": "INCREDIBLY POOR SERVICE AN FOOD QUALITY AT EXORBITANT PRICES .",
+        "quads": [
+            [
+                "SERVICE",
+                "POOR",
+                "negative"
+            ],
+            [
+                "FOOD QUALITY",
+                "POOR",
+                "negative"
+            ],
+            [
+                "PRICES",
+                "EXORBITANT",
+                "negative"
+            ]
+        ],
+        "ID": 294
+    },
+    {
+        "sentence": "I have been about 4 times and have always had a great meal .",
+        "quads": [
+            [
+                "meal",
+                "great",
+                "positive"
+            ]
+        ],
+        "ID": 295
+    },
+    {
+        "sentence": "The wine and cheese plate are plentiful and can't wait to try the fondue or table grilling .",
+        "quads": [
+            [
+                "wine",
+                "plentiful",
+                "positive"
+            ],
+            [
+                "cheese",
+                "plentiful",
+                "positive"
+            ]
+        ],
+        "ID": 296
+    },
+    {
+        "sentence": "THE BIG COMPLAINT : NO TOASTING AVAILABLE .",
+        "quads": [
+            [
+                "TOASTING",
+                "COMPLAINT :",
+                "negative"
+            ]
+        ],
+        "ID": 297
+    },
+    {
+        "sentence": "No you're going to go back because the food was good .",
+        "quads": [
+            [
+                "food",
+                "good",
+                "positive"
+            ]
+        ],
+        "ID": 298
+    },
+    {
+        "sentence": "The fish is fresh and each piece is sliced to perfection and seasoned by the sushi chef ( usually with a little fresh wasabi and soy sauce but also sometimes with some sea salt ) .",
+        "quads": [
+            [
+                "fish",
+                "fresh",
+                "positive"
+            ],
+            [
+                "sushi chef",
+                "seasoned",
+                "positive"
+            ],
+            [
+                "wasabi",
+                "fresh",
+                "positive"
+            ]
+        ],
+        "ID": 299
+    },
+    {
+        "sentence": "Veal Parmigana - Better than Patsy's !",
+        "quads": [
+            [
+                "Veal Parmigana",
+                "Better",
+                "positive"
+            ]
+        ],
+        "ID": 300
+    },
+    {
+        "sentence": "Went to Ottimo and was expecting outstanding pizza ( as I love La Pizza Fresca ) .",
+        "quads": [
+            [
+                "pizza",
+                "outstanding",
+                "neutral"
+            ]
+        ],
+        "ID": 301
+    },
+    {
+        "sentence": "Our tiny table for two ( dinner plates hung over edge ) was right in the middle of one of the lanes of waiter traffic .",
+        "quads": [
+            [
+                "table",
+                "tiny",
+                "negative"
+            ]
+        ],
+        "ID": 302
+    },
+    {
+        "sentence": "Sake collection was excellent ( Try Nanbu Bijin ) , but pricey .",
+        "quads": [
+            [
+                "Nanbu Bijin",
+                "Try",
+                "positive"
+            ]
+        ],
+        "ID": 303
+    },
+    {
+        "sentence": "A wonderful place !",
+        "quads": [
+            [
+                "place",
+                "wonderful",
+                "positive"
+            ]
+        ],
+        "ID": 304
+    },
+    {
+        "sentence": "Kind of a small place but I guess if they are not too busy might be able to fit a group or kids .",
+        "quads": [
+            [
+                "place",
+                "small",
+                "negative"
+            ]
+        ],
+        "ID": 305
+    },
+    {
+        "sentence": "We also ordered two hot dogs thinking they would be pretty good since there is a whole section on the menu devoted to them .",
+        "quads": [
+            [
+                "hot dogs",
+                "good",
+                "neutral"
+            ]
+        ],
+        "ID": 306
+    },
+    {
+        "sentence": "If you like the food and the value you get from some of Chinatown restaurants , this is not the place for you .",
+        "quads": [
+            [
+                "food",
+                "like",
+                "neutral"
+            ],
+            [
+                "value",
+                "like",
+                "neutral"
+            ]
+        ],
+        "ID": 307
+    },
+    {
+        "sentence": "The restaraurant is very small so reservations are a must .",
+        "quads": [
+            [
+                "reservations",
+                "must",
+                "neutral"
+            ]
+        ],
+        "ID": 308
+    },
+    {
+        "sentence": "The service was typical short-order , dinner type .",
+        "quads": [
+            [
+                "service",
+                "typical",
+                "neutral"
+            ]
+        ],
+        "ID": 309
+    }
+]

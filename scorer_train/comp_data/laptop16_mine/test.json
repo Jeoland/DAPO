@@ -1,0 +1,3302 @@
+﻿[
+    {
+        "sentence": "i would definitely recommend this to anyone looking for a dependable computer at a cheap price.",
+        "quad_seq": [
+            " <pos> computer <opinion> dependable <pos> computer <opinion> cheap",
+            " <pos> computer <opinion> recommend <pos> computer <opinion> reliable <pos> computer <opinion> cheap",
+            " <pos> computer <opinion> recommend <pos> computer <opinion> dependable <pos> computer <opinion> cheap",
+            " <pos> computer <opinion> reliable <pos> computer <opinion> cheap"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i like this product because it was a great price and it works very well.",
+        "quad_seq": [
+            " <pos> product <opinion> great <pos> product <opinion> well",
+            " <pos> product <opinion> like <pos> product <opinion> great <pos> product <opinion> well",
+            " <pos> product <opinion> like <pos> product <opinion> great <pos> product <opinion> well",
+            " <pos> product <opinion> great <pos> product <opinion> well <pos> product <opinion> well"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "not satisfied withnthis product at all.",
+        "quad_seq": [
+            " <neg> product <opinion> not satisfied",
+            " <neg> product <opinion> not satisfied <neg> product <opinion> not satisfied",
+            " <neg> product <opinion> not satisfied <neg> product <opinion> none",
+            " <neg> product <opinion> not satisfied <neg> product <opinion> unhappy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "what a waste of my hard earned limited income!",
+        "quad_seq": [
+            " <neg> none <opinion> waste",
+            " <neg> none <opinion> a waste",
+            " <neg> hard earned limited income <opinion> waste",
+            " <neg> none <opinion> wasted"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is not willing to connect to the internet, i've tried numerous ways.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> it <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "when the seller was made aware of this, they immediately sent me not just the originally requested laptop, but an upgraded 800mhz/256mb ram/30gb hdd model, as well as a partial refund!",
+        "quad_seq": [
+            " <pos> seller <opinion> none",
+            " <neu> seller <opinion> none",
+            " <pos> sellers <opinion> none",
+            " <pos> vendor <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this laptop held up great during shipping.",
+        "quad_seq": [
+            " <pos> laptop <opinion> great",
+            " <pos> laptop <opinion> great",
+            " <pos> laptop <opinion> great",
+            " <pos> laptop <opinion> great"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> shipping <opinion> great"
+    },
+    {
+        "sentence": "i just feel the apple is ok.",
+        "quad_seq": [
+            " <neu> apple <opinion> ok",
+            " <neu> apple <opinion> ok",
+            " <pos> apple <opinion> ok",
+            " <neu> apple <opinion> ok"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "have no fear to get rid of your pc and ride a mac.",
+        "quad_seq": [
+            " <pos> pc <opinion> none",
+            " <pos> pc <opinion> none <pos> mac <opinion> none",
+            " <pos> pc <opinion> none",
+            " <pos> mac <opinion> none"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "why pay more, when this one has everything you need?",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this thing is the best, i checked one out latly...it rocks!",
+        "quad_seq": [
+            " <pos> none <opinion> best",
+            " <pos> none <opinion> best <pos> none <opinion> rocks",
+            " <pos> none <opinion> best <pos> none <opinion> none",
+            " <pos> none <opinion> best <pos> none <opinion> rock"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "an exceptional product and an excellent deal.",
+        "quad_seq": [
+            " <pos> product <opinion> exceptional <pos> product <opinion> excellent",
+            " <pos> product <opinion> exceptional <pos> none <opinion> excellent",
+            " <pos> product <opinion> exceptional <pos> product <opinion> excellent",
+            " <pos> product <opinion> exceptional <pos> none <opinion> excellent"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "compaq 2701 does not work at the moment, because of some problems with windows xp.",
+        "quad_seq": [
+            " <neg> compaq 2701 <opinion> none",
+            " <neg> compaq 2701 <opinion> none",
+            " <neg> compaq 2701 <opinion> none",
+            " <neg> compaq 2701 <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "my system ( presario 2701us ) locks up after 20 days old.",
+        "quad_seq": [
+            " <neg> system <opinion> none",
+            " <neg> system <opinion> locks up",
+            " <neg> system <opinion> none",
+            " <neg> system <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i think compaq should try tp fix this problem or they will lose customers like me and on the other hand i am also returning this laptop.",
+        "quad_seq": [
+            " <neg> compaq <opinion> none",
+            " <neg> compaq <opinion> none <neg> laptop <opinion> none",
+            " <neg> compaq <opinion> none",
+            " <neg> compaq <opinion> none <neg> laptop <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i'm going to return mine ... this unit locks up regularly due to overheating problems...the bios upgrade didn't fix anything... leaving a desktop fan blowing over the unit does.",
+        "quad_seq": [
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none <neg> bios upgrade <opinion> none",
+            " <neg> unit <opinion> none <neg> bios <opinion> none",
+            " <neg> unit <opinion> none <neg> bios upgrade <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "it has 1 to 2 seconds delay to refresh the screen when you're paging up or down webpages.",
+        "quad_seq": [
+            " <neg> screen <opinion> none",
+            " <neg> screen <opinion> none",
+            " <neg> screen <opinion> none",
+            " <neu> screen <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "get a powerbook, get a mac and don't look back.",
+        "quad_seq": [
+            " <pos> powerbook <opinion> none <pos> mac <opinion> none",
+            " <pos> powerbook <opinion> none <pos> none <opinion> none",
+            " <pos> powerbook <opinion> none <pos> mac <opinion> none",
+            " <neg> powerbook <opinion> none <pos> mac <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "don't buy this computer until they start shipping them with internal cd and/or dvd burners!",
+        "quad_seq": [
+            " <neg> computer <opinion> none",
+            " <neg> computer <opinion> none <neg> cd <opinion> none <neg> dvd burners <opinion> none",
+            " <neg> computer <opinion> none <neg> cd <opinion> none <neg> dvd burners <opinion> none",
+            " <neg> computer <opinion> none <neg> cd <opinion> none <neg> dvd burners <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> computer <opinion> none <neg> cd <opinion> none <neg> dvd burners <opinion> none"
+    },
+    {
+        "sentence": "if you are familiar with apple's superior os, and industrial designs, you are still in for a delight!",
+        "quad_seq": [
+            " <pos> apple's superior os <opinion> delight",
+            " <pos> apple's superior os <opinion> delight",
+            " <pos> apple's superior os <opinion> delight",
+            " <pos> apple's superior os <opinion> delight <pos> industrial designs <opinion> delight"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> os <opinion> superior <pos> industrial designs <opinion> delight"
+    },
+    {
+        "sentence": "2- the battery working fine and suddenly dead.",
+        "quad_seq": [
+            " <pos> battery <opinion> fine <neg> battery <opinion> dead",
+            " <neu> battery <opinion> fine <neg> battery <opinion> dead",
+            " <pos> battery <opinion> fine <pos> battery <opinion> dead",
+            " <neg> battery <opinion> fine <neg> battery <opinion> dead"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> battery <opinion> dead"
+    },
+    {
+        "sentence": "the scroll pad is easy and convienent.",
+        "quad_seq": [
+            " <pos> scroll pad <opinion> easy <pos> scroll pad <opinion> convienent",
+            " <pos> scroll pad <opinion> easy <pos> scroll pad <opinion> convienent",
+            " <pos> scroll pad <opinion> easy <pos> scroll pad <opinion> convienent",
+            " <pos> scroll pad <opinion> simple <pos> scroll pad <opinion> convienent"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i purchased this laptop this past weekend, great machine for the price, there is a ... rebate available from toshiba.",
+        "quad_seq": [
+            " <pos> machine <opinion> great",
+            " <pos> machine <opinion> great <pos> toshiba <opinion> none",
+            " <pos> machine <opinion> great <pos> none <opinion> none",
+            " <pos> machine <opinion> great <pos> toshiba <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "initially i wanted to give this 4 stars because it performs up to specs but with the rebate, i think the price/value makes it a 5 star.",
+        "quad_seq": [
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> rebate <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> performs <opinion> none <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "you can't beat this laptop in terms of price - for the price you won't get a better deal on the market.",
+        "quad_seq": [
+            " <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> none <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> none <pos> laptop <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it plays movies great, however if you are buying a laptop for the sole purpose of watching dvd movies, look for a model with more video memory.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <neu> video memory <opinion> none",
+            " <pos> laptop <opinion> great",
+            " <pos> laptop <opinion> great <neu> video memory <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is an awesome laptop for a fair price.",
+        "quad_seq": [
+            " <pos> laptop <opinion> awesome <pos> laptop <opinion> fair",
+            " <pos> laptop <opinion> awesome <pos> laptop <opinion> fair",
+            " <pos> laptop <opinion> awesome <pos> Laptop <opinion> fair",
+            " <pos> laptop <opinion> amazing <pos> laptop <opinion> fair"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "but considering that the price is less than any other laptop giving these features i am more than happy.",
+        "quad_seq": [
+            " <pos> laptop <opinion> happy",
+            " <pos> none <opinion> happy",
+            " <pos> laptop <opinion> happier",
+            " <pos> none <opinion> happier"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "frankly, the speed is outstanding considering what the spec's.",
+        "quad_seq": [
+            " <pos> speed <opinion> outstanding",
+            " <pos> speed <opinion> outstanding",
+            " <pos> speeds <opinion> outstanding",
+            " <pos> speed <opinion> outstanding"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is my first laptop and i am very happy with it.",
+        "quad_seq": [
+            " <pos> laptop <opinion> happy",
+            " <pos> laptop <opinion> happy <pos> laptop <opinion> happy",
+            " <pos> this <opinion> none <pos> laptop <opinion> happy",
+            " <pos> this <opinion> happy <pos> laptop <opinion> happy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i went back again and exchanged it again, and the replacement had a defective screen.",
+        "quad_seq": [
+            " <neg> screen <opinion> defective",
+            " <neg> screen <opinion> defective <neg> screen <opinion> defective",
+            " <neg> screen <opinion> defective <neg> replacement <opinion> none",
+            " <neg> screen <opinion> defective <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "sony vaio grv 550 is an excellent laptop with huge 16\" display and 2.4 g processor, it is an ideal desktop replacement.",
+        "quad_seq": [
+            " <pos> sony vaio grv 550 <opinion> excellent <pos> display <opinion> huge <pos> processor <opinion> 2.4 g <pos> desktop replacement <opinion> ideal",
+            " <pos> laptop <opinion> excellent <pos> display <opinion> huge <pos> processor <opinion> 2.4 g <pos> desktop replacement <opinion> ideal",
+            " <pos> sony vaio grv 550 <opinion> excellent <pos> display <opinion> huge",
+            " <pos> sony vaio grv 550 <opinion> excellent <pos> display <opinion> huge <pos> 2.4 g processor <opinion> ideal"
+        ],
+        "perfered_option": 0,
+        "quad_human": " <pos> sony vaio grv 550 <opinion> excellent <pos> display <opinion> huge <pos> processor <opinion> 2.4 g"
+    },
+    {
+        "sentence": "it's fast for a laptop.",
+        "quad_seq": [
+            " <pos> none <opinion> fast",
+            " <pos> laptop <opinion> fast",
+            " <pos> it <opinion> fast",
+            " <pos> no <opinion> fast"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "all the toshiba preinstalled softwar is pretty pointless but a great machean all around.",
+        "quad_seq": [
+            " <neg> toshiba preinstalled softwar <opinion> pointless <pos> machean <opinion> great",
+            " <neg> toshiba preinstalled softwar <opinion> useless <pos> machean <opinion> great",
+            " <neg> softwar <opinion> pointless <pos> machean <opinion> great",
+            " <neg> softwar <opinion> useless <pos> machean <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i can't live without my ibook . . .",
+        "quad_seq": [
+            " <pos> ibook <opinion> none",
+            " <neu> ibook <opinion> none",
+            " <neg> ibook <opinion> none",
+            " <pos> ibook <opinion> ."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "otherwise it's a beautiful machine and for the price and the features, well worth it.",
+        "quad_seq": [
+            " <pos> machine <opinion> beautiful <pos> none <opinion> well worth",
+            " <pos> machine <opinion> beautiful <pos> machine <opinion> well worth",
+            " <pos> machine <opinion> beautiful <pos> machine <opinion> well worth <pos> machine <opinion> well worth",
+            " <pos> machine <opinion> beautiful <pos> machine <opinion> well worth <pos> features <opinion> well worth"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "aside from the weight, this has been a wonderful and reliable laptop for my business.",
+        "quad_seq": [
+            " <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable",
+            " <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable",
+            " <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable",
+            " <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> weight <opinion> none <pos> laptop <opinion> wonderful <pos> laptop <opinion> reliable"
+    },
+    {
+        "sentence": "for the price one would expect atleast a dvd+rw burner.",
+        "quad_seq": [
+            " <pos> dvd+rw burner <opinion> none",
+            " <neg> dvd+rw burner <opinion> none",
+            " <neu> dvd+rw burner <opinion> none",
+            " <pos> dvd+rw burner <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> dvd+rw burner <opinion> none"
+    },
+    {
+        "sentence": "the keypad is a great feature.",
+        "quad_seq": [
+            " <pos> keypad <opinion> great",
+            " <pos> keypad <opinion> great <pos> keypad <opinion> great",
+            " <pos> keypad <opinion> great",
+            " <pos> keypad <opinion> great <pos> keyboardpad <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i love my apple powerbook.",
+        "quad_seq": [
+            " <pos> apple powerbook <opinion> love",
+            " <pos> apple powerbook <opinion> love <pos> apple powerbook <opinion> love",
+            " <pos> apple powerbook <opinion> love <pos> powerbook <opinion> love",
+            ""
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the computer gets a little hot when its in use for a while, but overall its wonderful.",
+        "quad_seq": [
+            " <neg> computer <opinion> wonderful",
+            " <pos> computer <opinion> wonderful",
+            " <neg> computer <opinion> wonderful",
+            " <neg> computer <opinion> marvelous"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> computer <opinion> none <pos> computer <opinion> wonderful"
+    },
+    {
+        "sentence": "got a good deal on it, which made it afordable, it even plays my games well.",
+        "quad_seq": [
+            " <pos> none <opinion> good <pos> none <opinion> well",
+            " <pos> none <opinion> afordable <pos> none <opinion> well",
+            " <pos> none <opinion> good <pos> none <opinion> well <pos> none <opinion> afordable",
+            " <pos> none <opinion> good <pos> none <opinion> well <pos> none <opinion> afordable"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i got this one for $499 with a free printer.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> printer <opinion> none",
+            " <pos> printer <opinion> free",
+            " <pos> none <opinion> free"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "not a good laptop to buy...i lost a lot of money.",
+        "quad_seq": [
+            " <neg> laptop <opinion> not a good",
+            " <neg> laptop <opinion> not a good",
+            " <neg> laptop <opinion> not a good <neg> laptop <opinion> none",
+            " <neg> laptop <opinion> not a good"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "performs like you would expect for the configuration listed ... just great.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> performs <opinion> great",
+            " <pos> configuration <opinion> great",
+            " <pos> configure <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i fail to understand why sony wants to save on recovery cds... customers beware!!!",
+        "quad_seq": [
+            " <neg> sony <opinion> none",
+            " <neg> sony <opinion> none",
+            " <neg> sony <opinion> none",
+            " <neg> sony <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i never knew until i actually bought one, if i did, i would have never bought a sony.",
+        "quad_seq": [
+            " <neg> sony <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> sony <opinion> none",
+            " <neg> boyy <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "was told that must send to san diego, ca to get fixed.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <neg> san diego <opinion> none",
+            " <neu> san diego <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the unit would not resume from hiberanate or standby mode.",
+        "quad_seq": [
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "well gee, i guess i'll throw this computer away and buy a new one.",
+        "quad_seq": [
+            " <neg> computer <opinion> none",
+            " <neu> computer <opinion> none",
+            " <neg> computer <opinion> none <neu> computer <opinion> none",
+            " <neu> computer <opinion> none <neu> computer <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "after a while you get used to it and you love it.",
+        "quad_seq": [
+            " <pos> none <opinion> love",
+            " <pos> none <opinion> love",
+            " <pos> none <opinion> love <pos> none <opinion> love",
+            " <pos> none <opinion> love <pos> none <opinion> usability"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it was a christmas present for my son and he was very disappointed.",
+        "quad_seq": [
+            " <neg> none <opinion> disappointed",
+            " <neg> none <opinion> disappointing",
+            " <neg> none <opinion> disappointment",
+            " <neg> none <opinion> disappointed."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this item is great, my son enjoys it much in his school work and other stuff for home use.",
+        "quad_seq": [
+            " <pos> item <opinion> great",
+            " <pos> item <opinion> great <pos> item <opinion> enjoy",
+            " <pos> item <opinion> great <pos> item <opinion> enjoys",
+            " <pos> item <opinion> great <pos> none <opinion> enjoys"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "the display is dull,i sent mine back and bought a macbook.",
+        "quad_seq": [
+            " <neg> display <opinion> dull",
+            " <neg> display <opinion> dull <neu> macbook <opinion> none",
+            " <neg> display <opinion> dull <neg> display <opinion> none",
+            " <neg> display <opinion> dull <neg> macbook <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the support help never seemed to directly address my concerns after a couple of emails and their email address was a bunch of letters that didn't seem to make sense, although they did respond promptly.",
+        "quad_seq": [
+            " <neg> support help <opinion> none",
+            " <neg> support support <opinion> none",
+            " <neg> support help <opinion> none",
+            " <neg> support assistance <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "he was able to download his text books and is great for scheduling his class's and assignments.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> great"
+    },
+    {
+        "sentence": "we were not able to upgrade it so we returned it.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neu> none <opinion> none",
+            " <neg> none <opinion> none <neg> it <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> none <opinion> none"
+    },
+    {
+        "sentence": "i received my purchase in a matter of 2-3 days!",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i have two pcs that always g ive me problems......with the ibook i always can be sure of getting on line without having to wait to download or correct some problem",
+        "quad_seq": [
+            " <neg> pcs <opinion> none",
+            " <neg> pcs <opinion> none",
+            " <neg> pcs <opinion> none",
+            " <neg> ibook <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> pcs <opinion> none <pos> ibook <opinion> none"
+    },
+    {
+        "sentence": "too slow to run youtube.",
+        "quad_seq": [
+            " <neg> youtube <opinion> slow",
+            " <neg> youtube <opinion> slow",
+            " <neg> none <opinion> slow",
+            " <neg> none <opinion> slow"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> none <opinion> slow"
+    },
+    {
+        "sentence": "it didn't have a camera and the keyboard was older.",
+        "quad_seq": [
+            " <neg> keyboard <opinion> older",
+            " <neg> camera <opinion> none <neg> keyboard <opinion> older",
+            " <neg> keyboard <opinion> none",
+            " <neg> camera <opinion> none <neg> keyboard <opinion> younger"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> camera <opinion> none <neg> keyboard <opinion> older"
+    },
+    {
+        "sentence": "love my laptop it comes everywhere with me.",
+        "quad_seq": [
+            " <pos> laptop <opinion> love",
+            " <pos> laptop <opinion> love <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> love <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> love <pos> laptop <opinion> love"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "only minus - sometimes stops internet, when searching in u-tube, yahoo, sometimes google too - i guess, mostly because of advertisement.",
+        "quad_seq": [
+            " <neg> internet <opinion> none",
+            " <neg> internet <opinion> none",
+            " <neg> internet <opinion> none",
+            " <neg> internet <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i only can connect to my email box, and listen to music.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> music <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "so, if ur planning to buy it, i would suggest u to buy an external data storage.",
+        "quad_seq": [
+            " <neu> data storage <opinion> none",
+            " <neg> data storage <opinion> none",
+            " <neu> external data storage <opinion> none",
+            " <neu> data storage <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this product was inexpensive and works great.",
+        "quad_seq": [
+            " <pos> product <opinion> inexpensive <pos> product <opinion> great",
+            " <pos> product <opinion> cheap <pos> product <opinion> great",
+            " <pos> product <opinion> inexpensive <pos> product <opinion> great",
+            " <pos> product <opinion> affordable <pos> product <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "would definitely recommend, and a good value for the money.",
+        "quad_seq": [
+            " <pos> none <opinion> recommend <pos> none <opinion> good",
+            " <pos> none <opinion> recommend <pos> none <opinion> good",
+            " <pos> none <opinion> recommend <pos> none <opinion> good",
+            " <pos> none <opinion> recommend <pos> none <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "nice laptop for the money, clean works well.",
+        "quad_seq": [
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> clean <pos> laptop <opinion> well",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> clean <pos> laptop <opinion> well <pos> laptop <opinion> nice",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> clean <pos> laptop <opinion> well <pos> laptop <opinion> clean",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> clean <pos> laptop <opinion> well <pos> laptop <opinion> well"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> laptop <opinion> nice <pos> laptop <opinion> clean <pos> laptop <opinion> well"
+    },
+    {
+        "sentence": "it withstands light shaking and bumping, so it's not too fragile.",
+        "quad_seq": [
+            " <pos> none <opinion> not too fragile",
+            " <pos> none <opinion> light <pos> none <opinion> not too fragile",
+            " <pos> none <opinion> light <pos> none <opinion> not too fragile",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is so fast, light.",
+        "quad_seq": [
+            " <pos> none <opinion> fast <pos> none <opinion> light",
+            " <pos> none <opinion> fast <pos> it <opinion> light",
+            " <pos> none <opinion> fast <pos> she <opinion> light",
+            " <pos> none <opinion> fast <pos> none <opinion> light"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "never trust sony laptops, you lose functionality if you ever make the mistake of upgrading and the laptop is pretty much useless.",
+        "quad_seq": [
+            " <neg> sony laptops <opinion> none",
+            " <neg> sony laptops <opinion> none <neg> laptop <opinion> useless",
+            " <neg> sony laptops <opinion> none <neg> laptop <opinion> useless",
+            " <neg> sony laptops <opinion> none <neg> none <opinion> useless"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this laptop has the best screen of any i have seen, clarity and brightness are unreal.",
+        "quad_seq": [
+            " <pos> screen <opinion> best <pos> screen <opinion> unreal",
+            " <pos> screen <opinion> best <pos> screen <opinion> unreal",
+            " <pos> screen <opinion> best <pos> screen <opinion> unreal",
+            " <pos> screen <opinion> best <pos> screen <opinion> unreal"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "bottom line, absolutely amazing price for what would cost at lest 50% more if it was a vaio or compaq.",
+        "quad_seq": [
+            " <pos> none <opinion> amazing",
+            " <pos> none <opinion> amazing <pos> none <opinion> none",
+            " <pos> none <opinion> amazing <pos> none <opinion> amazing",
+            " <pos> none <opinion> amazing <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "used it as a dvd player on long trip - stick in a dvd and it plays on its own just like it should.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> dvd player <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> dvd player <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> none <pos> none <opinion> none"
+    },
+    {
+        "sentence": "i just got this computer today june 15, 2005 its absolutley amazing everything spectacular i would highly recommend this computer for students.",
+        "quad_seq": [
+            " <pos> computer <opinion> amazing <pos> computer <opinion> spectacular",
+            " <pos> computer <opinion> amazing <pos> computer <opinion> phenomenal",
+            " <pos> computer <opinion> amazing <pos> computer <opinion> spectacular <pos> computer <opinion> recommend",
+            " <pos> computer <opinion> amazing <pos> computer <opinion> fantastic"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "its clean and easy to use.",
+        "quad_seq": [
+            " <pos> none <opinion> clean <pos> none <opinion> easy",
+            " <pos> none <opinion> clean <pos> none <opinion> easy",
+            " <pos> none <opinion> cleaner <pos> none <opinion> easy",
+            " <pos> none <opinion> clean <pos> none <opinion> easier"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "pro's: great screan can hold 1.25 gb of ram.",
+        "quad_seq": [
+            " <pos> screan <opinion> great",
+            " <pos> screan <opinion> great <pos> ram <opinion> great",
+            " <pos> screan <opinion> great <pos> ram <opinion> none",
+            " <pos> screan <opinion> great"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> screan <opinion> great"
+    },
+    {
+        "sentence": "simply, i could not ask for a better computer.",
+        "quad_seq": [
+            " <pos> computer <opinion> none",
+            " <pos> computer <opinion> better",
+            " <neg> computer <opinion> none",
+            " <pos> computer <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "bought an ibook and when i cleaned the screen with plain water and damp rag it left many small white spots.",
+        "quad_seq": [
+            " <neg> screen <opinion> none",
+            " <neg> screen <opinion> none <neg> screen <opinion> none",
+            " <neg> screen <opinion> none <neg> damp rag <opinion> none",
+            " <neg> screen <opinion> none <neg> ibook <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "operating system couldn't regognize dsl connection.",
+        "quad_seq": [
+            " <neg> operating system <opinion> none",
+            " <neg> os <opinion> none",
+            " <neg> operating system <opinion> none",
+            " <neg> operating system <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i strongly recoend this computer.",
+        "quad_seq": [
+            " <pos> computer <opinion> recoend",
+            " <pos> computer <opinion> recoend <pos> computer <opinion> strongly",
+            " <pos> computer <opinion> recoend <pos> computer <opinion> recoend",
+            " <pos> computer <opinion> recoend <pos> computer <opinion> highly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "easy - very intuitive and simple but powerful to use.",
+        "quad_seq": [
+            " <pos> none <opinion> easy <pos> none <opinion> intuitive <pos> none <opinion> simple <pos> none <opinion> powerful",
+            " <pos> none <opinion> easy <pos> none <opinion> intuitive <pos> none <opinion> powerful",
+            " <pos> none <opinion> easy <pos> none <opinion> intuitive <pos> none <opinion> simple <pos> none <opinion> powerful",
+            " <pos> none <opinion> simple <pos> none <opinion> powerful"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> easy <pos> none <opinion> intuitive <pos> none <opinion> simple <pos> none <opinion> powerful"
+    },
+    {
+        "sentence": "and it helps that apples just look so good!",
+        "quad_seq": [
+            " <pos> apples <opinion> good",
+            " <pos> apples <opinion> good",
+            " <pos> apples <opinion> good",
+            " <pos> apples <opinion> good"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i bought a s260 for 3 weeks and then found lcd screen had a crack.",
+        "quad_seq": [
+            " <neg> lcd screen <opinion> none",
+            " <neg> lcd screen <opinion> none",
+            " <neg> lcd screen <opinion> crack",
+            " <neg> lcd screen <opinion> crack"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "however, it is a little heavy and the fan is noisy.",
+        "quad_seq": [
+            " <neg> none <opinion> heavy <neg> fan <opinion> noisy",
+            " <neg> none <opinion> heavy <neg> fan <opinion> noisy",
+            " <neg> none <opinion> heavy <neg> fan <opinion> noisy",
+            " <neg> none <opinion> heavy <neg> fan <opinion> noisy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "may be the laptop has superb features for which i have chosen it for my use.",
+        "quad_seq": [
+            " <pos> laptop <opinion> superb",
+            " <pos> laptop <opinion> superb",
+            " <pos> laptop <opinion> superb",
+            " <pos> laptop <opinion> superb"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it was out of the box and working witin five minutes.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <neg> none <opinion> none",
+            ""
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> none"
+    },
+    {
+        "sentence": "i would buy another if i needed one.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <neu> none <opinion> none",
+            " <neu> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great functions for a low price. [...]",
+        "quad_seq": [
+            " <pos> functions <opinion> great <pos> none <opinion> low",
+            " <pos> none <opinion> great <pos> none <opinion> low",
+            " <pos> functions <opinion> great <pos> none <opinion> low",
+            " <pos> functions <opinion> great <pos> none <opinion> cheap"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it died the other night, just six weeks after i bought it.",
+        "quad_seq": [
+            " <neg> none <opinion> died",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> die",
+            " <neg> none <opinion> dead"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "cmos battery went within 2 weeks.",
+        "quad_seq": [
+            " <pos> cmos battery <opinion> none",
+            " <neg> cmos battery <opinion> none",
+            " <neu> cmos battery <opinion> none",
+            " <pos> cmos battery <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "the cord is also long enough.",
+        "quad_seq": [
+            " <pos> cord <opinion> long",
+            " <neg> cord <opinion> long",
+            " <neu> cord <opinion> long",
+            " <neg> cord <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i bought this laptop for my girlfriend so she can do her home work, but i was expecting to play some games with it too, but i could't.",
+        "quad_seq": [
+            " <neu> laptop <opinion> none",
+            " <neg> laptop <opinion> none",
+            " <neg> laptop <opinion> none",
+            " <neg> laptop <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i play world of warcraft on it all the time, and it runs great.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i think it is a little slow for watching movies, but other than that, no complaint.",
+        "quad_seq": [
+            " <neg> none <opinion> slow",
+            " <neg> none <opinion> slow <pos> none <opinion> none",
+            " <neg> none <opinion> slow <neu> none <opinion> none",
+            " <neg> none <opinion> slow <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "if i personally owned my powerbook i would upgrade it myself as apple does a great job documenting how to go about such an upgrade.",
+        "quad_seq": [
+            " <pos> powerbook <opinion> none",
+            " <pos> powerbook <opinion> none <pos> apple <opinion> great",
+            " <pos> powerbook <opinion> great <pos> apple <opinion> great",
+            " <pos> powerbook <opinion> none <pos> apple <opinion> great"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neu> powerbook <opinion> none <pos> apple <opinion> great"
+    },
+    {
+        "sentence": "i returned it for credit two weeks ago and have not heard from amazon.",
+        "quad_seq": [
+            " <neg> amazon <opinion> none",
+            " <neg> amazon <opinion> none",
+            " <neg> amazon <opinion> none",
+            " <neg> none <opinion> none <neg> amazon <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "very good quality and i love the mac.",
+        "quad_seq": [
+            " <pos> none <opinion> good <pos> mac <opinion> love",
+            " <pos> mac <opinion> good <pos> mac <opinion> love",
+            " <pos> quality <opinion> good <pos> mac <opinion> love",
+            " <pos> laptop <opinion> good <pos> mac <opinion> love"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is not the last model, but only change the video card... not a big deal.",
+        "quad_seq": [
+            " <neu> model <opinion> none",
+            " <neu> video card <opinion> none",
+            " <neu> none <opinion> none",
+            " <neg> model <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "love the magnetic power connector.",
+        "quad_seq": [
+            " <pos> magnetic power connector <opinion> love",
+            " <pos> magnetic power connector <opinion> love <pos> magnetic power connector <opinion> love",
+            " <pos> magnetic power connector <opinion> love <pos> power connector <opinion> love",
+            " <pos> magnetic power connector <opinion> love <pos> magnetic power connector <opinion> magnetic power connector"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is the dream machine.",
+        "quad_seq": [
+            " <pos> machine <opinion> dream",
+            " <pos> dream machine <opinion> dream",
+            " <pos> dream machine <opinion> dream machine",
+            " <pos> dream machine <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "apple trumps microsoft yet again.",
+        "quad_seq": [
+            " <pos> apple <opinion> none <pos> microsoft <opinion> none",
+            " <pos> apple <opinion> none <pos> microsoft <opinion> none",
+            " <pos> apple <opinion> none",
+            " <pos> apple <opinion> none <pos> microsoft <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> apple <opinion> none <neg> microsoft <opinion> none"
+    },
+    {
+        "sentence": "as usual the service from amazon is perfect.",
+        "quad_seq": [
+            " <pos> service from amazon <opinion> perfect",
+            " <pos> service <opinion> perfect",
+            " <pos> servicefrom amazon <opinion> perfect",
+            " <pos> service form amazon <opinion> perfect"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "very, very fast, quite and beautiful - a fantastic machine!",
+        "quad_seq": [
+            " <pos> machine <opinion> fast <pos> machine <opinion> beautiful <pos> machine <opinion> fantastic",
+            " <pos> machine <opinion> fantastic <pos> machine <opinion> fast <pos> machine <opinion> beautiful <pos> machine <opinion> fantastic",
+            " <pos> machine <opinion> fast <pos> machine <opinion> beautiful <pos> machine <opinion> fantastic",
+            " <pos> machine <opinion> fantastic <pos> machine <opinion> fast <pos> machine <opinion> beautiful <pos> machine <opinion> fantastic"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> machine <opinion> fast <pos> machine <opinion> quiet <pos> machine <opinion> beautiful <pos> machine <opinion> fantastic"
+    },
+    {
+        "sentence": "i am very impressed with this product.",
+        "quad_seq": [
+            " <pos> product <opinion> impressed",
+            " <pos> product <opinion> impressed <pos> product <opinion> impressed",
+            " <neg> product <opinion> impressed",
+            " <pos> product <opinion> impressed <neg> product <opinion> impressed"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "best laptop i have ever used hands down.",
+        "quad_seq": [
+            " <pos> laptop <opinion> best",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> best",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> BEST"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "received it very quickly, it has been functioning perfectly well and i'm waiting for a [...].",
+        "quad_seq": [
+            " <pos> none <opinion> quickly <pos> none <opinion> perfectly <pos> none <opinion> well",
+            " <pos> none <opinion> quickly <pos> none <opinion> perfectly <pos> none <opinion> well",
+            " <pos> none <opinion> quickly <pos> none <opinion> perfectly <pos> none <opinion> well",
+            " <pos> none <opinion> quickly <pos> none <opinion> perfectly <pos> none <opinion> well"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "apple is right on both with design and function.",
+        "quad_seq": [
+            " <pos> apple <opinion> right <pos> apple <opinion> right",
+            " <pos> apple <opinion> right <pos> apple <opinion> right",
+            " <pos> apple <opinion> right <pos> apple <opinion> right <pos> apple <opinion> right",
+            " <pos> apple <opinion> right <pos> apple <opinion> right <pos> apple <opinion> right"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "switched over a year ago and am never going back to a pc!",
+        "quad_seq": [
+            " <neg> pc <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> no <opinion> none",
+            ""
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this macbook pro does it all.",
+        "quad_seq": [
+            " <pos> macbook pro <opinion> none",
+            " <pos> macbook pro <opinion> none",
+            " <pos> macbook pro <opinion> none",
+            " <pos> macbook pro <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the price stays the same, but you get more and more.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "love everything about this machine.",
+        "quad_seq": [
+            " <pos> machine <opinion> love",
+            " <pos> machine <opinion> love <pos> machine <opinion> love",
+            " <pos> machine <opinion> love <pos> machine <opinion> machine",
+            " <pos> machine <opinion> love <pos> machine <opinion> like"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i use it for two apps and it work fine.",
+        "quad_seq": [
+            " <pos> none <opinion> fine",
+            " <pos> none <opinion> fine",
+            " <neu> none <opinion> fine",
+            " <pos> none <opinion> fine"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i really love this notebook, the camera is nice in it.",
+        "quad_seq": [
+            " <pos> notebook <opinion> love <pos> camera <opinion> nice",
+            " <pos> notebook <opinion> love <pos> camera <opinion> nice",
+            " <pos> notebook <opinion> love <pos> camera <opinion> nice <pos> notebook <opinion> love",
+            " <pos> notebook <opinion> love <pos> camera <opinion> nice"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "apple's attention to detail shows in both the hardware design and os x.",
+        "quad_seq": [
+            " <pos> apple <opinion> none",
+            " <pos> hardware <opinion> none <pos> os x <opinion> none",
+            " <pos> hardware <opinion> none <pos> os <opinion> none",
+            " <pos> hardware design <opinion> none <pos> os x <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this laptop is crazy fast.",
+        "quad_seq": [
+            " <pos> laptop <opinion> crazy <pos> laptop <opinion> fast",
+            " <pos> laptop <opinion> crazy fast <pos> laptop <opinion> fast",
+            "",
+            " <pos> laptop <opinion> crazy fast"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "it's thin, light weight and very fast.",
+        "quad_seq": [
+            " <pos> none <opinion> thin <pos> none <opinion> light <pos> none <opinion> fast",
+            " <pos> none <opinion> thin <pos> it <opinion> light <pos> none <opinion> fast",
+            " <pos> none <opinion> thin <pos> none <opinion> lightweight <pos> none <opinion> fast",
+            " <pos> none <opinion> thin <pos> none <opinion> lighter <pos> none <opinion> fast"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the performance is very good, no problem on mulit-task.",
+        "quad_seq": [
+            " <pos> performance <opinion> good",
+            " <pos> performance <opinion> good <pos> none <opinion> none",
+            " <pos> performance <opinion> good",
+            " <pos> none <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am thrilled with my new macbook - so far no problems at all.",
+        "quad_seq": [
+            " <pos> macbook <opinion> thrilled",
+            " <pos> macbook <opinion> thrilled <pos> macbook <opinion> none",
+            " <pos> macbook <opinion> thrilled <pos> macbook <opinion> no problems",
+            " <pos> macbook <opinion> thrilled <pos> macbook <opinion> no issues"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is a handsome, efficient quality product that i am proud to own.",
+        "quad_seq": [
+            " <pos> product <opinion> handsome <pos> product <opinion> efficient",
+            " <pos> none <opinion> handsome <pos> none <opinion> efficient",
+            " <pos> product <opinion> handsome <pos> product <opinion> efficient",
+            " <pos> product <opinion> handsome <pos> product <opinion> efficient <pos> product <opinion> proud"
+        ],
+        "perfered_option": 2,
+        "quad_human": " <pos> product <opinion> handsome <pos> product <opinion> efficient <pos> product <opinion> quality"
+    },
+    {
+        "sentence": "i would recommend a netbook or a dell laptop, save yourself the headache.",
+        "quad_seq": [
+            " <pos> netbook <opinion> recommend <pos> dell laptop <opinion> recommend",
+            " <pos> netbook <opinion> recommend <pos> laptop <opinion> recommend",
+            " <pos> netbook <opinion> recommend <pos> dell laptop <opinion> recommended",
+            " <pos> netbook <opinion> recommended <pos> dell laptop <opinion> recommend"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i ended up taking it to my local apple store and they exchanged it with a new one in spite the fact i purchased the original unit from amazon.",
+        "quad_seq": [
+            " <neg> unit <opinion> none",
+            " <neg> apple store <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> unit <opinion> none <neu> unit <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> none"
+    },
+    {
+        "sentence": "it's an apple; i work on music production as well as architectural graphic design on this thing and it keeps up with no issues.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> apple <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> apple <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "she has told me three times how much she loves this new laptop.",
+        "quad_seq": [
+            " <pos> laptop <opinion> loves",
+            " <pos> laptop <opinion> loves <pos> laptop <opinion> loves",
+            " <pos> laptop <opinion> loves <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> love"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "as a hardcore pc user i could not have been more amazed at the beauty and simplicity of a the macbook air.",
+        "quad_seq": [
+            " <pos> macbook air <opinion> amazed",
+            " <pos> macbook air <opinion> beauty <pos> macbook air <opinion> simplicity",
+            " <pos> macbook air <opinion> amazed <pos> macbook air <opinion> beauty <pos> macbook air <opinion> simplicity",
+            " <pos> macbook air <opinion> amazed <pos> macbook air <opinion> beauty <pos> pc air <opinion> simplicity"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "booted the mac book air and everything was there even parallels and windows with all my windows programs intact.",
+        "quad_seq": [
+            " <pos> mac book air <opinion> none",
+            " <pos> mac book air <opinion> none",
+            " <pos> mac book air <opinion> none <pos> windows <opinion> intact",
+            " <pos> mac book air <opinion> none <pos> windows <opinion> intact"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am able to write in bed, too.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> write <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "processing power too slow and even airport does not pick up all signals.",
+        "quad_seq": [
+            " <neg> processing power <opinion> slow",
+            " <neg> processing power <opinion> slow <neg> airport <opinion> none",
+            " <neg> processing power <opinion> slow <neg> airport <opinion> none",
+            " <neg> processing power <opinion> slow <neg> airport <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> processing power <opinion> slow <neg> none <opinion> none"
+    },
+    {
+        "sentence": "airbook is the best for traveling across town or across the country!",
+        "quad_seq": [
+            " <pos> airbook <opinion> best",
+            " <pos> airbook <opinion> best",
+            " <pos> airbook <opinion> best",
+            " <pos> airbook <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the only thing makes me nervous is the battery gets really hot after awhile.",
+        "quad_seq": [
+            " <neg> battery <opinion> nervous",
+            " <neg> battery <opinion> nervous <neg> battery <opinion> nervous",
+            " <neg> battery <opinion> nervous <neg> battery <opinion> nervous",
+            " <neg> battery <opinion> nervous <neg> battery <opinion> hot"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the superdrive stopped working when laptop was 6 weeks old.",
+        "quad_seq": [
+            " <neg> superdrive <opinion> none",
+            " <neg> superdrive <opinion> none",
+            " <neg> superdrive <opinion> none",
+            " <neg> superdrive <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> superdrive <opinion> none"
+    },
+    {
+        "sentence": "very nice package and value.",
+        "quad_seq": [
+            " <pos> package <opinion> nice <pos> package <opinion> value",
+            " <pos> package <opinion> nice <pos> package <opinion> value",
+            " <pos> package <opinion> nice <pos> value <opinion> nice",
+            " <pos> package <opinion> nice <pos> none <opinion> value"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "the heat that everyone mentions is not an issue for me.",
+        "quad_seq": [
+            " <neu> heat <opinion> none",
+            " <neu> heat <opinion> none",
+            " <pos> heat <opinion> none",
+            " <neg> heat <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "note: i had some difficulty finding add-ons and a good carrying case for this machine.",
+        "quad_seq": [
+            " <neg> machine <opinion> difficulty <neg> carrying case <opinion> good",
+            " <neg> machine <opinion> difficult <neg> carrying case <opinion> good",
+            " <neg> machine <opinion> difficulty <neg> carrying case <opinion> good",
+            " <neg> machine <opinion> difficulty <neg> carrying case <opinion> good"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "to add to the great features of the macbook pro is the really neat addition so that you can now dual boot windows xp sp2 on the macbook alongside os x!",
+        "quad_seq": [
+            " <pos> macbook pro <opinion> great <pos> macbook pro <opinion> neat",
+            " <pos> macbook pro <opinion> great <pos> macbook pro <opinion> neat",
+            " <pos> macbook pro <opinion> great <pos> macbook pro <opinion> neat",
+            " <pos> macbook pro <opinion> great <pos> macbook pro <opinion> neat"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "and the trubrite display is great!",
+        "quad_seq": [
+            " <pos> trubrite display <opinion> great",
+            " <pos> trubrite display <opinion> great <pos> trubrite display <opinion> great",
+            " <pos> trubrite display <opinion> great <pos> trubrite display <opinion> great",
+            " <pos> trubrite display <opinion> great <pos> trubrite display <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "but it's very loud - sounded like a vacuum cleaner.",
+        "quad_seq": [
+            " <neg> none <opinion> loud",
+            " <neg> none <opinion> loud",
+            " <neg> none <opinion> loud",
+            " <neg> it <opinion> loud"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "reinstall original configuration, i don't know why it does not work well the first time, next erase all garbage software and you have and excellent, fast and incredible notebook.",
+        "quad_seq": [
+            " <pos> notebook <opinion> excellent <pos> notebook <opinion> fast <pos> notebook <opinion> incredible",
+            " <pos> notebook <opinion> excellent <pos> laptop <opinion> fast <pos> notebook <opinion> incredible",
+            " <pos> none <opinion> excellent <pos> notebook <opinion> fast <pos> notebook <opinion> incredible",
+            " <pos> none <opinion> excellent <pos> none <opinion> fast <pos> notebook <opinion> incredible"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i own this computer, and i don't have any complaints besides the fact that the battery life is kind of short.",
+        "quad_seq": [
+            " <neg> battery life <opinion> short",
+            " <neu> computer <opinion> none <neg> battery life <opinion> short",
+            " <pos> battery life <opinion> short",
+            " <neu> battery life <opinion> short"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "if the video quality won't blow you away, maybe the onboard goodies will.",
+        "quad_seq": [
+            " <neu> onboard goodies <opinion> none",
+            " <pos> video quality <opinion> none <pos> onboard goodies <opinion> none",
+            " <neu> video quality <opinion> none <neu> onboard goodies <opinion> none",
+            " <pos> video quality <opinion> none <pos> onboard goodies <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> video quality <opinion> none <pos> onboard goodies <opinion> none"
+    },
+    {
+        "sentence": "however, i noticed the fan noise was too intrusive.",
+        "quad_seq": [
+            " <neg> fan noise <opinion> intrusive",
+            " <neg> fan <opinion> intrusive",
+            " <neg> fan sound <opinion> intrusive",
+            " <neg> fans <opinion> intrusive"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i needed a light and reliable notebook for travel and research and this has filled the bill admirably.",
+        "quad_seq": [
+            " <pos> notebook <opinion> light <pos> notebook <opinion> reliable <pos> notebook <opinion> admirably",
+            " <pos> notebook <opinion> light <pos> notebook <opinion> reliable <pos> notebook <opinion> admirably",
+            " <pos> notebook <opinion> light <pos> notebook <opinion> reliable",
+            " <pos> notebook <opinion> light <pos> notebook <opinion> reliable <pos> notebook <opinion> admirably"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "sony says on their support site that the issue is \"under investigation\" so i didn't want to wait for the results and returned this beauty...",
+        "quad_seq": [
+            " <neu> sony <opinion> none",
+            " <neu> sony <opinion> none <pos> none <opinion> beauty",
+            " <neu> sony <opinion> none",
+            " <neu> sony <opinion> none <pos> beauty <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "2) another reviewer was turned off by fan noise.",
+        "quad_seq": [
+            " <neg> fan <opinion> none",
+            " <neg> fan noise <opinion> none",
+            " <neg> fans <opinion> none",
+            " <neg> fan sound <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the keyboards are perfect size, and is light enough for me to carry to class everyday without breaking my shoulder.",
+        "quad_seq": [
+            " <pos> keyboards <opinion> perfect",
+            " <pos> keyboards <opinion> perfect <pos> keyboards <opinion> light",
+            " <pos> keyboards <opinion> perfect <pos> keyboards <opinion> light",
+            " <pos> keyboards <opinion> perfect <pos> keyboards <opinion> light"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> keyboards <opinion> perfect <pos> keyboards <opinion> light"
+    },
+    {
+        "sentence": "the video card, harddrive, mobile tech, speed, weight/size, battery life, and so much more make this the ultimate laptop.",
+        "quad_seq": [
+            " <pos> video card <opinion> none <pos> harddrive <opinion> none <pos> mobile tech <opinion> none <pos> speed <opinion> none <pos> weight/size <opinion> none <pos> battery life <opinion> none",
+            " <pos> video card <opinion> none <pos> harddrive <opinion> none <pos> mobile tech <opinion> none <pos> speed <opinion> none <pos> weight/size <opinion> none <pos> battery life <opinion> none",
+            " <pos> video card <opinion> none <pos> harddrive <opinion> none <pos> mobile tech <opinion> none <pos> speed <opinion> none <pos> weight <opinion> none <pos> battery life <opinion> none",
+            " <pos> video card <opinion> none <pos> harddrive <opinion> none <pos> mobile tech <opinion> none <pos> speed <opinion> none <pos> weight/size <opinion> none <pos> battery life <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> video card <opinion> none <pos> harddrive <opinion> none <pos> mobile tech <opinion> none <pos> speed <opinion> none <pos> weight/size <opinion> none <pos> battery life <opinion> none"
+    },
+    {
+        "sentence": "i'm enjoying it so much that it may be hard for people to take me seriously :)",
+        "quad_seq": [
+            " <pos> none <opinion> enjoying",
+            " <pos> none <opinion> enjoying <neg> none <opinion> hard",
+            " <pos> none <opinion> enjoying <pos> none <opinion> hard",
+            " <pos> none <opinion> enjoying <neu> none <opinion> hard"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "its an okay comp for fun and music,, but if you're into youtube or looking for some good speed on the web this is not the one",
+        "quad_seq": [
+            " <pos> none <opinion> okay <neg> none <opinion> none",
+            " <neg> none <opinion> okay <neg> none <opinion> none",
+            " <neu> none <opinion> okay <neg> none <opinion> none",
+            " <pos> none <opinion> okay <pos> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> okay <neg> none <opinion> none"
+    },
+    {
+        "sentence": "they put a new hard drive on the machine after and fixed a broken key.",
+        "quad_seq": [
+            " <neg> hard drive <opinion> none",
+            " <neg> hard drive <opinion> none <neg> key <opinion> broken",
+            " <neg> hard drive <opinion> none <neg> key <opinion> broken",
+            " <neg> hard drive <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> hard drive <opinion> none <pos> key <opinion> none"
+    },
+    {
+        "sentence": "because it didn't work as well as he said it did it was slow and had tk refresh it when ever it froze",
+        "quad_seq": [
+            " <neg> none <opinion> slow",
+            " <neg> none <opinion> slow <neg> none <opinion> none",
+            " <neg> none <opinion> slow <neg> none <opinion> froze",
+            " <neg> none <opinion> slow <neg> none <opinion> slow"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "love it its an older modle but still gets the job done i take it every where i go so when a story pops in my head i flip it open and get to typing it doesnt take but only second sto boot right up.",
+        "quad_seq": [
+            " <pos> modle <opinion> love <pos> modle <opinion> none",
+            " <pos> modle <opinion> love <pos> modle <opinion> still gets the job done",
+            " <pos> none <opinion> love <pos> modle <opinion> still gets the job done",
+            " <pos> modle <opinion> love <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the laptop had scratches on it, the computer took foerever to load, and the speakers weren't working properly.",
+        "quad_seq": [
+            " <neg> laptop <opinion> none <neg> computer <opinion> none <neg> speakers <opinion> none",
+            " <neg> laptop <opinion> none <neg> computer <opinion> none <neg> speakers <opinion> none",
+            " <neg> laptop <opinion> scratches <neg> computer <opinion> none <neg> speakers <opinion> none",
+            " <neg> laptop <opinion> none <neg> computer <opinion> none <neg> speakers <opinion> 't working properly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it's a bit old, but it's a good bang for your buck!",
+        "quad_seq": [
+            " <pos> none <opinion> good",
+            " <pos> none <opinion> old <pos> none <opinion> good",
+            " <pos> none <opinion> old <pos> none <opinion> good",
+            " <pos> none <opinion> old <pos> none <opinion> good"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> none <opinion> old <pos> none <opinion> good"
+    },
+    {
+        "sentence": "being that it was a christmas gift and we have never been able to use this laptop it has been very discouraging.",
+        "quad_seq": [
+            " <neg> laptop <opinion> discouraging",
+            " <neg> laptop <opinion> discouraging <neg> laptop <opinion> discouraging",
+            " <neg> laptop <opinion> discouraging",
+            " <neg> laptop <opinion> discouraging <neg> laptop <opinion> disouraging"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "windows 7 starter is awsome i really love it and its so much better than vista and windows xp.",
+        "quad_seq": [
+            " <pos> windows 7 starter <opinion> awsome <pos> windows 7 starter <opinion> love <pos> windows 7 starter <opinion> better",
+            " <pos> windows 7 starter <opinion> awsome <pos> windows 7 starter <opinion> love <pos> vista <opinion> better <pos> windows xp <opinion> better",
+            " <pos> windows 7 starter <opinion> awsome <pos> windows 7 starter <opinion> love <pos> vista <opinion> better",
+            " <pos> windows 7 starter <opinion> awsome <pos> windows 7 starter <opinion> love <pos> windows 7 starter <opinion> better"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "windows 7 is wonderful, and the computer itself is so lightweight and easy to use.",
+        "quad_seq": [
+            " <pos> windows 7 <opinion> wonderful <pos> computer <opinion> lightweight <pos> computer <opinion> easy",
+            " <pos> windows 7 <opinion> wonderful <pos> computer <opinion> lightweight <pos> computer <opinion> easy",
+            " <pos> windows 7 <opinion> wonderful <pos> computer <opinion> lightweight <pos> computer <opinion> easy",
+            " <pos> windows 7 <opinion> wonderful <pos> computer <opinion> lightweight <pos> computer <opinion> easy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i think this is great netbook computer .",
+        "quad_seq": [
+            " <pos> netbook computer <opinion> great",
+            " <pos> netbook computer <opinion> great <pos> netbook computer <opinion> great",
+            " <pos> netbook computer <opinion> great <pos> computer <opinion> great",
+            " <pos> netbook computer <opinion> great <pos> laptop <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "much easier when going through airport security.",
+        "quad_seq": [
+            " <pos> none <opinion> easier",
+            " <pos> airport security <opinion> easier",
+            " <pos> none <opinion> easier",
+            " <pos> airport security <opinion> easier"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "i think for the money thi is the best laptop available.",
+        "quad_seq": [
+            " <pos> laptop <opinion> best",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> best",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> best",
+            " <pos> laptop <opinion> best <pos> laptop <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "luckily, it was still under warranty both times we've had to repair it, but i would be nervous to purchase one as a personal computer at home.",
+        "quad_seq": [
+            " <neg> none <opinion> nervous",
+            " <neg> computer <opinion> nervous",
+            " <neg> laptop <opinion> nervous",
+            " <neg> personal computer <opinion> nervous"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "these latitude laptops are workhorses, i use 1 at work and it just kicks butt, also 3 of my family members own the same model and everybody is really happy.",
+        "quad_seq": [
+            " <pos> latitude laptops <opinion> happy",
+            " <pos> model <opinion> happy",
+            " <pos> none <opinion> happy",
+            " <pos> models <opinion> happy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i'd go with just about any other computer brand, or at least not pay for a warranty that is essentially useless.",
+        "quad_seq": [
+            " <neg> warranty <opinion> useless",
+            " <neu> warranty <opinion> useless",
+            " <neg> warranty <opinion> essentially useless",
+            " <pos> warranty <opinion> useless"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "take my advice and stay away from dell products.",
+        "quad_seq": [
+            " <neg> dell products <opinion> none",
+            " <neg> dell products <opinion> none",
+            " <neu> dell products <opinion> none",
+            " <neu> dell products <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "the internet is very fast.",
+        "quad_seq": [
+            " <pos> internet <opinion> fast",
+            " <pos> internet <opinion> fast",
+            " <pos> Internet <opinion> fast",
+            " <pos> internet <opinion> fast"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "good purchase, because it has the right price for my needs, while the similar like sony etc, they are very expensive.",
+        "quad_seq": [
+            " <pos> none <opinion> good <pos> none <opinion> right <neg> none <opinion> expensive",
+            " <pos> none <opinion> good <pos> none <opinion> right <neg> sony <opinion> expensive",
+            " <pos> none <opinion> good <pos> none <opinion> right <pos> none <opinion> expensive",
+            " <pos> none <opinion> good <pos> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i get about 3 hours battery life with wireless on, so the amd sempron processor does a great job with power management.",
+        "quad_seq": [
+            " <pos> amd sempron processor <opinion> great",
+            " <pos> amd sempron processor <opinion> great",
+            " <pos> amd sempron processor <opinion> great <pos> amd sempron processor <opinion> great",
+            " <pos> amd sempron processor <opinion> great <pos> power management <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great machine but battery does not last long as i'd expected since this is a centrino chip.",
+        "quad_seq": [
+            " <pos> machine <opinion> great <neg> battery <opinion> none",
+            " <pos> machine <opinion> great <neg> battery <opinion> none",
+            " <pos> machine <opinion> great <neg> battery <opinion> none",
+            " <neg> battery <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it's going to cost me $270.00 to return this little oven.",
+        "quad_seq": [
+            " <neg> oven <opinion> none",
+            " <neg> oven <opinion> none",
+            " <neg> oven <opinion> none",
+            " <neg> oven <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am worried that it is going to overheat and burn out like other certain laptops.",
+        "quad_seq": [
+            " <neg> laptops <opinion> worried",
+            " <neg> laptop <opinion> worried",
+            " <neg> laptops <opinion> worrying",
+            " <neg> laptops <opinion> concerned"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it really is quite annoying.",
+        "quad_seq": [
+            " <neg> none <opinion> annoying",
+            " <neg> none <opinion> annoying",
+            " <neg> none <opinion> irritating",
+            " <neg> none <opinion> annoying"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it does run a little hot, but so did my previous gateway.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> hot",
+            " <neu> none <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "i love teh look of it and the functions like teh s buttons made it easy and entertaining to use.",
+        "quad_seq": [
+            " <pos> none <opinion> love <pos> functions <opinion> easy <pos> functions <opinion> entertaining",
+            " <pos> none <opinion> love <pos> functions <opinion> easy <pos> teh s buttons <opinion> entertaining",
+            " <pos> none <opinion> love <pos> functions <opinion> easy <pos> functions <opinion> entertaining",
+            " <pos> none <opinion> love <pos> functions <opinion> easy <pos> functions <opinion> entertaining"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> love <pos> teh s buttons <opinion> easy <pos> teh s buttons <opinion> entertaining"
+    },
+    {
+        "sentence": "the t series is perfect for business but please stay away from the sony s460.",
+        "quad_seq": [
+            " <pos> t series <opinion> perfect",
+            " <pos> t series <opinion> perfect <neg> sony s460 <opinion> none",
+            " <pos> t series <opinion> perfect <neg> sony s460 <opinion> none",
+            " <pos> t series <opinion> perfect <neg> sony s460 <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "small, faster , efective, i use 4 architecture sketches , digital editions, home movies , and everything,have no trouble to \"drive\" this spectacular \"ferrari\" , so buy it.",
+        "quad_seq": [
+            " <pos> none <opinion> small <pos> none <opinion> faster <pos> none <opinion> efective",
+            " <pos> none <opinion> small <pos> none <opinion> faster <pos> none <opinion> efective",
+            " <pos> none <opinion> small <pos> none <opinion> faster <pos> none <opinion> efective",
+            " <pos> \"ferrari\" <opinion> small <pos> none <opinion> faster <pos> none <opinion> efective"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the usual crappy touch pad ( sorry, but i prefer a mouse ) but any wireless mouse makes this the perfect desktop replacement machine.",
+        "quad_seq": [
+            " <neg> touch pad <opinion> crappy <pos> mouse <opinion> prefer <pos> desktop replacement machine <opinion> perfect",
+            " <neg> touch pad <opinion> crappy <pos> mouse <opinion> prefer <pos> desktop replacement machine <opinion> perfect",
+            " <neg> touch pad <opinion> crappy <neu> mouse <opinion> prefer <pos> desktop replacement machine <opinion> perfect",
+            " <neg> touch pad <opinion> crappy <pos> mouse <opinion> prefer <pos> machine <opinion> perfect"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> touch pad <opinion> crappy <pos> mouse <opinion> prefer <pos> desktop replacement machine <opinion> perfect"
+    },
+    {
+        "sentence": "i have had this laptop for about a year now, and i love it.",
+        "quad_seq": [
+            " <pos> laptop <opinion> love",
+            " <pos> laptop <opinion> love <pos> laptop <opinion> love",
+            "",
+            " <pos> laptop <opinion> love <pos> laptop <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the battery life is great, as well as memory capability; however the price is too expensive. ( ... )",
+        "quad_seq": [
+            " <pos> battery life <opinion> great <pos> memory capability <opinion> great <neg> none <opinion> expensive",
+            " <pos> battery life <opinion> great <pos> memory capacity <opinion> great <neg> none <opinion> expensive",
+            " <pos> battery life <opinion> great <pos> memory capability <opinion> great <neg> none <opinion> expensive",
+            " <pos> battery life <opinion> great <pos> memory ability <opinion> great <neg> none <opinion> expensive"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i'm very happy with the laptop.",
+        "quad_seq": [
+            " <pos> laptop <opinion> happy",
+            " <pos> laptop <opinion> happy <pos> laptop <opinion> happy",
+            " <pos> laptop <opinion> happy <neg> laptop <opinion> happy",
+            " <pos> laptop <opinion> happy <pos> laptop <opinion> satisfied"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "vendor even provide extra memory and larger drive.",
+        "quad_seq": [
+            " <pos> memory <opinion> none <pos> drive <opinion> larger",
+            " <pos> memory <opinion> none <pos> drive <opinion> bigger",
+            " <pos> memory <opinion> larger <pos> drive <opinion> larger",
+            " <neg> memory <opinion> none <pos> drive <opinion> larger"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great product in ( almost ) mint condition, everything is functioning well so far and i'm more than glad l bought it.",
+        "quad_seq": [
+            " <pos> product <opinion> great <pos> product <opinion> well <pos> product <opinion> glad",
+            " <pos> product <opinion> great <pos> product <opinion> well",
+            " <pos> product <opinion> great <pos> product <opinion> well <pos> product <opinion> glad",
+            " <pos> product <opinion> great <pos> none <opinion> well <pos> product <opinion> glad"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "the keyboard is great, screen is good and overall quality is very good.",
+        "quad_seq": [
+            " <pos> keyboard <opinion> great <pos> screen <opinion> good <pos> none <opinion> none",
+            " <pos> keyboard <opinion> great <pos> screen <opinion> good <pos> quality <opinion> none",
+            " <pos> keyboard <opinion> great <pos> screen <opinion> good <pos> overall quality <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> keyboard <opinion> great <pos> screen <opinion> good <pos> none <opinion> good"
+    },
+    {
+        "sentence": "i loved it but the battery life....well, had no life...returned it!",
+        "quad_seq": [
+            " <pos> none <opinion> loved <neg> battery life <opinion> none",
+            " <pos> none <opinion> loved <neg> battery life <opinion> well <neg> battery life <opinion> none",
+            " <pos> none <opinion> loved <neg> battery life <opinion> well",
+            " <pos> none <opinion> loved <neg> battery life <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "bad..the laptop always is freezen..i could not sell it..",
+        "quad_seq": [
+            " <neg> laptop <opinion> bad",
+            " <neg> laptop <opinion> bad <neg> laptop <opinion> none",
+            " <neg> laptop <opinion> bad <neg> laptop <opinion> freezen",
+            " <neg> laptop <opinion> bad"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "it was a rebuild and they did a great job on it!",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "the only thing i don't like is it is a little noisy at times.",
+        "quad_seq": [
+            " <neg> none <opinion> 't like",
+            " <neg> none <opinion> 't like <neg> none <opinion> noisy",
+            " <neg> none <opinion> os <neg> none <opinion> 't like",
+            " <neg> none <opinion> os <neg> none <opinion> noisy"
+        ],
+        "perfered_option": 1,
+        "quad_human": " <neg> none <opinion> none"
+    },
+    {
+        "sentence": "after surviving more than a dozen falls the thinkpad keeps on chugging along.",
+        "quad_seq": [
+            " <neg> thinkpad <opinion> none",
+            " <neg> thinkpad <opinion> none",
+            " <neg> thinkpad <opinion> none",
+            " <neg> thinkpad <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> thinkpad <opinion> none"
+    },
+    {
+        "sentence": "very good laptop works really good.",
+        "quad_seq": [
+            " <pos> laptop <opinion> good <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> good <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> good <pos> laptop <opinion> none <pos> laptop <opinion> none",
+            " <pos> laptop <opinion> good <pos> laptop <opinion> none <pos> laptop <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i don't believe i've even saved money since there are brand new laptops out there for the same price, bummer :(",
+        "quad_seq": [
+            " <neg> laptops <opinion> bummer",
+            " <neg> laptops <opinion> bummer <neg> laptops <opinion> bummer",
+            " <neg> laptops <opinion> bummer <pos> laptops <opinion> bummer",
+            " <neg> laptops <opinion> bummer <neg> laptops <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it has linux os.i just wish it was xp.",
+        "quad_seq": [
+            " <neg> linux os <opinion> none",
+            " <neu> linux os <opinion> none",
+            " <neu> linux os <opinion> none",
+            " <neg> linux os <opinion> none"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "it's a great little computer, actually.",
+        "quad_seq": [
+            " <pos> computer <opinion> great",
+            " <pos> computer <opinion> great <pos> computer <opinion> great",
+            " <pos> computer <opinion> great <pos> none <opinion> great",
+            " <pos> computer <opinion> great <pos> computer <opinion> wonderful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "but otherwise i am very happy with my purchase.",
+        "quad_seq": [
+            " <pos> none <opinion> happy",
+            " <pos> none <opinion> happy <pos> none <opinion> happy",
+            " <neg> none <opinion> happy",
+            " <pos> none <opinion> happy <neg> none <opinion> happy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "and except for when it has contracted a virus ( ok, probably my own fault ), this thing has been rock solid.",
+        "quad_seq": [
+            " <pos> none <opinion> solid",
+            " <pos> none <opinion> rock solid",
+            " <pos> none <opinion> solid",
+            " <pos> none <opinion> rock solid"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is still powerful to do presentations.",
+        "quad_seq": [
+            " <pos> none <opinion> powerful",
+            " <pos> none <opinion> powerful",
+            " <pos> it <opinion> powerful",
+            " <pos> none <opinion> powerful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the computer would not turn on even with a new battery and everything else.",
+        "quad_seq": [
+            " <neg> computer <opinion> none",
+            " <neg> computer <opinion> none <neg> battery <opinion> none",
+            " <neg> computer <opinion> none <neg> battery <opinion> none",
+            " <neg> computer <opinion> none <neg> battery <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "very light,can fit in my work bag.",
+        "quad_seq": [
+            " <pos> none <opinion> light",
+            " <pos> none <opinion> light",
+            " <pos> none <opinion> lightweight",
+            " <pos> none <opinion> lighter"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it does the job and does it well.",
+        "quad_seq": [
+            " <pos> none <opinion> well",
+            " <pos> none <opinion> well <pos> none <opinion> well",
+            " <pos> none <opinion> well <pos> none <opinion> well",
+            " <pos> none <opinion> well <pos> none <opinion> well"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i was taken aback by the very good condition of the think pad.",
+        "quad_seq": [
+            " <pos> think pad <opinion> good",
+            " <pos> think pad <opinion> good",
+            " <pos> think pad <opinion> good",
+            " <pos> think pad <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i love the extra mouse option.",
+        "quad_seq": [
+            " <pos> mouse option <opinion> love",
+            " <pos> mouse option <opinion> love",
+            " <pos> mouse option <opinion> love <pos> mouse option <opinion> love",
+            " <pos> mouse option <opinion> love"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is great it fits my office space perfectly and has more disk storage than i'm used to...this was a good buy",
+        "quad_seq": [
+            " <pos> none <opinion> great <pos> none <opinion> perfectly <pos> disk storage <opinion> none",
+            " <pos> none <opinion> great <pos> none <opinion> perfectly <pos> disk storage <opinion> good",
+            " <pos> none <opinion> great <pos> none <opinion> perfectly <pos> disk storage <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> perfectly <pos> disk storage <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is also a great computer to give to your older parents that are not computer users.",
+        "quad_seq": [
+            " <pos> computer <opinion> great",
+            " <pos> computer <opinion> great <pos> computer <opinion> none",
+            " <pos> computer <opinion> great <pos> computer <opinion> great",
+            " <pos> computer <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i doesn't come with any microsoft office items or games, but was easy to install.",
+        "quad_seq": [
+            " <pos> none <opinion> easy",
+            " <pos> none <opinion> easy <pos> none <opinion> none",
+            " <pos> none <opinion> easy <pos> none <opinion> easy",
+            " <pos> none <opinion> easy <pos> microsoft office items <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "you have to install microsoft office on it, it only comes with word pad.",
+        "quad_seq": [
+            " <neg> microsoft office <opinion> none",
+            " <neg> word pad <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the unit was in great shape and works just as i would expect.",
+        "quad_seq": [
+            " <pos> unit <opinion> great",
+            " <pos> unit <opinion> great <pos> unit <opinion> none",
+            " <pos> unit <opinion> great",
+            " <pos> unit <opinion> great"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "the screen is excellent for web browsing and playing games.",
+        "quad_seq": [
+            " <pos> screen <opinion> excellent",
+            " <pos> screen <opinion> excellent",
+            " <pos> screen <opinion> excelent",
+            " <pos> screen <opinion> superb"
+        ],
+        "perfered_option": 0,
+        "quad_human": " <pos> screen <opinion> excellent"
+    },
+    {
+        "sentence": "for $130 i got a better laptop, and the thing is built like a tank.",
+        "quad_seq": [
+            " <pos> laptop <opinion> better",
+            " <pos> laptop <opinion> better <pos> none <opinion> none",
+            " <pos> laptop <opinion> better <pos> none <opinion> built like a tank",
+            " <pos> laptop <opinion> better <pos> laptop <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i can't find enough technical details to base a decision to buy the product.",
+        "quad_seq": [
+            " <neu> product <opinion> none",
+            " <neg> product <opinion> none",
+            " <neu> product <opinion> none",
+            " <neg> product <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "a refurbished unit that is well worth the cost.",
+        "quad_seq": [
+            " <pos> unit <opinion> well worth",
+            " <pos> unit <opinion> well worth",
+            " <pos> unit <opinion> well worth",
+            " <pos> unit <opinion> well worth"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the price was unbeatable and the purchaser was very good.",
+        "quad_seq": [
+            " <pos> none <opinion> unbeatable <pos> purchaser <opinion> good",
+            " <pos> none <opinion> unbeatable <pos> none <opinion> good",
+            " <pos> none <opinion> unbeatable <pos> purchaser <opinion> good",
+            " <pos> none <opinion> good <pos> purchaser <opinion> good"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> unbeatable <pos> purchaser <opinion> good"
+    },
+    {
+        "sentence": "i also like that the keyboard keys aren't stiff like other laptops i've used; it makes it much easier to type :)",
+        "quad_seq": [
+            " <pos> keyboard keys <opinion> like <pos> keyboard keys <opinion> easier",
+            " <pos> keyboard keys <opinion> like <pos> keyboard keys <opinion> easier",
+            " <pos> keyboard keys <opinion> like <pos> keyboard keys <opinion> 't stiff like",
+            " <pos> keyboard keys <opinion> like"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "had it for a week now, for less than 200$, it worked great.i installed windows 7, arrived with 1.5gb ram, so it operates all tasks as net, office and movies.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> ram <opinion> none",
+            " <pos> none <opinion> great <pos> ram <opinion> great",
+            " <pos> none <opinion> great <neu> ram <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the laptop was an used, dusty computer.",
+        "quad_seq": [
+            " <neg> laptop <opinion> used <neg> computer <opinion> dusty",
+            " <neg> laptop <opinion> used <neg> laptop <opinion> dusty",
+            " <neg> laptop <opinion> dusty <neg> computer <opinion> used",
+            " <neu> laptop <opinion> used <neg> computer <opinion> dusty"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "i would say this computer is a very good buy!!",
+        "quad_seq": [
+            " <pos> computer <opinion> good",
+            " <pos> computer <opinion> good <pos> computer <opinion> good",
+            " <pos> computer <opinion> good <neg> computer <opinion> good",
+            " <pos> computer <opinion> good <pos> Computer <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is being used for my daughter in high school and she loves it.",
+        "quad_seq": [
+            " <pos> none <opinion> loves",
+            " <pos> none <opinion> loves <pos> none <opinion> loves",
+            " <pos> this <opinion> loves",
+            " <pos> none <opinion> loves <neg> none <opinion> loves"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is my third apple laptop and am pleased by the ease of use and the features included on this computer.",
+        "quad_seq": [
+            " <pos> apple laptop <opinion> pleased <pos> features <opinion> ease",
+            " <pos> apple laptop <opinion> pleased <pos> apple laptop <opinion> ease",
+            " <pos> apple laptop <opinion> pleased <pos> computer <opinion> ease",
+            " <pos> apple laptop <opinion> pleased <pos> features <opinion> pleased"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "my only complaint is that some of the software that was bundled for a free-trial offer has already expired.",
+        "quad_seq": [
+            " <neg> software <opinion> complaint",
+            " <neg> software <opinion> complaint <neg> software <opinion> none",
+            " <neg> software <opinion> complaint",
+            " <neg> software <opinion> complaint <neg> software <opinion> expired"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it looks like you had better not drop, bang, or verbally insult the g4.",
+        "quad_seq": [
+            " <neg> g4 <opinion> none",
+            " <neg> g4 <opinion> better",
+            " <neg> g4 <opinion> none",
+            " <neg> g4, <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am blown away by its speed, agility and ease of use.",
+        "quad_seq": [
+            " <pos> none <opinion> blown away <pos> none <opinion> agility <pos> none <opinion> ease",
+            " <pos> none <opinion> blown away <pos> none <opinion> ease",
+            " <pos> speed <opinion> none <pos> agility <opinion> none <pos> none <opinion> ease",
+            " <pos> none <opinion> blown away <pos> none <opinion> agility <pos> none <opinion> ease"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am not a genius when it comes to computers and the ibook was the perfect fit for me.",
+        "quad_seq": [
+            " <pos> ibook <opinion> perfect",
+            " <neg> ibook <opinion> perfect",
+            " <neu> ibook <opinion> perfect",
+            " <pos> ibook <opinion> perfect"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the os x software is uncrashable and so easy to use.",
+        "quad_seq": [
+            " <pos> os x software <opinion> easy",
+            " <pos> os x software <opinion> uncrashable <pos> os x software <opinion> easy",
+            " <pos> os x software <opinion> easy",
+            " <pos> os x software <opinion> uncrashable <pos> os x software <opinion> easy"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this laptop is very user friendly, and has a lot of unique capabilities.",
+        "quad_seq": [
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "best hardware and software for the price!!",
+        "quad_seq": [
+            " <pos> hardware <opinion> best <pos> software <opinion> best",
+            " <pos> hardware <opinion> best <pos> software <opinion> best",
+            " <pos> hardware <opinion> best <pos> software <opinion> best <pos> software <opinion> best",
+            " <pos> hardware <opinion> best <pos> software <opinion> best <pos> hardware <opinion> best"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> hardware <opinion> best <pos> software <opinion> best"
+    },
+    {
+        "sentence": "the itme arrived on time and the package was very well packed, no harme was done to the item.",
+        "quad_seq": [
+            " <pos> itme <opinion> none <pos> package <opinion> well",
+            " <pos> none <opinion> none <pos> package <opinion> well",
+            " <pos> itme <opinion> none <pos> package <opinion> well <pos> item <opinion> none",
+            " <pos> itme <opinion> none <pos> package <opinion> well"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i hope to kiss windows good bye....",
+        "quad_seq": [
+            " <pos> windows <opinion> good",
+            " <neg> windows <opinion> good",
+            " <neu> windows <opinion> good",
+            " <pos> windows <opinion> good"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "great for dvd authoring, games and the net... buy it you'll love it!",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> love",
+            " <pos> none <opinion> love",
+            " <pos> dvd authoring <opinion> great <pos> none <opinion> love"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "this laptop is very user friendly, and has a lot of unique capabilities.",
+        "quad_seq": [
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique",
+            " <pos> laptop <opinion> friendly <pos> laptop <opinion> unique"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is the best portable you can get for your money.",
+        "quad_seq": [
+            " <pos> portable <opinion> best",
+            " <pos> none <opinion> best",
+            " <pos> portability <opinion> best",
+            " <pos> this <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is the first time that i have an amd processor, and the overall performance is great.",
+        "quad_seq": [
+            " <pos> amd processor <opinion> great",
+            " <pos> amd processor <opinion> great <pos> amd processor <opinion> great",
+            " <pos> amd processor <opinion> great <pos> amd processor <opinion> great",
+            " <pos> amd processor <opinion> great <pos> performance <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it is compact and light - easy to carry with you.",
+        "quad_seq": [
+            " <pos> none <opinion> compact <pos> none <opinion> light <pos> none <opinion> easy",
+            " <pos> none <opinion> compact <pos> none <opinion> light <pos> none <opinion> easy",
+            " <pos> none <opinion> compact <pos> none <opinion> light <pos> none <opinion> easy",
+            " <pos> none <opinion> compact <pos> none <opinion> light <pos> none <opinion> easy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i got problems with this product.....",
+        "quad_seq": [
+            " <neg> product <opinion> none",
+            " <neg> product <opinion> none",
+            " <neg> product <opinion> none",
+            " <neg> product <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the screen is bright, the various ports available on all sides is handy and the battery life is ok.",
+        "quad_seq": [
+            " <pos> screen <opinion> bright <pos> ports <opinion> handy <neu> battery life <opinion> ok",
+            " <pos> screen <opinion> bright <pos> ports <opinion> handy <neu> battery life <opinion> ok",
+            " <pos> screen <opinion> bright <pos> ports <opinion> handy <pos> battery life <opinion> ok",
+            " <pos> screen <opinion> bright <pos> ports <opinion> handy <neu> battery life <opinion> ok"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> screen <opinion> bright <pos> ports <opinion> handy <neu> battery life <opinion> ok"
+    },
+    {
+        "sentence": "two reasons why this unit does not get five stars: 1.",
+        "quad_seq": [
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none",
+            " <neg> unit <opinion> none <neg> unit <opinion> none",
+            " <neg> unit <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it has everthing and more, wireless is the best thing ever.",
+        "quad_seq": [
+            " <pos> wireless <opinion> best",
+            " <pos> none <opinion> best <pos> wireless <opinion> best",
+            " <pos> none <opinion> best <pos> wireless <opinion> best",
+            " <pos> none <opinion> best <pos> none <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the design looks fine, but the material seems fragile.",
+        "quad_seq": [
+            " <pos> design <opinion> fine <neg> material <opinion> fragile",
+            " <pos> design <opinion> fine <neg> materials <opinion> fragile",
+            "",
+            " <pos> design <opinion> fine <pos> material <opinion> fragile"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "does anyone want to buy a useless paperweight?",
+        "quad_seq": [
+            " <neg> paperweight <opinion> useless",
+            " <neg> paperweight <opinion> useless <neg> paperweight <opinion> useless",
+            " <neg> none <opinion> useless",
+            " <neg> paperweight <opinion> useless <neg> none <opinion> useless"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "i'm very pleased with the product and the price.",
+        "quad_seq": [
+            " <pos> product <opinion> pleased <pos> product <opinion> pleased",
+            " <pos> product <opinion> pleased <pos> product <opinion> pleased",
+            " <pos> product <opinion> pleased <pos> product <opinion> pleased",
+            " <pos> product <opinion> pleased"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "and its not bad for playing games too.",
+        "quad_seq": [
+            " <pos> none <opinion> not bad",
+            " <pos> none <opinion> not bad",
+            " <neu> none <opinion> not bad",
+            " <pos> none <opinion> not bad"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i mainly watch videos and listen to music with it, and these speakers and the monitor are probably the best around.",
+        "quad_seq": [
+            " <pos> speakers <opinion> best <pos> monitor <opinion> best",
+            " <pos> speakers <opinion> best <pos> monitor <opinion> best",
+            " <pos> speakers <opinion> best <pos> monitor <opinion> best",
+            " <pos> speakers <opinion> best <pos> monitor <opinion> best <pos> monitor <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is the ideal desktop replacement.",
+        "quad_seq": [
+            " <pos> desktop replacement <opinion> ideal",
+            " <pos> desktop replacement <opinion> ideal",
+            " <pos> desktop replacement <opinion> ideal",
+            " <pos> none <opinion> ideal"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great screen, very quick for office work/internet.",
+        "quad_seq": [
+            " <pos> screen <opinion> great <pos> none <opinion> quick",
+            " <pos> screen <opinion> great <pos> screen <opinion> quick",
+            " <pos> screen <opinion> great <pos> screen <opinion> quick",
+            " <pos> screen <opinion> great <pos> none <opinion> quickly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "standard sony style display, good software comparing with the prior laptop models.",
+        "quad_seq": [
+            " <pos> sony style display <opinion> good <pos> software <opinion> good",
+            " <pos> standard sony style display <opinion> good <pos> software <opinion> good",
+            " <pos> sony style display <opinion> good <pos> software <opinion> good",
+            " <pos> sony style display <opinion> good <pos> software <opinion> good"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> sony style display <opinion> standard <pos> software <opinion> good"
+    },
+    {
+        "sentence": "i'm sorry i got carried away by the glitz and glamour of this beautiful but troublesome laptop.",
+        "quad_seq": [
+            " <pos> laptop <opinion> beautiful <neg> laptop <opinion> troublesome",
+            " <pos> laptop <opinion> beautiful <neg> laptop <opinion> troublesome",
+            " <pos> laptop <opinion> beautiful <neg> laptop <opinion> troublesome",
+            " <pos> laptop <opinion> beautiful <neg> laptop <opinion> troublesome"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i've had my notebook for a while now and haven't had any problems with it.",
+        "quad_seq": [
+            " <pos> notebook <opinion> none",
+            " <pos> notebook <opinion> none",
+            " <neu> notebook <opinion> none",
+            " <pos> notebook <opinion> none."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "if i had known that toshiba was selling the m45-s169 with a substandard battery, i would have selected a different computer.",
+        "quad_seq": [
+            " <neu> toshiba <opinion> none",
+            " <neg> toshiba <opinion> none",
+            " <neu> toshiba <opinion> none",
+            " <neu> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> toshiba <opinion> none <neg> battery <opinion> substandard"
+    },
+    {
+        "sentence": "this is my second satellite and i can see it has improved from the last one.",
+        "quad_seq": [
+            " <pos> satellite <opinion> improved",
+            " <pos> satellite <opinion> improved",
+            " <pos> satellite <opinion> improved",
+            " <pos> none <opinion> improved"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i received my order today and the seal was broken!",
+        "quad_seq": [
+            " <neg> seal <opinion> broken",
+            " <neg> seal <opinion> broken",
+            " <neg> seal <opinion> broken",
+            " <neg> seal <opinion> broke"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "amazon is always a 5-star in my book!",
+        "quad_seq": [
+            " <pos> amazon <opinion> none",
+            " <pos> amazon <opinion> 5-star",
+            " <pos> amazon <opinion> five stars",
+            " <pos> amazon <opinion> five star"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "the computer had not been turned on or set up and everything looked and performed perfectly and like new but i fould it strange, especially after reading the open-box comments here.",
+        "quad_seq": [
+            " <pos> computer <opinion> perfectly <pos> computer <opinion> strange",
+            " <pos> computer <opinion> perfectly <pos> computer <opinion> like new <neg> computer <opinion> strange",
+            " <pos> computer <opinion> perfectly <pos> computer <opinion> like new <neg> computer <opinion> strange",
+            " <pos> computer <opinion> perfectly <pos> computer <opinion> weird"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "but if you would not like to take the risk, just try other shops.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> shop <opinion> none",
+            " <neg> shops <opinion> none",
+            " <neg> none <opinion> not like"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i am sending it back too and am not sure if i will receive an new unopened laptop if i was to reorder.",
+        "quad_seq": [
+            " <neg> laptop <opinion> none",
+            " <neu> laptop <opinion> none",
+            " <neg> laptop <opinion> unopened",
+            " <neg> laptop <opinion> new"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "need to ship it back and exchange for a unopen one.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> unopen",
+            " <neg> none <opinion> none <neu> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this is my first sony notebook and i love it.",
+        "quad_seq": [
+            " <pos> sony notebook <opinion> love",
+            " <pos> sony notebook <opinion> love <pos> sony notebook <opinion> love",
+            "",
+            " <pos> sony notebook <opinion> love <pos> none <opinion> love"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "don't buy the sony vaio and if you do or have please file a complaint with the bbb online.",
+        "quad_seq": [
+            " <neg> sony vaio <opinion> none",
+            " <neg> sony vaio <opinion> none <neg> bbb <opinion> complaint",
+            " <neg> sony vaio <opinion> none <neg> bbb <opinion> complaint",
+            " <neg> sony vaio <opinion> none <neu> bbb <opinion> complaint"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "now i'm impressed with the speed and performance of this upgrade.",
+        "quad_seq": [
+            " <pos> speed <opinion> impressed <pos> performance <opinion> impressed",
+            " <pos> speed <opinion> impressed <pos> performance <opinion> impressed",
+            " <pos> none <opinion> impressed",
+            " <pos> performance <opinion> impressed"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i ordered 2 of these for christmas presents and sent one back immediately because the display was wonky when i started it up.",
+        "quad_seq": [
+            " <neg> display <opinion> wonky",
+            " <neg> display <opinion> wonky",
+            " <neg> display <opinion> wouldnky",
+            " <neg> display <opinion> wonky"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "did not feel anything is working on the machine.",
+        "quad_seq": [
+            " <neg> machine <opinion> none",
+            " <neg> machine <opinion> none",
+            " <neg> machine <opinion> none",
+            " <neg> machine <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "definitely a great way to get a mac without dropping $1,500",
+        "quad_seq": [
+            " <pos> mac <opinion> great",
+            " <pos> mac <opinion> great",
+            " <pos> mac <opinion> great <pos> mac <opinion> none",
+            " <pos> mac <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "never had a problem with the product.",
+        "quad_seq": [
+            " <pos> product <opinion> none",
+            " <pos> product <opinion> never had a problem",
+            " <pos> product <opinion> none",
+            " <pos> product <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the right product as anounced, right delivery timing",
+        "quad_seq": [
+            " <pos> product <opinion> right <pos> delivery timing <opinion> none",
+            " <pos> product <opinion> right <pos> delivery timing <opinion> right",
+            " <neu> product <opinion> none <pos> delivery timing <opinion> none",
+            " <neu> product <opinion> right <pos> delivery timing <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "wifi never really worked and died with in 4 months",
+        "quad_seq": [
+            " <neg> wifi <opinion> none",
+            " <neg> wifi <opinion> never worked <neg> wifi <opinion> died",
+            " <neg> wifi <opinion> never really worked <neg> wifi <opinion> died",
+            " <neg> wifi <opinion> never worked"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "looks and performs like a brand new macbook.",
+        "quad_seq": [
+            " <pos> macbook <opinion> none",
+            " <pos> macbook <opinion> new",
+            " <pos> none <opinion> none",
+            " <pos> macbook <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> macbook <opinion> none <pos> macbook <opinion> none"
+    },
+    {
+        "sentence": "a great price and everything was perfect... two weeks of having it and the laptop battery suddenly only works when plugged in.",
+        "quad_seq": [
+            " <pos> none <opinion> great <pos> laptop battery <opinion> perfect",
+            " <pos> none <opinion> great <neg> laptop battery <opinion> none",
+            " <pos> laptop <opinion> great <pos> laptop battery <opinion> perfect",
+            " <pos> none <opinion> great <neg> laptop battery <opinion> perfect"
+        ],
+        "perfered_option": 1,
+        "quad_human": " <pos> none <opinion> great <pos> none <opinion> perfect <neg> laptop battery <opinion> none"
+    },
+    {
+        "sentence": "had a few dents and scratches but other than that definitely worth the money i'm taking college classes on it right now and it works perfect and runs fast!",
+        "quad_seq": [
+            " <pos> none <opinion> perfect <pos> none <opinion> fast",
+            " <pos> none <opinion> perfect <pos> none <opinion> fast <pos> none <opinion> worth",
+            " <pos> none <opinion> perfect <pos> none <opinion> fast <pos> none <opinion> worth",
+            " <pos> none <opinion> perfect <pos> it <opinion> fast"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> none <opinion> scratches <pos> none <opinion> perfect <pos> none <opinion> fast <pos> none <opinion> worth"
+    },
+    {
+        "sentence": "would purchase from them again in a heartbeat.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "they even upgraded my ram, and hard drive!",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> ram <opinion> none <pos> hard drive <opinion> none",
+            " <pos> none <opinion> none <pos> ram <opinion> none <pos> hard drive <opinion> none",
+            " <pos> none <opinion> none <pos> hard drive <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "its crashed on me after about a year of use.",
+        "quad_seq": [
+            " <neg> none <opinion> crashed",
+            " <neg> none <opinion> crash",
+            " <neg> none <opinion> crashes",
+            " <neg> none <opinion> crashed."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i would buy another from them tomorrow!",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "so far so good, minor cosmetic scratches on bottom and normal wear and tear in other areas.",
+        "quad_seq": [
+            " <pos> none <opinion> good",
+            " <pos> none <opinion> good <neg> none <opinion> none",
+            " <pos> none <opinion> good <neg> none <opinion> cosmetic",
+            " <pos> none <opinion> good <neu> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "we got this laptop for a nice price.",
+        "quad_seq": [
+            " <pos> laptop <opinion> nice",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> nice",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> nice",
+            " <pos> laptop <opinion> nice <pos> laptop <opinion> nice."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great machine definitely would recommend this company",
+        "quad_seq": [
+            " <pos> machine <opinion> great <pos> company <opinion> recommend",
+            " <pos> machine <opinion> great <pos> machine <opinion> recommend",
+            " <pos> machine <opinion> great <pos> company <opinion> recommend",
+            " <pos> machine <opinion> great <pos> company <opinion> recommended"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the thing looks to me like it's brand new and everything works just as it should.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> new",
+            " <pos> none <opinion> new"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "exsprence was refreshing to have what you set out to do actually went well product is exactly what i needed very pleased",
+        "quad_seq": [
+            " <pos> product <opinion> refreshing <pos> product <opinion> well",
+            " <pos> product <opinion> refreshing <pos> product <opinion> pleased",
+            " <pos> product <opinion> refreshing <pos> product <opinion> well <pos> product <opinion> pleased",
+            " <pos> product <opinion> refreshing <pos> product <opinion> happy"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "and it still has issues.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> issues",
+            " <neg> it <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "got a lap top with a whole row on they keyboard not working.",
+        "quad_seq": [
+            " <neg> keyboard <opinion> none",
+            " <neg> keyboard <opinion> none",
+            " <neg> lap top <opinion> none",
+            " <neg> keyboard <opinion> not working"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the computer is working just fine, just getting adjusted to it will take more practice time.",
+        "quad_seq": [
+            " <neu> computer <opinion> fine",
+            " <pos> computer <opinion> fine",
+            " <neu> computer <opinion> fine <neu> computer <opinion> none",
+            " <pos> computer <opinion> fine <neu> computer <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "only takes a little bit of effort to get used to.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> it <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "wife loves the bigger screen.",
+        "quad_seq": [
+            " <pos> screen <opinion> loves",
+            " <pos> screen <opinion> loves <pos> screen <opinion> loves",
+            " <pos> screen <opinion> loves <pos> screen <opinion> bigger",
+            " <pos> screen <opinion> loves <pos> screen <opinion> big"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "do not buy from this seller!",
+        "quad_seq": [
+            " <neg> seller <opinion> none",
+            " <neg> seller <opinion> none <neg> seller <opinion> none",
+            " <neg> seller <opinion> none",
+            " <neg> seller <opinion> none <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "didn't boot up when i received it.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> 't boot up",
+            " <neg> boot up <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i received a defective product sent it back to the seller which said when they received the product that i somehow switched the laptop.",
+        "quad_seq": [
+            " <neg> product <opinion> defective <neg> seller <opinion> none",
+            " <neg> product <opinion> defective <neg> laptop <opinion> none",
+            " <neg> product <opinion> defective <neu> seller <opinion> none",
+            " <neg> product <opinion> defective <neg> seller <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i love the computer i use it every day.",
+        "quad_seq": [
+            " <pos> computer <opinion> love",
+            " <pos> computer <opinion> love <pos> computer <opinion> love",
+            " <pos> computer <opinion> love <pos> computer <opinion> none",
+            " <pos> computer <opinion> love <pos> computer <opinion> like"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "i've had it for years and just keep updating.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "excellent, everything in order and in perfect condition",
+        "quad_seq": [
+            " <pos> none <opinion> excellent <pos> none <opinion> perfect",
+            " <pos> none <opinion> excelent <pos> none <opinion> perfect",
+            " <pos> none <opinion> Excellent <pos> none <opinion> perfect",
+            " <pos> none <opinion> excellent <pos> everything <opinion> perfect"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this machine works great and has all the power you need to run powerful programs needing a lot of ram and power.",
+        "quad_seq": [
+            " <pos> machine <opinion> great <pos> machine <opinion> powerful",
+            " <pos> machine <opinion> great <pos> machine <opinion> powerful <pos> ram <opinion> none <pos> power <opinion> none",
+            " <pos> machine <opinion> great <pos> power <opinion> none",
+            " <pos> machine <opinion> great <pos> machine <opinion> powerful <pos> ram <opinion> none <pos> power <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "just received this laptop and it is completely busted up!!!!",
+        "quad_seq": [
+            " <neg> laptop <opinion> busted up",
+            " <neg> laptop <opinion> busted up",
+            " <neg> laptop <opinion> busted up",
+            " <neg> laptop <opinion> busted up!"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the computer was a bit broken and i think i wasted my money, sadly.",
+        "quad_seq": [
+            " <neg> computer <opinion> broken <neg> computer <opinion> sadly",
+            " <neg> computer <opinion> broke <neg> computer <opinion> sadly",
+            " <neg> computer <opinion> broken <neg> computer <opinion> sadly",
+            " <neg> computer <opinion> broken <neg> computer <opinion> sadly"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> computer <opinion> broken <neg> computer <opinion> sadly"
+    },
+    {
+        "sentence": "battery died after 35 days and amazon would not honor it",
+        "quad_seq": [
+            " <neg> battery <opinion> died <neg> amazon <opinion> none",
+            " <neg> battery <opinion> died <neg> amazon <opinion> none",
+            " <neg> battery <opinion> died <neg> amazon <opinion> none",
+            " <neg> battery <opinion> died"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "first experience with mac vs. pc, but no issues with the product or purchasing through amazon.",
+        "quad_seq": [
+            " <neu> mac vs. pc <opinion> none",
+            " <neu> mac <opinion> none <neu> pc <opinion> none",
+            " <pos> mac vs. pc <opinion> none",
+            " <neu> mac vs. pc <opinion> none <pos> product <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neu> mac vs. pc <opinion> none <neu> amazon <opinion> no issues"
+    },
+    {
+        "sentence": "got a good price and everything works really well.",
+        "quad_seq": [
+            " <pos> none <opinion> good <pos> none <opinion> well",
+            " <pos> none <opinion> nice <pos> none <opinion> well",
+            " <pos> none <opinion> decent <pos> none <opinion> well",
+            " <pos> none <opinion> good <pos> none <opinion> well"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "this was a great buy.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great",
+            " <pos> none <opinion> great <neg> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "the charger was missing a piece and that was not mentioned.",
+        "quad_seq": [
+            " <neg> charger <opinion> none",
+            " <neg> charger <opinion> none",
+            " <neg> charger <opinion> none",
+            " <neg> charger <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "prefer os no further than mt.",
+        "quad_seq": [
+            " <pos> os <opinion> prefer",
+            " <neg> os <opinion> prefer",
+            " <neu> os <opinion> prefer",
+            " <pos> os <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "found out the hard way this dealer is not an sanction apple dealer.",
+        "quad_seq": [
+            " <neg> dealer <opinion> none",
+            " <neg> dealer <opinion> none",
+            " <neg> dealer <opinion> none",
+            " <neg> dealer <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "it looks like it was never used.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "have had numerous bro owls with start up wifi connection screen glitches and random shut down",
+        "quad_seq": [
+            " <neg> start up wifi <opinion> none",
+            " <neg> wifi <opinion> none",
+            " <neg> start up wifi connection screen <opinion> none",
+            " <neg> start up wifi <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> wifi connection <opinion> none <neg> none <opinion> none"
+    },
+    {
+        "sentence": "worked okay for less than a year, computer shop looked at it and says the logistics board went out, would cost more than half as much as it costs me to purchase in the first place, not going to do it.",
+        "quad_seq": [
+            " <neu> computer shop <opinion> okay <neg> logistics board <opinion> none",
+            " <neu> computer shop <opinion> okay <neg> logistics board <opinion> none",
+            " <neu> computer shop <opinion> okay <neg> logistics board <opinion> none",
+            " <neu> computer shop <opinion> okay <neg> logistic board <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neu> none <opinion> okay <neg> logistics board <opinion> went out <neg> none <opinion> none"
+    },
+    {
+        "sentence": "costed me a fortune in repairs.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "sell your mac sold this to me and when i got it in it worked fine but then i had an interesting monitor issue occur.",
+        "quad_seq": [
+            " <pos> mac <opinion> fine <neg> monitor <opinion> interesting",
+            " <pos> mac <opinion> fine <neg> monitor <opinion> interesting",
+            " <neu> mac <opinion> fine <neg> monitor <opinion> interesting",
+            " <neu> mac <opinion> fine <neg> monitor <opinion> interesting"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "matched description, quick shipping and i'm a happy customer.",
+        "quad_seq": [
+            " <pos> shipping <opinion> quick <pos> none <opinion> happy",
+            " <pos> shipping <opinion> quick <pos> customer <opinion> happy",
+            " <pos> shipping <opinion> quick <pos> none <opinion> happy",
+            " <pos> shipping <opinion> quick <pos> none <opinion> happy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "everything worked great accept a usb port doesn't work",
+        "quad_seq": [
+            " <pos> none <opinion> great <neg> usb port <opinion> none",
+            " <pos> none <opinion> great <neg> usb port <opinion> none",
+            " <pos> none <opinion> great <neg> usb port <opinion> none",
+            " <pos> none <opinion> great <neg> usb port <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "considerable savings for a 3 yr old machine in great shape.",
+        "quad_seq": [
+            " <pos> machine <opinion> great",
+            " <pos> machine <opinion> great <pos> machine <opinion> none",
+            " <pos> machine <opinion> great <pos> machine <opinion> great",
+            " <pos> machine <opinion> great <pos> machine <opinion> considerable"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    }
+]

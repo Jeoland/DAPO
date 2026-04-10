@@ -1,0 +1,2202 @@
+﻿[
+    {
+        "sentence": "Our server was easy going, also friendly, and helpful.",
+        "quad_seq": [
+            " <pos> server <opinion> easy going <pos> server <opinion> friendly <pos> server <opinion> helpful",
+            " <pos> server <opinion> easy going <pos> service <opinion> friendly <pos> server <opinion> helpful",
+            " <pos> server <opinion> easy heading <pos> server <opinion> friendly <pos> server <opinion> helpful",
+            " <pos> server <opinion> easy <pos> server <opinion> friendly <pos> server <opinion> helpful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "great lunch special $5.50 - chicken teriyaki and soda.",
+        "quad_seq": [
+            " <pos> lunch special <opinion> great <pos> chicken teriyaki and soda <opinion> great",
+            " <pos> lunch special <opinion> great <pos> chicken teriyaki and soda <opinion> great",
+            " <pos> lunch special <opinion> great <pos> chicken teriyaki <opinion> great <pos> soda <opinion> great",
+            " <pos> lunch special <opinion> great <pos> chicken teriyaki <opinion> great <pos> soda <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The monk who works here is very friendly and makes good suggestions for special treats to eat from the menu.",
+        "quad_seq": [
+            " <pos> monk <opinion> friendly <pos> monk <opinion> good suggestions",
+            " <pos> monk <opinion> friendly <pos> special treats <opinion> none",
+            " <pos> monk <opinion> friendly",
+            " <pos> monk <opinion> friendly <pos> monk <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The free breakfast buffet was a big hit with guests, and there was a lot of space in the lounge area for everyone to mingle and catch up over breakfast the next day.",
+        "quad_seq": [
+            " <pos> free breakfast buffet <opinion> hit <pos> lounge area <opinion> space",
+            " <pos> free breakfast buffet <opinion> hit <pos> lounge area <opinion> plenty",
+            " <pos> breakfast buffet <opinion> hit <pos> lounge area <opinion> space",
+            " <pos> free breakfast buffet <opinion> hit <pos> lounge area <opinion> space"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Will not order this particular cake again.",
+        "quad_seq": [
+            " <neg> cake <opinion> none",
+            " <neg> cake <opinion> not order <neg> cake <opinion> none",
+            " <neg> cake <opinion> none <neg> cake <opinion> none",
+            " <neg> cake <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The pretzels are super good.",
+        "quad_seq": [
+            " <pos> pretzels <opinion> good",
+            " <pos> pretzels <opinion> good <pos> pretzels <opinion> good",
+            " <pos> pretzels <opinion> good <pos> none <opinion> good",
+            " <pos> pretzels <opinion> good <pos> pretzels <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Despite that minor tweak, LOVE this place!!!!",
+        "quad_seq": [
+            " <pos> place <opinion> LOVE",
+            " <pos> place <opinion> love",
+            " <pos> place <opinion> LOVE <neg> place <opinion> minor tweak",
+            " <pos> place <opinion> LOVE <neg> place <opinion> minor"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They could use some more people who enjoy working there.",
+        "quad_seq": [
+            " <pos> none <opinion> enjoy",
+            " <pos> none <opinion> enjoy",
+            " <pos> none <opinion> enjoy",
+            " <pos> none <opinion> like"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "The staff was very courteous and knowledgeable.",
+        "quad_seq": [
+            " <pos> staff <opinion> courteous <pos> staff <opinion> knowledgeable",
+            " <pos> staff <opinion> courteous <pos> staff <opinion> knowledgeable.",
+            " <pos> staff <opinion> courteous <pos> service <opinion> knowledgeable",
+            " <pos> service <opinion> courteous <pos> staff <opinion> knowledgeable"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Stood in line for about 15 minutes, then the door matron let me in, to stand in another line( very long ).",
+        "quad_seq": [
+            " <neg> door matron <opinion> none",
+            " <neg> door matron <opinion> long",
+            " <neg> door matron <opinion> none <neg> none <opinion> long",
+            " <neg> door matron <opinion> long <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": " <neg> none <opinion> none"
+    },
+    {
+        "sentence": "Would come again just for the coffee.",
+        "quad_seq": [
+            " <pos> coffee <opinion> none",
+            " <pos> coffee <opinion> none",
+            " <pos> coffee <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The value is tremendous here for the amount of succulent meat and I've paid four times as much for less of an experience.",
+        "quad_seq": [
+            " <pos> meat <opinion> succulent <pos> none <opinion> tremendous",
+            " <pos> meat <opinion> succulent <pos> meat <opinion> incredible <neg> none <opinion> none",
+            " <pos> meat <opinion> succulent <pos> none <opinion> incredible",
+            " <pos> meat <opinion> succulent <pos> meat <opinion> tremendous <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": " <pos> meat <opinion> succulent <pos> none <opinion> tremendous"
+    },
+    {
+        "sentence": "Some salad plates, including mine, were at the table when we were leaving.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> salad plates <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> salad plate <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Went to their second location in Pioneer Square and ordered the Philly Cheesesteak and it was good.",
+        "quad_seq": [
+            " <pos> Philly Cheesesteak <opinion> good",
+            " <pos> Philly Cheesesteak <opinion> good <pos> none <opinion> good",
+            "",
+            " <pos> Philly Cheesesteak <opinion> good <pos> Philly Cheesesteak <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "My favorites though are the Sopressato and the Mushroom.",
+        "quad_seq": [
+            " <pos> Sopressato <opinion> favorites <pos> Mushroom <opinion> favorites",
+            " <pos> Sopressato <opinion> favorites <pos> Mushroom <opinion> favorite",
+            " <pos> Sopressato <opinion> favorite <pos> Mushroom <opinion> favorite",
+            " <pos> Sopressato <opinion> favorite <pos> Mushroom <opinion> favorites"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I've only been once but I keep meaning to go back as it was so great ( just a bit out of my way ).",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <neg> none <opinion> none",
+            " <pos> none <opinion> great <neg> none <opinion> none",
+            " <pos> none <opinion> great <neg> none <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "They also managed to keep the tone friendly as opposed to \"rushing you out\" - but make no mistake once a table left they wasted no time in cleaning it and making it available.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <pos> none <opinion> friendly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I have also heard their tasting menu is a fresh and amazing treat.",
+        "quad_seq": [
+            " <pos> tasting menu <opinion> fresh <pos> tasting menu <opinion> amazing",
+            " <pos> tasting menu <opinion> fresh <pos> tasting menu <opinion> incredible",
+            " <pos> tasting menu <opinion> fresh <pos> tasting menu <opinion> amazing",
+            " <pos> tasting menu <opinion> fresh <pos> sampling menu <opinion> amazing"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This particular experience was the worst and embarrassing because I talked up the place to my out of town guest.",
+        "quad_seq": [
+            " <neg> none <opinion> worst <neg> none <opinion> embarrassing",
+            " <neg> none <opinion> worst <neg> none <opinion> embarrassing",
+            " <neg> place <opinion> worst <neg> place <opinion> embarrassing",
+            " <neg> place <opinion> worst <neg> place <opinion> embarrassing"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "Run by a bunch of bigots.",
+        "quad_seq": [
+            " <neg> none <opinion> bigots",
+            " <neg> none <opinion> none",
+            " <neu> none <opinion> bigots",
+            " <neg> none <opinion> bigots."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "So it saddens me that I waited on a Sunday afternoon at 1:30 with staff running around looking busy but not actually taking my order.",
+        "quad_seq": [
+            " <neg> staff <opinion> busy",
+            " <neg> staff <opinion> busy <neg> staff <opinion> sad",
+            " <neg> staff <opinion> busy <neg> none <opinion> sad",
+            " <neg> staff <opinion> none"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "Generous amount of tripe and meat!",
+        "quad_seq": [
+            " <pos> tripe <opinion> Generous <pos> meat <opinion> Generous",
+            " <pos> tripe <opinion> generous <pos> meat <opinion> Generous",
+            " <pos> tripe <opinion> Generous <pos> meat <opinion> Generate",
+            " <pos> tripe <opinion> Generous <pos> meat <opinion> Generous"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They bring a two-tiered production with a basket of fresh tortilla chips and 5 or 6 different salsas, all of which were delicious and not at all 'omg my mouth, it's on fire' I ordered a house margarita ( rocks with salt please! )",
+        "quad_seq": [
+            " <pos> tortilla chips <opinion> fresh <pos> salsas <opinion> delicious <pos> house margarita <opinion> none",
+            " <pos> tortilla chips <opinion> fresh <pos> salsas <opinion> delicious <neu> house margarita <opinion> none",
+            " <pos> tortilla chips <opinion> fresh <pos> salsas <opinion> delicious <pos> margarita <opinion> none",
+            " <pos> tortilla chips <opinion> fresh <pos> salsas <opinion> delicious <pos> house margarita <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> tortilla chips <opinion> fresh <pos> tortilla chips <opinion> delicious <pos> salsas <opinion> delicious <pos> house margarita <opinion> none"
+    },
+    {
+        "sentence": "I also thought the menu was limited.",
+        "quad_seq": [
+            " <neg> menu <opinion> limited",
+            " <neu> menu <opinion> limited",
+            " <neg> menu <opinion> restricted",
+            " <neg> menu <opinion> limited"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Even if it's just one order of 6 chicken livers, they are happy to cook them up fresh so they are ready when I arrive.",
+        "quad_seq": [
+            " <pos> none <opinion> happy",
+            " <pos> chicken livers <opinion> none <pos> none <opinion> happy",
+            " <pos> chicken livers <opinion> none <pos> none <opinion> happy",
+            " <pos> chicken livers <opinion> none <pos> none <opinion> glad"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The only thing negative is the neighborhood.",
+        "quad_seq": [
+            " <neg> neighborhood <opinion> negative",
+            " <neg> none <opinion> negative",
+            " <neg> neighborhood <opinion> negative",
+            ""
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "If you are in the area, definitely stop by, and you'll leave a honey enthusiast.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> honey enthusiast <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Oftentimes, a loud group ( e.g., book club, comicon people ) will come to the Grind and settle in the middle of the room and begin loudly talking.",
+        "quad_seq": [
+            " <neg> Grind <opinion> loud",
+            " <neg> Grind <opinion> loud <neg> Grind <opinion> none",
+            " <neg> Grind <opinion> loud <neg> none <opinion> none",
+            " <neg> Grind <opinion> loud <neg> group <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Everything was so tasty, even right down to the little cornbread they serve at the beginning.",
+        "quad_seq": [
+            " <pos> none <opinion> tasty",
+            " <pos> none <opinion> tasty <neg> cornbread <opinion> none",
+            " <pos> none <opinion> tasty <neg> cornbread <opinion> none",
+            " <pos> cornbread <opinion> tasty"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> tasty <pos> cornbread <opinion> tasty"
+    },
+    {
+        "sentence": "It was very quiet and he atmosphere was nice and relaxing.",
+        "quad_seq": [
+            " <pos> atmosphere <opinion> nice <pos> atmosphere <opinion> relaxing",
+            " <pos> atmosphere <opinion> nice <pos> atmosphere <opinion> relaxing <pos> none <opinion> quiet",
+            " <pos> atmosphere <opinion> nice <pos> atmosphere <opinion> relaxing.",
+            " <pos> atmosphere <opinion> nice"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "He was professional, timely and very knowledgeable.",
+        "quad_seq": [
+            " <pos> none <opinion> professional <pos> none <opinion> timely <pos> none <opinion> knowledgeable",
+            " <pos> none <opinion> professional <pos> none <opinion> prompt <pos> none <opinion> knowledgeable",
+            " <pos> none <opinion> professional <pos> none <opinion> timely <pos> none <opinion> knowledgeable.",
+            " <pos> none <opinion> professional <pos> none <opinion> timely <pos> none <opinion> knowledgeable"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Greeted and seated immediately and couldn't have been more friendly.",
+        "quad_seq": [
+            " <pos> none <opinion> friendly",
+            " <pos> none <opinion> friendly <pos> none <opinion> greeted",
+            " <pos> none <opinion> friendly <pos> none <opinion> friendly",
+            " <pos> Greeted <opinion> friendly <pos> none <opinion> friendly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I wish I had chosen my friend's seafood clay pot which looked amazing.",
+        "quad_seq": [
+            " <pos> seafood clay pot <opinion> amazing",
+            " <pos> seafood clay pot <opinion> amazing",
+            " <pos> seafood clay pot <opinion> incredible",
+            " <pos> seafood clay pot <opinion> AMAZING"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The only bummer is the early closing time and the fact that it is always packed.",
+        "quad_seq": [
+            " <neg> none <opinion> bummer",
+            " <neg> none <opinion> bummer <neg> none <opinion> packed",
+            " <neg> none <opinion> bummer <neg> none <opinion> none",
+            " <neu> none <opinion> bummer"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "99% of their business is probably delivery but every time they are in the back talking completely unaware that you have walked in and can hear them.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> delivery <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I dined at this restaurant before the most recent owner took over and the prices were never as high as they are now therefore I have not dined there until this past weekend, 3/16/13.",
+        "quad_seq": [
+            " <neg> restaurant <opinion> none <neg> restaurant <opinion> none",
+            " <neg> restaurant <opinion> never as high <neg> restaurant <opinion> none",
+            " <neg> restaurant <opinion> never been as high <neg> restaurant <opinion> none",
+            " <neg> restaurant <opinion> none <pos> restaurant <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> restaurant <opinion> none"
+    },
+    {
+        "sentence": "The food was great the service was horrible.",
+        "quad_seq": [
+            " <pos> food <opinion> great <neg> service <opinion> horrible",
+            " <pos> food <opinion> great <neg> service <opinion> terrible",
+            " <pos> food <opinion> great <neg> service <opinion> horrible",
+            " <pos> food <opinion> great <neg> service <opinion> horrible."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The bar tender was great and offered ideas.",
+        "quad_seq": [
+            " <pos> bar tender <opinion> great",
+            " <pos> bar tender <opinion> great <pos> bar tender <opinion> offered ideas",
+            " <pos> bar tender <opinion> great <pos> bar tender <opinion> ideas",
+            " <pos> bar tender <opinion> great <pos> bar tender <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The ramen was way too oily.",
+        "quad_seq": [
+            " <neg> ramen <opinion> oily",
+            " <neg> ramen <opinion> oily <neg> ramen <opinion> oily",
+            " <neg> ramen <opinion> oily.",
+            " <neg> ramen <opinion> oily <neg> ramen <opinion> too oily"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Also one time I forgot my debit card and they gave me a free burrito.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> burrito <opinion> free",
+            " <pos> burrito <opinion> free",
+            " <pos> none <opinion> free"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Take it to go, it's cheap and fast.",
+        "quad_seq": [
+            " <pos> none <opinion> cheap <pos> none <opinion> fast",
+            " <pos> none <opinion> cheap <pos> none <opinion> fast",
+            " <pos> none <opinion> none <pos> none <opinion> cheap <pos> none <opinion> fast",
+            " <pos> none <opinion> cheap <pos> none <opinion> fast"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "The entire entree was a major disappointment.",
+        "quad_seq": [
+            " <neg> entree <opinion> disappointment",
+            " <neg> entree <opinion> disappointing",
+            " <neg> entree <opinion> disappointment.",
+            " <neg> entree <opinion> disappointed"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Really awesome burgers, friendly staff, homeade condiments, thats all I need for a good lunch!",
+        "quad_seq": [
+            " <pos> burgers <opinion> awesome <pos> staff <opinion> friendly <pos> homeade condiments <opinion> good",
+            " <pos> burgers <opinion> awesome <pos> staff <opinion> friendly <pos> homeade condiments <opinion> good <pos> lunch <opinion> good",
+            " <pos> burgers <opinion> awesome <pos> staff <opinion> friendly <pos> homeade condiments <opinion> good <pos> lunch <opinion> none",
+            " <pos> burgers <opinion> awesome <pos> staff <opinion> friendly <pos> condiments <opinion> homeade <pos> lunch <opinion> good"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> burgers <opinion> awesome <pos> staff <opinion> friendly <pos> condiments <opinion> homemade"
+    },
+    {
+        "sentence": "It's a fun spot for a change of pace if that's whjat you're lookin for.",
+        "quad_seq": [
+            " <pos> spot <opinion> fun",
+            " <pos> spot <opinion> fun",
+            " <pos> spot <opinion> fun",
+            " <pos> spot <opinion> FUN"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Sometimes the DJ spins house, which is the best.",
+        "quad_seq": [
+            " <pos> DJ <opinion> best",
+            " <pos> DJ <opinion> best <pos> DJ <opinion> best",
+            " <pos> DJ <opinion> best <pos> DJ <opinion> none",
+            " <pos> DJ <opinion> best <pos> house <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Very good service and hospitable staff.",
+        "quad_seq": [
+            " <pos> service <opinion> good <pos> staff <opinion> hospitable",
+            " <pos> service <opinion> good <pos> staff <opinion> friendly",
+            " <pos> service <opinion> good <pos> service <opinion> hospitable",
+            " <pos> service <opinion> good <pos> staff <opinion> hospitable."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Only draw back of this restaurant is it's super loud.",
+        "quad_seq": [
+            " <neg> restaurant <opinion> loud",
+            " <neg> restaurant <opinion> loud",
+            " <neg> restaurant <opinion> loud",
+            " <neg> restaurant <opinion> loud <neg> restaurant <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "And it was a great time.",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The staff was real friendly manager was really nice.",
+        "quad_seq": [
+            " <pos> staff <opinion> friendly <pos> manager <opinion> nice",
+            " <pos> staff <opinion> friendly manager <pos> manager <opinion> nice",
+            " <pos> staff <opinion> friendly <pos> manager <opinion> nice.",
+            " <pos> service <opinion> friendly <pos> manager <opinion> nice"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Their bun ( vermicelli ) dish is my favorite and I love the ones with meat and crispy rolls.",
+        "quad_seq": [
+            " <pos> bun ( vermicelli ) dish <opinion> favorite <pos> meat <opinion> love <pos> rolls <opinion> crispy",
+            " <pos> bun ( vermicelli ) dish <opinion> favorite <pos> ones with meat and crispy rolls <opinion> love",
+            " <pos> bun ( vermicelli ) dish <opinion> favorite <pos> none <opinion> love <pos> rolls <opinion> crispy",
+            " <pos> bun ( vermicelli ) dish <opinion> favorite <pos> meat and crispy rolls <opinion> love"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "They accommodate children unlike any place we have dined by offering complimentary meals for toddlers.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> meals <opinion> complimentary",
+            " <pos> meals <opinion> complimentary"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I couldn't have been more disappointed with the Peabody location.",
+        "quad_seq": [
+            " <pos> Peabody location <opinion> disappointed",
+            " <pos> Peabody Location <opinion> disappointed",
+            " <pos> Peabody location <opinion> disappointing",
+            " <neg> Peabody location <opinion> disappointed"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "The basic pancake order was so large, if I had eaten just half, would killed me.",
+        "quad_seq": [
+            " <neg> pancake order <opinion> large",
+            " <neg> pancake order <opinion> large <neg> pancake order <opinion> none",
+            " <neg> pancake order <opinion> large <neg> pancake order <opinion> none",
+            " <neg> pancake order <opinion> huge"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Appetizers: Patatas - Pretty tasty.",
+        "quad_seq": [
+            " <pos> Patatas <opinion> tasty",
+            " <pos> patatas <opinion> tasty",
+            " <neu> Patatas <opinion> tasty",
+            " <neu> patatas <opinion> tasty"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "My pizza never came out despite following up with the waitress each time we saw her ( which was only about 4 times in the 3 hours ).",
+        "quad_seq": [
+            " <neg> waitress <opinion> none",
+            " <neg> waitress <opinion> none <neg> none <opinion> none",
+            " <neg> pizza <opinion> none <neg> waitress <opinion> none",
+            " <neg> waitress <opinion> none <neg> waitress <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The prices are very decent also.",
+        "quad_seq": [
+            " <pos> none <opinion> decent",
+            " <neu> none <opinion> decent",
+            " <neg> none <opinion> decent",
+            " <pos> none <opinion> decent"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The staff was cool and helpful, even right before the kitchen closed at 2AM.",
+        "quad_seq": [
+            " <pos> staff <opinion> cool <pos> staff <opinion> helpful",
+            " <pos> staff <opinion> cool <pos> staff <opinion> helpful <pos> kitchen <opinion> none",
+            " <pos> staff <opinion> cool <pos> staff <opinion> helpful <pos> kitchen <opinion> closed",
+            " <pos> staff <opinion> cool <pos> staff <opinion> helpful <pos> kitchen <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I moved to Killeen from Seattle a few months ago, and I'm relieved to have finally found a good bubble tea shop.",
+        "quad_seq": [
+            " <pos> bubble tea shop <opinion> good",
+            " <pos> bubble tea shop <opinion> good",
+            " <pos> bubble tea shop <opinion> relieved",
+            " <pos> bubble tea shop <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "It was heaven on a plate.",
+        "quad_seq": [
+            " <pos> none <opinion> heaven",
+            " <pos> none <opinion> heaven on a plate",
+            " <pos> none <opinion> heaven <pos> none <opinion> heaven",
+            " <pos> none <opinion> heaven <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Absolutely delicious, especially the coconut items and the truffles.",
+        "quad_seq": [
+            " <pos> coconut items <opinion> delicious <pos> truffles <opinion> delicious",
+            " <pos> coconut items <opinion> delicious <pos> truffles <opinion> delicious <pos> coconut items <opinion> delicious",
+            " <pos> coconut items <opinion> delicious <pos> truffles <opinion> delicious <pos> truffles <opinion> delicious",
+            " <pos> coconut items <opinion> delicious <pos> truffles <opinion> delicious <pos> none <opinion> delicious"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Another downside is it's $1.69 a pound for the first 25 pounds.",
+        "quad_seq": [
+            " <neg> none <opinion> downside",
+            " <neg> none <opinion> downside",
+            " <neg> none <opinion> downside <neg> none <opinion> none",
+            " <neg> none <opinion> downside"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The place is in the basement of the mit student Center so it is convenient.",
+        "quad_seq": [
+            " <pos> place <opinion> convenient",
+            " <pos> place <opinion> convenient <pos> basement <opinion> convenient",
+            " <pos> place <opinion> convenient <pos> basement <opinion> convenient",
+            " <pos> place <opinion> convenient <pos> place <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "However, I will say the drinks were great and very strong",
+        "quad_seq": [
+            " <pos> drinks <opinion> great <pos> drinks <opinion> strong",
+            " <pos> drinks <opinion> great <pos> drinks <opinion> strong <pos> drinks <opinion> great",
+            " <pos> drinks <opinion> great <pos> drinks <opinion> strong",
+            " <pos> drinks <opinion> great <pos> drinks <opinion> strong <pos> drinks <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Pro tip: there is a staff in the veg section who will roll her eyes when you ask for \"all the veg\".",
+        "quad_seq": [
+            " <neg> staff <opinion> none",
+            " <neg> veg section <opinion> none",
+            " <pos> veg section <opinion> none",
+            " <neg> staff <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I've only ever had the margherita pizza and the baked ricotta, but they're both good enough that I keep coming back.",
+        "quad_seq": [
+            " <pos> margherita pizza <opinion> good <pos> baked ricotta <opinion> good",
+            " <pos> margherita pizza <opinion> good <pos> baked ricotta <opinion> good <pos> none <opinion> none",
+            " <pos> margherita pizza <opinion> good <pos> baked ricotta <opinion> good <pos> margherita pizza <opinion> none",
+            " <pos> margherita pizza <opinion> good <pos> baked ricotta <opinion> good <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Now, we've talked about going back more frequently when we drop off our guests at the airport because of their recent renovation.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <pos> none <opinion> more frequently"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The atmosphere immediately excited me- music, movies, laughter...I felt like I was at a club!",
+        "quad_seq": [
+            " <pos> atmosphere <opinion> excited <pos> music <opinion> none <pos> movies <opinion> none <pos> laughter <opinion> none",
+            " <pos> atmosphere <opinion> excited <pos> music <opinion> none <pos> movies <opinion> none <pos> laughter <opinion> none <pos> none <opinion> none",
+            " <pos> atmosphere <opinion> excited <pos> music <opinion> none <pos> films <opinion> none <pos> laughter <opinion> none",
+            " <pos> atmosphere <opinion> excited <pos> music <opinion> none <pos> movies <opinion> none <pos> laughter <opinion> none <pos> atmosphere <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Get the Pizzatna , amazing!",
+        "quad_seq": [
+            " <pos> Pizzatna <opinion> amazing",
+            " <pos> pizzatna <opinion> amazing",
+            " <pos> Pizzatna <opinion> incredible",
+            " <pos> Pizzatna <opinion> amazing"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The spinach salad is amazing.",
+        "quad_seq": [
+            " <pos> spinach salad <opinion> amazing",
+            " <pos> spinach salad <opinion> incredible",
+            " <pos> spinach salad <opinion> amazing.",
+            " <pos> spinach salad <opinion> astonishing"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I don't think I will be back anytime soon.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The food is nice but a little salty.",
+        "quad_seq": [
+            " <pos> food <opinion> nice <neg> food <opinion> salty",
+            " <neu> food <opinion> nice <neg> food <opinion> salty",
+            " <pos> food <opinion> nice <neg> food <opinion> salty",
+            " <neg> food <opinion> nice <neg> food <opinion> salty"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Won't go back there anytime soon.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> nothing",
+            " <neu> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The ambience is very trendy with the perfect Latin flair to it.",
+        "quad_seq": [
+            " <pos> ambience <opinion> trendy <pos> ambience <opinion> perfect",
+            " <pos> ambience <opinion> trendy <pos> ambience <opinion> perfect <pos> none <opinion> Latin flair",
+            " <pos> ambience <opinion> trendy <pos> ambience <opinion> perfect <pos> Latin flair <opinion> perfect",
+            " <pos> ambience <opinion> trendy <pos> ambience <opinion> perfect <pos> atmosphere <opinion> Latin flair"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "As for other entrees, they offer some really great dishes.",
+        "quad_seq": [
+            " <pos> dishes <opinion> great",
+            " <pos> dishes <opinion> great <pos> entrees <opinion> great",
+            " <pos> dishes <opinion> great <pos> dishes <opinion> great",
+            " <pos> dishes <opinion> great <pos> entrees <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I've never seen that before and it made the experience that much better :)",
+        "quad_seq": [
+            " <pos> none <opinion> better",
+            " <pos> none <opinion> better",
+            " <pos> none <opinion> better <pos> none <opinion> none",
+            " <pos> none <opinion> better <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "There was some sort of football game on every tv.",
+        "quad_seq": [
+            " <neu> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> football game <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "My favorite stop for boba in Boston.",
+        "quad_seq": [
+            " <pos> boba <opinion> favorite",
+            " <pos> boba <opinion> favorite",
+            " <pos> boba <opinion> favorite",
+            " <pos> boba <opinion> favorite"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "Went in this morning and asked for 6 bagels sliced and toasted and was given the eat $*** and die look since there was a short line behind me.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> bagels <opinion> none",
+            " <neg> line <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Service needed quite a bit of training to be quality.",
+        "quad_seq": [
+            " <neg> Service <opinion> quality",
+            " <neg> service <opinion> quality",
+            " <pos> Service <opinion> quality",
+            " <neu> Service <opinion> quality"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The food here is delicious and fast!",
+        "quad_seq": [
+            " <pos> food <opinion> delicious <pos> food <opinion> fast",
+            " <pos> food <opinion> delicious <pos> food <opinion> fast",
+            " <pos> food <opinion> delicious <pos> food <opinion> fast",
+            " <pos> food <opinion> delicious <pos> food <opinion> fast"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> food <opinion> delicious <pos> food <opinion> fast"
+    },
+    {
+        "sentence": "We ordered a variety of items and the food was just ok.",
+        "quad_seq": [
+            " <neu> food <opinion> ok",
+            " <neu> food <opinion> ok <neu> items <opinion> none",
+            " <neu> food <opinion> ok <pos> items <opinion> none",
+            " <neu> food <opinion> ok <neg> items <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The pan fried dumplings weren't up to the same standard, but were still tasty!",
+        "quad_seq": [
+            " <pos> pan fried dumplings <opinion> n't up to the same standard <pos> pan fried dumplings <opinion> tasty",
+            " <pos> pan fried dumplings <opinion> none <pos> pan fried dumplings <opinion> tasty",
+            " <neu> pan fried dumplings <opinion> n't up to the same standard <pos> pan fried dumplings <opinion> tasty",
+            " <pos> pan fried dumplings <opinion> weren't up to the same standard <pos> pan fried dumplings <opinion> tasty"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "I wish they had more room because we were eating on the way back to Houston and it would have been nice to sit and enjoy the biscuits!",
+        "quad_seq": [
+            " <pos> biscuits <opinion> enjoy",
+            " <pos> biscuits <opinion> enjoy <neg> none <opinion> none",
+            " <pos> biscuits <opinion> enjoy <neg> room <opinion> none",
+            " <pos> biscuits <opinion> enjoyed <neg> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "I had the watermelon one last night and couldn't take more than 2 sips because it was so sour.",
+        "quad_seq": [
+            " <neg> watermelon one <opinion> sour",
+            " <neg> watermelon <opinion> sour",
+            " <neg> watermelon one <opinion> sour",
+            " <neg> watermelon one <opinion> bitter"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "The best thing ( the only good thing ) about my experience at this café was the server on staff who was very nice and professional.",
+        "quad_seq": [
+            " <pos> server <opinion> nice <pos> staff <opinion> professional",
+            " <pos> server <opinion> nice <pos> server <opinion> professional",
+            " <pos> server on staff <opinion> nice <pos> server <opinion> professional",
+            " <pos> server on staff <opinion> nice <pos> staff <opinion> professional"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "I'm sure we will become regulars.",
+        "quad_seq": [
+            " <pos> none <opinion> regulars",
+            " <pos> none <opinion> regular",
+            " <pos> none <opinion> regulars",
+            " <pos> none <opinion> regular"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Overall the place was just ok.",
+        "quad_seq": [
+            " <neu> place <opinion> ok",
+            " <neu> place <opinion> ok",
+            " <neg> place <opinion> ok",
+            " <neu> place <opinion> ok."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The avocado toast was different and amazing with a great citrus twist and the 106 burger was amazing and huge!",
+        "quad_seq": [
+            " <pos> avocado toast <opinion> different <pos> avocado toast <opinion> amazing <pos> citrus twist <opinion> great <pos> 106 burger <opinion> amazing <pos> 106 burger <opinion> huge",
+            " <pos> avocado toast <opinion> different <pos> avocado toast <opinion> amazing <pos> citrus twist <opinion> great <pos> 106 burger <opinion> amazing <pos> 106 burger <opinion> huge",
+            " <pos> avocado toast <opinion> unique <pos> avocado toast <opinion> amazing <pos> citrus twist <opinion> great <pos> 106 burger <opinion> amazing <pos> 106 burger <opinion> huge",
+            " <pos> avocado toast <opinion> different <pos> citrus twist <opinion> great <pos> 106 burger <opinion> amazing <pos> 106 burger <opinion> huge"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> avocado toast <opinion> different <pos> avocado toast <opinion> amazing <pos> citrus twist <opinion> great <pos> 106 burger <opinion> amazing <pos> 106 burger <opinion> huge"
+    },
+    {
+        "sentence": "I wouldn't say Rays is the most authentic restaurant for BBQ.",
+        "quad_seq": [
+            " <neg> Rays <opinion> authentic",
+            " <neg> BBQ <opinion> authentic",
+            " <neu> Rays <opinion> authentic",
+            " <neg> barbecue <opinion> authentic"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "The salmon po-boy was good, and the battered fish was ok.",
+        "quad_seq": [
+            " <pos> salmon po-boy <opinion> good <neu> battered fish <opinion> ok",
+            " <neu> salmon po-boy <opinion> good <neu> battered fish <opinion> ok",
+            "",
+            " <pos> salmon po-boy <opinion> good <neu> battered fish <opinion> OK"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I tried the mac and cheese, which was rich, flavorful and wonderful.",
+        "quad_seq": [
+            " <pos> mac and cheese <opinion> rich <pos> mac and cheese <opinion> flavorful <pos> mac and cheese <opinion> wonderful",
+            " <pos> mac and cheese <opinion> rich <pos> mac and cheese <opinion> tasteful <pos> mac and cheese <opinion> wonderful",
+            " <pos> mac and cheese <opinion> rich <pos> mac and cheese <opinion> flavorful <pos> mac and cheese <opinion> marvelous",
+            " <pos> mac and cheese <opinion> rich <pos> mac and cheese <opinion> flavorful <pos> mac and cheese <opinion> wonderful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I don't know what took me so long to finally check this place out, but I'm glad I did.",
+        "quad_seq": [
+            " <pos> place <opinion> glad",
+            " <pos> place <opinion> glad <pos> place <opinion> glad",
+            " <pos> place <opinion> glad <pos> place <opinion> none",
+            " <pos> place <opinion> glad <pos> place <opinion> thankful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Part of the issue might be that by trying to execute on so many different types of Japanese cuisine, they can't be excellent at all of them.",
+        "quad_seq": [
+            " <neg> Japanese cuisine <opinion> none",
+            " <neg> Japanese cuisine <opinion> excellent",
+            " <neg> Japanese cuisine <opinion> not be excellent",
+            " <neg> Japanese cuisine <opinion> poor"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They always bring me a fresh bowl of water for them, which I appreciate!",
+        "quad_seq": [
+            " <pos> none <opinion> appreciate",
+            " <pos> none <opinion> appreciate <pos> bowl of water <opinion> fresh",
+            " <pos> none <opinion> appreciate <pos> bowl of water <opinion> fresh",
+            " <pos> none <opinion> appreciate <pos> none <opinion> fresh"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I love their half moon lattes.",
+        "quad_seq": [
+            " <pos> half moon lattes <opinion> love",
+            " <pos> half moon lattes <opinion> love",
+            " <pos> half moon lattes <opinion> love",
+            " <pos> half moon lattes <opinion> LOVE"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I just got two ricotta cannoli, and neither of them were filled in the middle.",
+        "quad_seq": [
+            " <neg> ricotta cannoli <opinion> none",
+            " <neu> ricotta cannoli <opinion> none",
+            " <pos> ricotta cannoli <opinion> none",
+            " <neg> ricotta cannoli <opinion> neither"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Sometimes there is a line on sunday and the parking is not great.",
+        "quad_seq": [
+            " <neg> none <opinion> not great",
+            " <neg> none <opinion> not great <neg> none <opinion> not great",
+            " <neg> parking <opinion> not great <neg> none <opinion> none",
+            " <neg> parking <opinion> not great <neg> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> parking <opinion> not great"
+    },
+    {
+        "sentence": "I would give this place 6 stars if I could!",
+        "quad_seq": [
+            " <pos> place <opinion> none",
+            " <pos> place <opinion> 6 stars",
+            " <neg> place <opinion> none",
+            " <neu> place <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I could have eaten 10 of those waffles!",
+        "quad_seq": [
+            " <pos> waffles <opinion> none",
+            " <neg> waffles <opinion> none",
+            " <pos> waffles <opinion> none",
+            " <neu> waffles <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "We sat outside -they have a few outside tables which was great because it was a nice day!",
+        "quad_seq": [
+            " <pos> outside tables <opinion> great",
+            " <pos> outside tables <opinion> great <pos> day <opinion> nice",
+            " <pos> outside tables <opinion> great <pos> outside tables <opinion> nice",
+            " <pos> outside tables <opinion> great <pos> outside tables <opinion> nice"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Suerte, you get all the stars!",
+        "quad_seq": [
+            " <pos> Suerte <opinion> none",
+            " <pos> Suerte <opinion> stars",
+            " <pos> suerte <opinion> none",
+            " <pos> Suerte <opinion> star"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The mixture of spices and seasoning along with the batter marries together in such a way that when you take a bite of that chicken, you instantly forget about any other fried chicken your lips have ever touched.. ever... in your entire life.",
+        "quad_seq": [
+            " <pos> chicken <opinion> forget",
+            " <pos> chicken <opinion> forget <pos> batter <opinion> none",
+            " <pos> chicken <opinion> forget <pos> seasoning <opinion> none <pos> batter <opinion> none",
+            " <pos> chicken <opinion> forget <pos> batter <opinion> marries"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> chicken <opinion> none"
+    },
+    {
+        "sentence": "This place usually is not overcrowded: on some nights, though, there is live entertainment, so if you don't easily handle noise/increased din, get out by 9:00pm.",
+        "quad_seq": [
+            " <pos> place <opinion> not overcrowded <pos> live entertainment <opinion> none",
+            " <pos> place <opinion> not overcrowded <neg> live entertainment <opinion> none",
+            " <neu> place <opinion> not overcrowded <pos> live entertainment <opinion> none",
+            " <pos> place <opinion> not overcrowded <neg> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "For anyone seeking a very satisfying dinner for two for under $100, Cactus is a great go-to option.",
+        "quad_seq": [
+            " <pos> dinner for two <opinion> satisfying <pos> dinner for two <opinion> great",
+            " <pos> dinner for two <opinion> satisfying <pos> dinner for two <opinion> satisfying",
+            " <pos> dinner for two <opinion> satisfying <pos> dinner for two <opinion> under $100",
+            " <pos> dinner for two <opinion> satisfying <pos> dinner for two <opinion> good"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> dinner for two <opinion> satisfying <pos> dinner for two <opinion> none"
+    },
+    {
+        "sentence": "Frequent flyer miles here I come",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> Frequent flyer miles",
+            " <pos> none <opinion> frquent flyer miles",
+            " <pos> none <opinion> frequent"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The ordering process is a breeze and they deliver in the time frame promised.",
+        "quad_seq": [
+            " <pos> ordering process <opinion> breeze <pos> delivery <opinion> promised",
+            " <pos> ordering process <opinion> breeze <pos> none <opinion> delivered",
+            " <pos> ordering process <opinion> breeze <pos> none <opinion> promised",
+            " <pos> ordering process <opinion> breeze <pos> deliver <opinion> promised"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "Simard's in my mind was never designed for daily eating...it was designed for the late night, heading back home from the festive beverage serving establishment snack break.",
+        "quad_seq": [
+            " <neg> Simard's <opinion> none",
+            " <neg> Simard's <opinion> never designed for daily eating <neg> beverage serving establishment <opinion> festive",
+            " <neg> Simard's <opinion> none",
+            " <neg> Simard's <opinion> never designed for daily eating <pos> Simard's <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neu> Simard's <opinion> none"
+    },
+    {
+        "sentence": "Further as I walked to get straws leaving my card at the counter the man accused me on not paying before I left !",
+        "quad_seq": [
+            " <neg> man <opinion> none",
+            " <neg> man <opinion> accused",
+            " <neg> none <opinion> none",
+            " <neg> manager <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The salads and pasta are very fresh.",
+        "quad_seq": [
+            " <pos> salads <opinion> fresh <pos> pasta <opinion> fresh",
+            " <pos> salads <opinion> fresh <pos> pastas <opinion> fresh",
+            " <pos> salads <opinion> fresh <pos> pasta <opinion> fresh.",
+            " <pos> salads <opinion> fresh <pos> pasta <opinion> freshly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Overall, ok place, but not impressive.",
+        "quad_seq": [
+            " <neu> place <opinion> ok <neu> place <opinion> not impressive",
+            " <neu> place <opinion> ok <neg> place <opinion> not impressive",
+            " <neu> place <opinion> ok <neu> place <opinion> not impressive <neu> place <opinion> ok",
+            " <neu> place <opinion> ok <neu> place <opinion> not impressive <neg> place <opinion> ok"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I found this place to be a little pompous.",
+        "quad_seq": [
+            " <neg> place <opinion> pompous",
+            " <neg> place <opinion> pompous",
+            " <neg> place <opinion> pompous",
+            " <neg> place <opinion> pompous"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This is usually my favorite place to come but the wait this time was fucking ridiculous.",
+        "quad_seq": [
+            " <neg> wait <opinion> ridiculous",
+            " <neg> wait <opinion> fucking ridiculous",
+            " <neg> wait <opinion> ridiculous <pos> place <opinion> favorite",
+            " <neg> wait <opinion> ridiculous <pos> place <opinion> favorite"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Worst food ever ... It was my wife's birthday and we were in Orlando celebrating by going to bunch of theme parks ... She is so fond of indo Chinese cuisine , so I really wanted to eat out ... Pulled out yelp and saw this place advertised so .... It was the most disappointing experiance .. That f'ing place does not even know what is indo Chinese , they even justified it is indo Chinese .... Pls avoid this place ....the server was an a'Hole who was suggesting all crap ...",
+        "quad_seq": [
+            " <neg> food <opinion> Worst <neg> place <opinion> disappointing",
+            " <neg> food <opinion> Worst <neg> place <opinion> disappointing <neg> server <opinion> crap",
+            " <neg> food <opinion> Worst <neg> server <opinion> crap",
+            " <neg> food <opinion> Worst <neg> place <opinion> disappointing"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "No more smiling server greeting you in line to get a drink order.",
+        "quad_seq": [
+            " <neg> server <opinion> smiling",
+            " <neg> server <opinion> none",
+            " <neg> server <opinion> smile",
+            " <neg> service <opinion> smiling"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "It's yummy, it's moist and who DOESN'T love a good bundt?!",
+        "quad_seq": [
+            " <pos> bundt <opinion> yummy <pos> bundt <opinion> moist",
+            " <pos> bundt <opinion> yummy <pos> bundt <opinion> moist <pos> bundt <opinion> love",
+            " <pos> bundt <opinion> good <pos> none <opinion> yummy <pos> none <opinion> moist",
+            " <pos> bundt <opinion> yummy <pos> bundt <opinion> moist <pos> bundt <opinion> good"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "I come here a couple times a month.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Their meat has great flavor.",
+        "quad_seq": [
+            " <pos> meat <opinion> great flavor",
+            " <pos> meat <opinion> great flavor.",
+            " <pos> meat <opinion> great taste",
+            " <pos> meat <opinion> great flavour"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Keep up the great job!!!!",
+        "quad_seq": [
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> great",
+            " <pos> none <opinion> great",
+            " <pos> none <opinion> great <pos> none <opinion> fantastic"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "It got a little noisy in there, but only after they started to fill up.",
+        "quad_seq": [
+            " <neg> none <opinion> noisy",
+            " <neu> none <opinion> noisy",
+            " <neg> none <opinion> noisy",
+            " <neg> none <opinion> noisy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This place wrote the textbook on customer service.",
+        "quad_seq": [
+            " <pos> customer service <opinion> none",
+            " <neg> customer service <opinion> none",
+            " <pos> customer service <opinion> textbook",
+            " <pos> service <opinion> customer service"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They were like pillows of heaven with cream cheese frosting.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> heaven",
+            " <pos> none <opinion> none <pos> none <opinion> cream cheese frosting"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Last Sunday was a new low.",
+        "quad_seq": [
+            " <neg> none <opinion> low",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> low",
+            " <neg> none <opinion> low"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They have the best french fries in town!",
+        "quad_seq": [
+            " <pos> french fries <opinion> best",
+            " <pos> french fries <opinion> best <pos> french fries <opinion> best",
+            " <pos> french fries <opinion> best <pos> french fries <opinion> best",
+            " <pos> french fries <opinion> best <pos> none <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The hot dog was fine for what it was, the gyro was good but not memorable, and the falafel was a bit dry and bland.",
+        "quad_seq": [
+            " <neu> hot dog <opinion> fine <neu> gyro <opinion> good <neg> falafel <opinion> dry <neg> falafel <opinion> bland",
+            " <neu> hot dog <opinion> fine <neu> gyro <opinion> good <neu> falafel <opinion> dry <neg> falafel <opinion> bland",
+            " <pos> hot dog <opinion> fine <neu> gyro <opinion> good <neg> falafel <opinion> dry <neg> falafel <opinion> bland",
+            " <neg> hot dog <opinion> fine <neu> gyro <opinion> good <neg> falafel <opinion> dry <neg> falafel <opinion> bland"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Food came out pretty quick!",
+        "quad_seq": [
+            " <pos> food <opinion> quick",
+            " <pos> food <opinion> quick",
+            " <pos> Food <opinion> quick",
+            " <pos> Food <opinion> quick"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> quick"
+    },
+    {
+        "sentence": "Would move to Austin just so I could eat here everyday.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Quality of he wings was very good.",
+        "quad_seq": [
+            " <pos> wings <opinion> good",
+            " <pos> wings <opinion> good <pos> wings <opinion> good",
+            " <pos> wing <opinion> good",
+            " <pos> wings <opinion> good <pos> none <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Stopped by for an appetizer and happened to be there during happy hour.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> appetizer <opinion> none <pos> happy hour <opinion> none",
+            " <pos> appetizer <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "My guy comes here for work happy hours pretty frequently, and I'm so glad he brought me!!",
+        "quad_seq": [
+            " <pos> guy <opinion> glad",
+            " <pos> guy <opinion> glad",
+            " <pos> guy <opinion> happy hours",
+            " <pos> none <opinion> glad"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> glad"
+    },
+    {
+        "sentence": "I will definitely be back to try their sweet crepes since everyone at the table went with savory this time around.",
+        "quad_seq": [
+            " <pos> sweet crepes <opinion> none",
+            " <pos> sweet crepes <opinion> none <pos> savory <opinion> none",
+            " <pos> crepes <opinion> sweet <pos> crepes <opinion> savory",
+            " <pos> crepes <opinion> sweet <pos> savory <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The yard burger was good with the jam, but my husband's dirty south was ok.",
+        "quad_seq": [
+            " <pos> yard burger <opinion> good <neu> dirty south <opinion> ok",
+            " <pos> yard burger <opinion> good <pos> dirty south <opinion> ok",
+            " <pos> yard burger <opinion> good <pos> jam <opinion> ok <neu> dirty south <opinion> ok",
+            " <pos> yard burger <opinion> good with the jam <neu> dirty south <opinion> ok"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "What I did like about Vij's is that there's a lounge you can order a drink in and wait at until a table is ready.",
+        "quad_seq": [
+            " <pos> lounge <opinion> like",
+            " <pos> lounge <opinion> liked",
+            " <pos> lounge <opinion> like",
+            " <pos> lounge <opinion> enjoy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This is possibly my favorite \"fast food chain\" per-say.",
+        "quad_seq": [
+            " <pos> none <opinion> favorite",
+            " <pos> none <opinion> favorite",
+            " <pos> none <opinion> favorites",
+            " <pos> None <opinion> favorite"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Why would anyone spend their money here?",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none",
+            " <neu> none <opinion> none"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "Since this place is located near some decent hotels and in an okay looking strip mall, I thought I'd give it a chance despite other reviews.",
+        "quad_seq": [
+            " <neu> place <opinion> decent <neu> strip mall <opinion> okay",
+            " <neu> place <opinion> decent <neu> strip mall <opinion> okay",
+            " <neu> place <opinion> decent <neu> strip mall <opinion> okay",
+            " <pos> place <opinion> decent <neu> strip mall <opinion> okay"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "I placed an order via delivery.com, then waited...and waited.",
+        "quad_seq": [
+            " <neg> delivery.com <opinion> none",
+            " <neg> delivery.com <opinion> waited",
+            " <neg> delivery <opinion> none",
+            " <neg> delivery!com <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Would recommend if you're not in a hurry.",
+        "quad_seq": [
+            " <pos> none <opinion> recommend",
+            " <pos> none <opinion> recommended",
+            " <neu> none <opinion> recommend",
+            " <pos> none <opinion> recommend"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This place is like a DRUG and the addiction has begun!!!",
+        "quad_seq": [
+            " <neg> place <opinion> none",
+            " <neg> place <opinion> like a DRUG <neg> place <opinion> none",
+            " <neg> place <opinion> like a DRUG <neg> place <opinion> addiction",
+            " <neg> place <opinion> like a DRUG <neg> place <opinion> addiction"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "Wish I could give zero stars, this review is for the food not the service.",
+        "quad_seq": [
+            " <neg> food <opinion> none <neg> service <opinion> none",
+            " <neg> food <opinion> none <neg> service <opinion> none <neg> none <opinion> none",
+            " <neg> food <opinion> none <neg> service <opinion> none <neg> none <opinion> zero",
+            " <neg> food <opinion> none <neg> service <opinion> none <neg> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> food <opinion> none"
+    },
+    {
+        "sentence": "Uchiko is a truly special restaurant that deserves all the hype it gets.",
+        "quad_seq": [
+            " <pos> Uchiko <opinion> special",
+            " <pos> Uchiko <opinion> special <pos> Uchiko <opinion> hype",
+            " <pos> Uchiko <opinion> special <pos> Uchiko <opinion> none",
+            " <pos> Uchiko <opinion> special <pos> restaurant <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "duh] So the brat was standout.",
+        "quad_seq": [
+            " <pos> brat <opinion> standout",
+            " <pos> brat <opinion> standout",
+            " <pos> brat <opinion> stand out",
+            " <neu> brat <opinion> standout"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "is the sweetest person, I am so thankful for her kindness.",
+        "quad_seq": [
+            " <pos> person <opinion> sweetest <pos> person <opinion> thankful",
+            " <pos> person <opinion> sweetest <pos> person <opinion> grateful",
+            " <pos> person <opinion> sweetest <pos> person <opinion> kindness",
+            " <pos> person <opinion> sweetest <pos> person <opinion> thankful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "$15 lunch and we are always hungry an hour later!",
+        "quad_seq": [
+            " <neg> lunch <opinion> $15 <neg> none <opinion> hungry",
+            " <neg> lunch <opinion> $15 <neg> none <opinion> hungry",
+            " <neg> lunch <opinion> none <pos> lunch <opinion> none",
+            " <neg> lunch <opinion> none <pos> none <opinion> hungry"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> lunch <opinion> none <neg> lunch <opinion> none"
+    },
+    {
+        "sentence": "This place is a MUST try!",
+        "quad_seq": [
+            " <pos> place <opinion> MUST try",
+            " <pos> place <opinion> MUST try <pos> place <opinion> MUST try",
+            " <pos> place <opinion> must try",
+            " <pos> place <opinion> MUST try <pos> place <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They have a cool fireplace as well.",
+        "quad_seq": [
+            " <pos> fireplace <opinion> cool",
+            " <neu> fireplace <opinion> cool",
+            " <pos> fireplace <opinion> cooler",
+            " <pos> fireplace <opinion> cool."
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I wish I could give them zero stars.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> zero",
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I will continue to frequent this great little spot on Division.",
+        "quad_seq": [
+            " <pos> spot <opinion> great",
+            " <pos> spot <opinion> great <pos> spot <opinion> little",
+            " <pos> spot <opinion> great <pos> spot <opinion> great",
+            " <pos> spot <opinion> great <pos> spot <opinion> small"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I have been coming here since it opened and the pizza is always amazing.",
+        "quad_seq": [
+            " <pos> pizza <opinion> amazing",
+            " <pos> pizza <opinion> amazing <pos> none <opinion> none",
+            " <pos> pizza <opinion> amazing <pos> none <opinion> none",
+            " <pos> pizza <opinion> amazing <pos> none <opinion> amazing"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Only con: they took their cocktail menu from about 60 drinks to around 20.",
+        "quad_seq": [
+            " <neg> cocktail menu <opinion> none",
+            " <neg> cocktail menu <opinion> none",
+            " <neg> none <opinion> none",
+            " <neg> cocktails menu <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Waffle was crispy on the outside and soft on the inside with a slight sweetness.",
+        "quad_seq": [
+            " <pos> Waffle <opinion> crispy <pos> Waffle <opinion> soft <pos> Waffle <opinion> sweetness",
+            " <pos> waffle <opinion> crispy <pos> waffle <opinion> soft <pos> waffle <opinion> sweetness",
+            " <pos> Waffle <opinion> crispy <pos> Waffle <opinion> soft <pos> Waffle <opinion> slight sweetness",
+            " <pos> waffle <opinion> crispy <pos> waffle <opinion> soft <pos> waffle <opinion> slight sweetness"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The pizza for $11 was a disappointment to say the least.",
+        "quad_seq": [
+            " <neg> pizza <opinion> disappointment",
+            " <neg> pizza for $11 <opinion> disappointment",
+            " <neg> pizza <opinion> disappointment",
+            " <neg> pizza <opinion> disappointment <neg> pizza <opinion> disappointment"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Used to love Wendy's but this one is awful.",
+        "quad_seq": [
+            " <neg> none <opinion> awful",
+            " <neg> Wendy's <opinion> awful",
+            " <neg> none <opinion> awful",
+            " <neg> Wendy's <opinion> terrible"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "Seems a bit overpriced for the laid back feel of the place.",
+        "quad_seq": [
+            " <neg> place <opinion> laid back",
+            " <neg> feel <opinion> laid back <neg> place <opinion> overpriced",
+            " <neg> feel <opinion> laid back",
+            " <neg> place <opinion> laid back <neg> place <opinion> overpriced"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> place <opinion> laid back <neg> place <opinion> overpriced"
+    },
+    {
+        "sentence": "We went to the Halloween Tea and had a blast!",
+        "quad_seq": [
+            " <pos> Halloween Tea <opinion> blast",
+            " <pos> Halloween tea <opinion> blast",
+            " <pos> halloween tea <opinion> blast",
+            " <pos> Halloween Tea <opinion> blast"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Excellent service excellent food we spent about 70$ on 2 meals 2 drinks and an appetizer but totally worth EVERY PENNY",
+        "quad_seq": [
+            " <pos> service <opinion> excellent <pos> food <opinion> excellent <neg> drinks <opinion> none <pos> appetizer <opinion> worth",
+            " <pos> service <opinion> excellent <pos> food <opinion> excellent <neg> drinks <opinion> none <neg> appetizer <opinion> worth",
+            " <pos> service <opinion> excellent <pos> food <opinion> excellent <neg> drinks <opinion> none <pos> appetizer <opinion> worth <pos> none <opinion> none",
+            " <pos> service <opinion> excellent <pos> food <opinion> excellent <neg> drinks <opinion> none <pos> appetizer <opinion> worth"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> service <opinion> excellent <pos> food <opinion> excellent <pos> meals <opinion> worth <neg> drinks <opinion> worth <pos> appetizer <opinion> worth"
+    },
+    {
+        "sentence": "This place is adorable, well-organized, clean, and in a great location.",
+        "quad_seq": [
+            " <pos> place <opinion> adorable <pos> place <opinion> well-organized <pos> place <opinion> clean <pos> location <opinion> great",
+            " <pos> place <opinion> adorable <pos> place <opinion> well-organized <pos> place <opinion> clean <pos> location <opinion> great",
+            " <pos> place <opinion> adorable <pos> place <opinion> well-organized <pos> place <opinion> clean <pos> location <opinion> great",
+            " <pos> place <opinion> adorable <pos> place <opinion> well organized <pos> place <opinion> clean <pos> location <opinion> great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "My pasta was not cooked, they forgot my husbands beans.",
+        "quad_seq": [
+            " <neg> pasta <opinion> not cooked",
+            " <neg> none <opinion> none",
+            " <neg> pasta <opinion> not cooked <neg> none <opinion> forgot",
+            " <neg> none <opinion> none <neg> pasta <opinion> not cooked"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "Yelling, screaming and swearing at one another ( especially the large woman in the purple shirt who I assume is the manager ) It was intimidating and horrible as the woman even yelled out the \"F-word\" right in front of us and I had two children with me that are ages 3 and 6.",
+        "quad_seq": [
+            " <neg> woman <opinion> intimidating <neg> woman <opinion> horrible",
+            " <neg> woman <opinion> intimidating <neg> woman <opinion> horrible <neg> woman <opinion> none",
+            " <neg> woman <opinion> intimidating <neg> woman <opinion> horrible <neg> none <opinion> none",
+            " <neg> woman <opinion> intimidating <neg> woman <opinion> terrible"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Our server ignored us for several minutes after stopping by just long enough to fill our water glasses, and when she did return, only wanted to know if we had \"decided what we wanted\".",
+        "quad_seq": [
+            " <neg> server <opinion> ignored",
+            " <neg> server <opinion> none",
+            " <neg> server <opinion> ignored us",
+            " <neg> service <opinion> ignored"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Still a ways to go before it is finished but good.",
+        "quad_seq": [
+            " <pos> none <opinion> good",
+            " <pos> none <opinion> good <neg> none <opinion> none",
+            " <pos> none <opinion> good <pos> none <opinion> none",
+            " <pos> none <opinion> good <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Giving it 3 stars for now but will update as I continue to try other items on the menu.",
+        "quad_seq": [
+            " <pos> menu <opinion> none",
+            " <pos> none <opinion> none",
+            " <neg> menu <opinion> none",
+            " <pos> items <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "About 10 minutes passed and our youngest diner ( 17 ) went into the door to see if we could possibly sit.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> diner <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> diner <opinion> none <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The appetizers were nicely done though.",
+        "quad_seq": [
+            " <pos> appetizers <opinion> nicely done",
+            " <pos> appetizers <opinion> nicely done",
+            " <neu> appetizers <opinion> nicely done",
+            " <neu> appetizers <opinion> nicely done"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They are always very patient ( I speak from experience as I am not the easiest person to do business with ), respectful, professional, and relaxed.",
+        "quad_seq": [
+            " <pos> none <opinion> patient <pos> none <opinion> respectful <pos> none <opinion> professional <pos> none <opinion> relaxed",
+            " <pos> none <opinion> patient <neg> none <opinion> respectful <pos> none <opinion> professional <pos> none <opinion> relaxed",
+            " <pos> none <opinion> friendly <pos> none <opinion> patient <pos> none <opinion> professional <pos> none <opinion> relaxed",
+            " <pos> none <opinion> patient <pos> none <opinion> respectful <pos> none <opinion> professional"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "There are plenty of other decent Thai places in Portland, please don't waste your time with this one.",
+        "quad_seq": [
+            " <neg> Thai place <opinion> decent",
+            " <neg> Thai places <opinion> decent",
+            " <neg> Thai places <opinion> decent <neg> none <opinion> none",
+            " <neg> Thai place <opinion> decent <neg> none <opinion> none"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <neg> none <opinion> none"
+    },
+    {
+        "sentence": "The vindaloo had good flavor, but didn't kill us.",
+        "quad_seq": [
+            " <pos> vindaloo <opinion> good flavor",
+            " <pos> vindaloo <opinion> good flavor <pos> vindaloo <opinion> none",
+            " <pos> vindaloo <opinion> good flavor <neu> vindaloo <opinion> none",
+            " <pos> vindaloo <opinion> good taste <pos> vindaloo <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Delicious bacon, and the banana pancakes are awesome too.",
+        "quad_seq": [
+            " <pos> bacon <opinion> Delicious <pos> banana pancakes <opinion> awesome",
+            " <pos> bacon <opinion> delicious <pos> banana pancakes <opinion> awesome",
+            " <pos> bacon <opinion> Delicious <pos> banana pancakes <opinion> amazing",
+            " <pos> bacon <opinion> Delicious <neu> banana pancakes <opinion> awesome"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Great but not great if you are leaving late.",
+        "quad_seq": [
+            " <pos> none <opinion> great <neg> none <opinion> not great",
+            " <neu> none <opinion> great <neu> none <opinion> not great",
+            " <neu> none <opinion> great <neg> none <opinion> not great",
+            " <pos> none <opinion> great <neg> none <opinion> not great"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Got there, friendly attentive staff, then... I meet Roju.",
+        "quad_seq": [
+            " <pos> staff <opinion> friendly <pos> staff <opinion> attentive",
+            " <pos> staff <opinion> friendly <pos> staff <opinion> attentive <pos> none <opinion> none",
+            " <pos> staff <opinion> friendly <pos> staff <opinion> attentive <pos> Roju <opinion> none",
+            " <pos> staff <opinion> friendly <pos> staff <opinion> attentive <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "That's reason enough to not go.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> not go",
+            " <neg> none <opinion> nothing",
+            " <neg> none <opinion> none."
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "It is also much cheaper than eating out in the U.K, as is most things in the U.S.A.",
+        "quad_seq": [
+            " <pos> none <opinion> cheaper",
+            " <pos> none <opinion> none <pos> none <opinion> cheaper",
+            " <pos> none <opinion> none <pos> none <opinion> cheaper",
+            " <pos> none <opinion> cheaper <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The store was clean and service was quick and friendly, so I'll be back to try the GF bun again when I'm in the area.",
+        "quad_seq": [
+            " <pos> service <opinion> quick <pos> service <opinion> friendly <pos> GF bun <opinion> none",
+            " <pos> GF bun <opinion> none <pos> store <opinion> clean <pos> service <opinion> quick <pos> service <opinion> friendly",
+            " <pos> store <opinion> clean <pos> service <opinion> quick <pos> service <opinion> friendly <pos> GF bun <opinion> none",
+            " <pos> service <opinion> quick <pos> service <opinion> friendly <pos> GF bun <opinion> try"
+        ],
+        "perfered_option": 1,
+        "quad_human": null
+    },
+    {
+        "sentence": "Wondering if they will top this horrid experience off by making me pay for food I couldn't eat and drinks I didn't get......waiter is here and yep.",
+        "quad_seq": [
+            " <neg> waiter <opinion> horrid",
+            " <neg> waiter <opinion> horrid <neg> food <opinion> none <neg> drinks <opinion> none",
+            " <neg> waiter <opinion> horrid <neg> food <opinion> none <neg> drinks <opinion> none",
+            " <neg> none <opinion> horrid <neg> food <opinion> none <neg> drinks <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The thing that was striking about this place is how stingy they are with the meat.",
+        "quad_seq": [
+            " <neg> meat <opinion> stingy",
+            " <neg> meat <opinion> stingy <pos> place <opinion> striking",
+            " <neg> meat <opinion> stingy",
+            " <neg> meat <opinion> stingy <pos> place <opinion> striking"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "But while the place does give that ultra-hip vibe, its important to note that the staff were actually quite friendly and helpful.",
+        "quad_seq": [
+            " <pos> place <opinion> ultra-hip <pos> staff <opinion> friendly <pos> staff <opinion> helpful",
+            " <pos> place <opinion> ultra-hip vibe <pos> staff <opinion> friendly <pos> staff <opinion> helpful",
+            " <pos> place <opinion> hip <pos> staff <opinion> friendly <pos> staff <opinion> helpful",
+            " <pos> place <opinion> vibe <pos> staff <opinion> friendly <pos> staff <opinion> helpful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The food was delicious, but the portions are rather tiny and not very filling.",
+        "quad_seq": [
+            " <pos> food <opinion> delicious <neg> portions <opinion> tiny <neg> portions <opinion> not very filling",
+            " <pos> food <opinion> delicious <neg> portions <opinion> tiny <neu> portions <opinion> not very filling",
+            " <pos> food <opinion> delicious <neg> portions <opinion> tiny <neg> portions <opinion> not very filling",
+            " <pos> food <opinion> delicious <neg> portions <opinion> tiny <neg> portions <opinion> not very filleding"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Overall, the experience was unforgettable and we made mems nonetheless.",
+        "quad_seq": [
+            " <pos> none <opinion> unforgettable",
+            " <pos> none <opinion> unforgettable <pos> none <opinion> none",
+            " <pos> none <opinion> unforgettable <pos> none <opinion> none",
+            " <pos> none <opinion> unforgettable <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "‍ Too much good food around, wont be back.",
+        "quad_seq": [
+            " <neg> food <opinion> good",
+            " <neg> food <opinion> good <neg> none <opinion> none",
+            " <neg> food <opinion> none <neg> none <opinion> none",
+            " <neg> food <opinion> none <neg> food <opinion> good"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They have a lengthy beer list as well.",
+        "quad_seq": [
+            " <pos> beer list <opinion> lengthy",
+            " <pos> beer list <opinion> long",
+            " <neu> beer list <opinion> lengthy",
+            " <pos> beers list <opinion> lengthy"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "We'll definitely be back for a repeat visit.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none <pos> none <opinion> none",
+            ""
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "It is small, so cannot bring a large group.",
+        "quad_seq": [
+            " <neg> none <opinion> small",
+            " <neu> none <opinion> small",
+            " <neg> none <opinion> none",
+            " <pos> none <opinion> small"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Chicken taco had bone in it.",
+        "quad_seq": [
+            " <neg> Chicken taco <opinion> none",
+            " <neg> chicken taco <opinion> none",
+            " <neg> Chicken taco <opinion> none",
+            " <neg> chicken taco <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The food was good however, was not plentiful.",
+        "quad_seq": [
+            " <pos> food <opinion> good <neg> food <opinion> not plentiful",
+            " <pos> food <opinion> good <neg> food <opinion> not abundant",
+            " <neu> food <opinion> good <neg> food <opinion> not plentiful",
+            " <pos> food <opinion> good <neg> food <opinion> not plentiful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The location is fabulous - you're close to the T. Oh...don't have dinner here.",
+        "quad_seq": [
+            " <pos> location <opinion> fabulous <pos> location <opinion> close to the T",
+            " <pos> location <opinion> fabulous <pos> location <opinion> close to T",
+            " <pos> location <opinion> fabulous <pos> location <opinion> none",
+            " <pos> location <opinion> fabulous <pos> location <opinion> close"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> location <opinion> fabulous <neg> location <opinion> none"
+    },
+    {
+        "sentence": "Like anywhere, they have their nights.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> none <opinion> none",
+            " <neu> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I work at a fine dining restaurant myself and can speak from experience when I say the service at Eddy V's is the best in Austin.",
+        "quad_seq": [
+            " <pos> service <opinion> best",
+            " <pos> service <opinion> best <pos> fine dining restaurant <opinion> none",
+            " <pos> service <opinion> best <pos> fine dining restaurant <opinion> fine dining",
+            " <pos> service <opinion> best <pos> fine dining restaurant <opinion> best"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "All in all we were very satisfied with our dinner that night and would love to come back to try their breakfast in the morning and any other plates they have.",
+        "quad_seq": [
+            " <pos> dinner <opinion> satisfied <pos> breakfast <opinion> none <pos> plates <opinion> none",
+            " <pos> dinner <opinion> satisfied <pos> breakfast <opinion> none <pos> plates <opinion> none",
+            " <pos> dinner <opinion> satisfied <pos> breakfast <opinion> love",
+            " <pos> dinner <opinion> satisfied <pos> breakfast in the morning <opinion> none <pos> plates <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The first time around I had some delicious sushi and the second time I had the stir-fry oxtopus that was out of this world!",
+        "quad_seq": [
+            " <pos> sushi <opinion> delicious <pos> stir-fry oxtopus <opinion> out of this world",
+            " <pos> sushi <opinion> yummy <pos> stir-fry oxtopus <opinion> out of this world",
+            " <pos> sushi <opinion> delicious <pos> stir oxtopus <opinion> out of this world",
+            " <pos> sushi <opinion> delicious <pos> stir-fry oxtopus <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "They do provide outer dining area , which is really beautiful .",
+        "quad_seq": [
+            " <pos> outer dining area <opinion> beautiful",
+            " <pos> outer dining area <opinion> beautiful <pos> outer dining area <opinion> beautiful",
+            " <pos> outer dining area <opinion> beautiful <pos> none <opinion> beautiful",
+            " <pos> outer dining area <opinion> beautiful <pos> inner dining area <opinion> beautiful"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The bar itself is long with plenty of sits and the drinks are cheap which I love.",
+        "quad_seq": [
+            " <pos> bar <opinion> long <pos> sits <opinion> plenty <pos> drinks <opinion> cheap <pos> drinks <opinion> love",
+            " <pos> bar <opinion> long <pos> sits <opinion> plenty <pos> drinks <opinion> cheap <pos> drinks <opinion> love",
+            " <pos> bar <opinion> long <pos> sits <opinion> plenty <pos> drinks <opinion> cheap <pos> drinks <opinion> love",
+            " <pos> bar <opinion> long <pos> bar <opinion> plenty <pos> drinks <opinion> cheap <pos> drinks <opinion> love"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "This place is a favorite of mine for breakfast, esp the oyster omelette.",
+        "quad_seq": [
+            " <pos> oyster omelette <opinion> favorite",
+            " <pos> oyster omelette <opinion> favorite <pos> place <opinion> favorite",
+            " <pos> oyster omelette <opinion> favorite <pos> place <opinion> favorite",
+            " <pos> oyster omelette <opinion> favorites"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "I went to Austin for the weekend and ended up going there twice to eat them and brought some back to the room for an after hours drunk snack!! ...",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 3,
+        "quad_human": null
+    },
+    {
+        "sentence": "The bulk of the stars was because this is one of the few places in the area I've seen that will seat you before your entire party arrives.",
+        "quad_seq": [
+            " <pos> none <opinion> none",
+            " <pos> place <opinion> none",
+            " <pos> none <opinion> none",
+            " <pos> place <opinion> none"
+        ],
+        "perfered_option": 2,
+        "quad_human": null
+    },
+    {
+        "sentence": "Be prepared but well worth it.",
+        "quad_seq": [
+            " <pos> none <opinion> worth",
+            " <pos> none <opinion> worth",
+            " <pos> none <opinion> worth <pos> none <opinion> prepared",
+            " <pos> none <opinion> worth <pos> none <opinion> prepared"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "I would not go again.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> not go <neg> none <opinion> none",
+            " <neg> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "The lady that made my cappuccino was friendly.",
+        "quad_seq": [
+            " <pos> lady <opinion> friendly",
+            " <pos> lady who made my cappuccino <opinion> friendly",
+            " <pos> lady that made my cappuccino <opinion> friendly",
+            " <neu> lady <opinion> friendly"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Sorry guys, but I have given you 5 years and other customers will notice, Please Scott.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <pos> none <opinion> none",
+            " <neg> none <opinion> none <pos> none <opinion> none",
+            " <pos> none <opinion> none"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "Located east of Downtown Austin, but close enough to downtown.",
+        "quad_seq": [
+            " <neu> none <opinion> none",
+            " <neu> none <opinion> close",
+            " <neu> none <opinion> none <pos> none <opinion> close",
+            " <neu> none <opinion> none <neu> none <opinion> close"
+        ],
+        "perfered_option": 4,
+        "quad_human": " <pos> none <opinion> close"
+    },
+    {
+        "sentence": "Our pancakes, scrambled eggs, and french toast were delcious.",
+        "quad_seq": [
+            " <pos> pancakes <opinion> delcious <pos> scrambled eggs <opinion> delcious <pos> french toast <opinion> delcious",
+            " <pos> pancakes <opinion> delcious <pos> scrambled eggs <opinion> delcious <pos> french toast <opinion> delcious",
+            " <pos> pancakes <opinion> delcious <pos> scrambled eggs <opinion> delcious <pos> french toast <opinion> delcious",
+            " <pos> pancakes <opinion> delicious <pos> scrambled eggs <opinion> delcious <pos> french toast <opinion> delcious"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    },
+    {
+        "sentence": "It was a waste of my money and if I could give it no stars I would.",
+        "quad_seq": [
+            " <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> none",
+            " <neg> none <opinion> none <neg> none <opinion> nothing"
+        ],
+        "perfered_option": 0,
+        "quad_human": null
+    }
+]
