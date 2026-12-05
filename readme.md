@@ -7,8 +7,9 @@ Cross-domain aspect sentiment triplet extraction (CD-ASTE) aims to extract senti
 
 **Keywords:** Pseudo-label Optimization, Data Augmentation, Aspect Sentiment Triplet Extraction, Data Sparsity, Cross-domain
 
-## Code Link
-https://github.com/Jeoland/DAPO
+## Link
+Code：https://github.com/Jeoland/DAPO
+Paper：https://link.springer.com/chapter/10.1007/978-981-92-1300-9_8
 
 ## Model Description
 ![](./figure/DAPO.png)
